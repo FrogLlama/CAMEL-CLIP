@@ -96,6 +96,10 @@ python3 scripts/downstream/train_downstream_classifier.py \
 ## 📊 Evaluation
 
 ### Checkpoint Setup
+Pre-trained model weights are hosted on GitHub Releases due to file size constraints.
+1. Download `checkpoint.ckpt` from the [Releases page](https://github.com/FrogLlama/CAMEL-CLIP/releases).
+2. Place the downloaded file into the `checkpoints/` directory.
+
 The CAMEL-CLIP checkpoint is expected at `checkpoints/checkpoint.ckpt`. Pass this path using `--checkpoint` or `--clip_checkpoint` depending on the script.
 
 ### Zero-Shot Evaluation
