@@ -1,0 +1,897 @@
+pathological: abnormal, age: 28, gender: M, CLINICAL HISTORY: Patient referred for screening. No history of mental health conditions.
+MEDICATIONS: Omeprazole
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: abnormal, age: 57, gender: M, CLINICAL HISTORY: Routine EEG requested. Patient denies any symptoms of depression or anxiety.
+MEDICATIONS: Metoprolol
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: normal, age: 49, gender: F, CLINICAL HISTORY: Patient referred for routine EEG evaluation. No history of depression or mood disorders.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: normal, age: 27, gender: F, CLINICAL HISTORY: Patient presents for neurological evaluation. No psychiatric history reported.
+MEDICATIONS: Metoprolol
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: normal, age: 34, gender: F, CLINICAL HISTORY: Patient presents for neurological evaluation. No psychiatric history reported.
+MEDICATIONS: Lisinopril
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.8 Hz.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 60, gender: M, CLINICAL HISTORY: Patient referred for baseline assessment. No depression or anxiety reported.
+MEDICATIONS: Lisinopril
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: abnormal, age: 25, gender: F, CLINICAL HISTORY: Patient referred for baseline assessment. No depression or anxiety reported.
+MEDICATIONS: None
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: normal, age: 24, gender: M, CLINICAL HISTORY: Healthy volunteer for research study. No psychiatric conditions reported.
+MEDICATIONS: Aspirin
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: normal, age: 65, gender: F, CLINICAL HISTORY: Patient presents for neurological evaluation. No psychiatric history reported.
+MEDICATIONS: Atorvastatin
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: normal, age: 28, gender: F, CLINICAL HISTORY: Routine neurological assessment. Patient reports no mood disturbances.
+MEDICATIONS: Metoprolol
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: abnormal, age: 56, gender: M, CLINICAL HISTORY: Patient referred for baseline assessment. No depression or anxiety reported.
+MEDICATIONS: None reported
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.8 Hz.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: abnormal, age: 44, gender: M, CLINICAL HISTORY: Routine neurological assessment. Patient reports no mood disturbances.
+MEDICATIONS: Amlodipine
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.8 Hz.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 33, gender: F, CLINICAL HISTORY: Routine neurological assessment. Patient reports no mood disturbances.
+MEDICATIONS: Lisinopril
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 22, gender: M, CLINICAL HISTORY: EEG requested for general assessment. Patient has no history of mood disorders.
+MEDICATIONS: Lisinopril
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: abnormal, age: 34, gender: M, CLINICAL HISTORY: Patient referred for baseline recording. Mental health screening unremarkable.
+MEDICATIONS: Metoprolol
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: normal, age: 35, gender: M, CLINICAL HISTORY: Patient presents for neurological evaluation. No psychiatric history reported.
+MEDICATIONS: None reported
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 25, gender: M, CLINICAL HISTORY: Healthy volunteer for research study. No psychiatric conditions reported.
+MEDICATIONS: Levothyroxine
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: abnormal, age: 20, gender: M, CLINICAL HISTORY: EEG evaluation requested. Patient has no significant psychiatric history.
+MEDICATIONS: Omeprazole
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: abnormal, age: 60, gender: F, CLINICAL HISTORY: Routine EEG requested. Patient denies any symptoms of depression or anxiety.
+MEDICATIONS: None
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.8 Hz.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: abnormal, age: 22, gender: F, CLINICAL HISTORY: Patient referred for routine EEG evaluation. No history of depression or mood disorders.
+MEDICATIONS: Amlodipine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: abnormal, age: 28, gender: M, CLINICAL HISTORY: Routine EEG requested. Patient denies any symptoms of depression or anxiety.
+MEDICATIONS: Lisinopril
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: abnormal, age: 65, gender: M, CLINICAL HISTORY: Routine EEG requested. Patient denies any symptoms of depression or anxiety.
+MEDICATIONS: Omeprazole
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.8 Hz.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: normal, age: 33, gender: M, CLINICAL HISTORY: Routine EEG requested. Patient denies any symptoms of depression or anxiety.
+MEDICATIONS: Metformin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: abnormal, age: 33, gender: F, CLINICAL HISTORY: EEG requested for general assessment. Patient has no history of mood disorders.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: normal, age: 22, gender: F, CLINICAL HISTORY: Patient referred for screening. No history of mental health conditions.
+MEDICATIONS: Metoprolol
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: abnormal, age: 57, gender: M, CLINICAL HISTORY: Patient referred for screening. No history of mental health conditions.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: abnormal, age: 29, gender: M, CLINICAL HISTORY: Patient presents for neurological evaluation. No psychiatric history reported.
+MEDICATIONS: Metformin
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: abnormal, age: 49, gender: F, CLINICAL HISTORY: Routine neurological assessment. Patient reports no mood disturbances.
+MEDICATIONS: Lisinopril
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: abnormal, age: 29, gender: M, CLINICAL HISTORY: Patient referred for baseline recording. Mental health screening unremarkable.
+MEDICATIONS: Aspirin
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: abnormal, age: 34, gender: F, CLINICAL HISTORY: EEG evaluation requested. Patient has no significant psychiatric history.
+MEDICATIONS: None
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: normal, age: 49, gender: F, CLINICAL HISTORY: EEG evaluation requested. Patient has no significant psychiatric history.
+MEDICATIONS: Lisinopril
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 41, gender: M, CLINICAL HISTORY: Patient referred for routine EEG evaluation. No history of depression or mood disorders.
+MEDICATIONS: Levothyroxine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.8 Hz.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: normal, age: 28, gender: M, CLINICAL HISTORY: Patient referred for baseline recording. Mental health screening unremarkable.
+MEDICATIONS: Metformin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: normal, age: 56, gender: M, CLINICAL HISTORY: Patient referred for baseline assessment. No depression or anxiety reported.
+MEDICATIONS: Aspirin
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: abnormal, age: 45, gender: F, CLINICAL HISTORY: EEG evaluation requested. Patient has no significant psychiatric history.
+MEDICATIONS: Atorvastatin
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: abnormal, age: 43, gender: M, CLINICAL HISTORY: EEG evaluation requested. Patient has no significant psychiatric history.
+MEDICATIONS: Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: normal, age: 53, gender: F, CLINICAL HISTORY: Healthy volunteer for research study. No psychiatric conditions reported.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: normal, age: 28, gender: F, CLINICAL HISTORY: Patient referred for baseline assessment. No depression or anxiety reported.
+MEDICATIONS: None
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: abnormal, age: 33, gender: M, CLINICAL HISTORY: Patient referred for screening. No history of mental health conditions.
+MEDICATIONS: Omeprazole
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: normal, age: 29, gender: F, CLINICAL HISTORY: Patient presents for neurological evaluation. No psychiatric history reported.
+MEDICATIONS: Lisinopril
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 24, gender: M, CLINICAL HISTORY: Routine neurological assessment. Patient reports no mood disturbances.
+MEDICATIONS: Metoprolol
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: abnormal, age: 47, gender: M, CLINICAL HISTORY: Patient referred for screening. No history of mental health conditions.
+MEDICATIONS: Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: normal, age: 41, gender: M, CLINICAL HISTORY: Patient referred for baseline recording. Mental health screening unremarkable.
+MEDICATIONS: None reported
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 24, gender: M, CLINICAL HISTORY: Patient referred for routine EEG evaluation. No history of depression or mood disorders.
+MEDICATIONS: Lisinopril
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: abnormal, age: 22, gender: M, CLINICAL HISTORY: Patient referred for screening. No history of mental health conditions.
+MEDICATIONS: Amlodipine
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: normal, age: 23, gender: M, CLINICAL HISTORY: EEG requested for general assessment. Patient has no history of mood disorders.
+MEDICATIONS: Omeprazole
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: normal, age: 39, gender: M, CLINICAL HISTORY: Patient referred for baseline recording. Mental health screening unremarkable.
+MEDICATIONS: Omeprazole
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: abnormal, age: 49, gender: F, CLINICAL HISTORY: Healthy volunteer for research study. No psychiatric conditions reported.
+MEDICATIONS: None
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: normal, age: 53, gender: F, CLINICAL HISTORY: EEG evaluation requested. Patient has no significant psychiatric history.
+MEDICATIONS: Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: normal, age: 55, gender: M, CLINICAL HISTORY: Patient referred for baseline recording. Mental health screening unremarkable.
+MEDICATIONS: Atorvastatin
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: abnormal, age: 65, gender: F, CLINICAL HISTORY: Routine neurological assessment. Patient reports no mood disturbances.
+MEDICATIONS: Lisinopril
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: abnormal, age: 47, gender: M, CLINICAL HISTORY: Patient presents for neurological evaluation. No psychiatric history reported.
+MEDICATIONS: Amlodipine
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 55, gender: F, CLINICAL HISTORY: EEG requested for general assessment. Patient has no history of mood disorders.
+MEDICATIONS: None reported
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: abnormal, age: 27, gender: M, CLINICAL HISTORY: Patient referred for baseline assessment. No depression or anxiety reported.
+MEDICATIONS: Metformin
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: normal, age: 33, gender: F, CLINICAL HISTORY: Routine EEG requested. Patient denies any symptoms of depression or anxiety.
+MEDICATIONS: Levothyroxine
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: normal, age: 54, gender: M, CLINICAL HISTORY: Patient referred for baseline recording. Mental health screening unremarkable.
+MEDICATIONS: Metformin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 65, gender: F, CLINICAL HISTORY: EEG evaluation requested. Patient has no significant psychiatric history.
+MEDICATIONS: None reported
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: abnormal, age: 55, gender: M, CLINICAL HISTORY: Patient referred for routine EEG evaluation. No history of depression or mood disorders.
+MEDICATIONS: Atorvastatin
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: abnormal, age: 25, gender: M, CLINICAL HISTORY: Patient referred for baseline assessment. No depression or anxiety reported.
+MEDICATIONS: Metformin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 54, gender: M, CLINICAL HISTORY: Patient presents for neurological evaluation. No psychiatric history reported.
+MEDICATIONS: None
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.8 Hz.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: abnormal, age: 58, gender: M, CLINICAL HISTORY: EEG requested for general assessment. Patient has no history of mood disorders.
+MEDICATIONS: Lisinopril
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 60, gender: M, CLINICAL HISTORY: Routine neurological assessment. Patient reports no mood disturbances.
+MEDICATIONS: Aspirin
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: abnormal, age: 24, gender: M, CLINICAL HISTORY: Patient referred for baseline assessment. No depression or anxiety reported.
+MEDICATIONS: Aspirin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: normal, age: 45, gender: F, CLINICAL HISTORY: Routine neurological assessment. Patient reports no mood disturbances.
+MEDICATIONS: Levothyroxine
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: abnormal, age: 56, gender: M, CLINICAL HISTORY: Routine neurological assessment. Patient reports no mood disturbances.
+MEDICATIONS: None
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: abnormal, age: 27, gender: M, CLINICAL HISTORY: Patient referred for screening. No history of mental health conditions.
+MEDICATIONS: Lisinopril
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: normal, age: 49, gender: F, CLINICAL HISTORY: Patient referred for baseline recording. Mental health screening unremarkable.
+MEDICATIONS: Lisinopril
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: abnormal, age: 29, gender: F, CLINICAL HISTORY: Patient referred for baseline recording. Mental health screening unremarkable.
+MEDICATIONS: None
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.8 Hz.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: abnormal, age: 43, gender: M, CLINICAL HISTORY: Routine neurological assessment. Patient reports no mood disturbances.
+MEDICATIONS: Amlodipine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: abnormal, age: 60, gender: M, CLINICAL HISTORY: Patient referred for routine EEG evaluation. No history of depression or mood disorders.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: normal, age: 60, gender: M, CLINICAL HISTORY: Patient referred for baseline recording. Mental health screening unremarkable.
+MEDICATIONS: Lisinopril
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.8 Hz.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 57, gender: M, CLINICAL HISTORY: Healthy volunteer for research study. No psychiatric conditions reported.
+MEDICATIONS: Amlodipine
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 30, gender: F, CLINICAL HISTORY: Patient referred for baseline recording. Mental health screening unremarkable.
+MEDICATIONS: Metoprolol
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: abnormal, age: 60, gender: M, CLINICAL HISTORY: EEG requested for general assessment. Patient has no history of mood disorders.
+MEDICATIONS: None
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.8 Hz.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 44, gender: M, CLINICAL HISTORY: Patient referred for baseline assessment. No depression or anxiety reported.
+MEDICATIONS: Amlodipine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: abnormal, age: 28, gender: F, CLINICAL HISTORY: Routine neurological assessment. Patient reports no mood disturbances.
+MEDICATIONS: Metoprolol
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.8 Hz.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: normal, age: 57, gender: F, CLINICAL HISTORY: Healthy volunteer for research study. No psychiatric conditions reported.
+MEDICATIONS: Levothyroxine
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: abnormal, age: 58, gender: M, CLINICAL HISTORY: EEG requested for general assessment. Patient has no history of mood disorders.
+MEDICATIONS: Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: normal, age: 56, gender: M, CLINICAL HISTORY: Patient presents for neurological evaluation. No psychiatric history reported.
+MEDICATIONS: None
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: abnormal, age: 44, gender: F, CLINICAL HISTORY: Routine EEG requested. Patient denies any symptoms of depression or anxiety.
+MEDICATIONS: Levothyroxine
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: abnormal, age: 61, gender: F, CLINICAL HISTORY: EEG requested for general assessment. Patient has no history of mood disorders.
+MEDICATIONS: Omeprazole
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.8 Hz.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: normal, age: 58, gender: M, CLINICAL HISTORY: EEG evaluation requested. Patient has no significant psychiatric history.
+MEDICATIONS: Levothyroxine
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: abnormal, age: 55, gender: M, CLINICAL HISTORY: Routine EEG requested. Patient denies any symptoms of depression or anxiety.
+MEDICATIONS: Levothyroxine
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 22, gender: M, CLINICAL HISTORY: Routine neurological assessment. Patient reports no mood disturbances.
+MEDICATIONS: Levothyroxine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: abnormal, age: 60, gender: F, CLINICAL HISTORY: EEG requested for general assessment. Patient has no history of mood disorders.
+MEDICATIONS: None reported
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: abnormal, age: 60, gender: M, CLINICAL HISTORY: Patient presents for neurological evaluation. No psychiatric history reported.
+MEDICATIONS: Metoprolol
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: abnormal, age: 48, gender: F, CLINICAL HISTORY: Patient referred for routine EEG evaluation. No history of depression or mood disorders.
+MEDICATIONS: Amlodipine
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: abnormal, age: 23, gender: M, CLINICAL HISTORY: Routine EEG requested. Patient denies any symptoms of depression or anxiety.
+MEDICATIONS: Metformin
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: abnormal, age: 23, gender: M, CLINICAL HISTORY: Patient referred for screening. No history of mental health conditions.
+MEDICATIONS: Metformin
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: normal, age: 34, gender: M, CLINICAL HISTORY: Patient referred for baseline recording. Mental health screening unremarkable.
+MEDICATIONS: Metoprolol
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: abnormal, age: 39, gender: M, CLINICAL HISTORY: Patient presents for neurological evaluation. No psychiatric history reported.
+MEDICATIONS: None
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: abnormal, age: 41, gender: M, CLINICAL HISTORY: Patient referred for baseline recording. Mental health screening unremarkable.
+MEDICATIONS: Metoprolol
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages are captured with appropriate architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: normal, age: 28, gender: F, CLINICAL HISTORY: Patient referred for screening. No history of mental health conditions.
+MEDICATIONS: Amlodipine
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: No focal or epileptiform abnormalities noted.
+
+================================================================================
+
+pathological: normal, age: 45, gender: F, CLINICAL HISTORY: Routine neurological assessment. Patient reports no mood disturbances.
+MEDICATIONS: Metoprolol
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: abnormal, age: 35, gender: M, CLINICAL HISTORY: EEG evaluation requested. Patient has no significant psychiatric history.
+MEDICATIONS: Aspirin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: normal, age: 28, gender: M, CLINICAL HISTORY: EEG evaluation requested. Patient has no significant psychiatric history.
+MEDICATIONS: Amlodipine
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: Normal EEG does not exclude underlying pathology. Clinical correlation recommended.
+
+================================================================================
+
+pathological: normal, age: 23, gender: M, CLINICAL HISTORY: Healthy volunteer for research study. No psychiatric conditions reported.
+MEDICATIONS: Atorvastatin
+INTRODUCTION: Routine EEG was performed using standard 10-20 montage. Patient was recorded during wakefulness.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.8 Hz.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: normal, age: 49, gender: M, CLINICAL HISTORY: Patient presents for neurological evaluation. No psychiatric history reported.
+MEDICATIONS: Omeprazole
+INTRODUCTION: A 20-minute EEG was recorded using the standard 10-20 electrode placement system. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a well-organized posterior dominant rhythm of 10 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: EEG within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: abnormal, age: 63, gender: F, CLINICAL HISTORY: Healthy volunteer for research study. No psychiatric conditions reported.
+MEDICATIONS: Metoprolol
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Normal sleep architecture observed.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+pathological: normal, age: 44, gender: F, CLINICAL HISTORY: Patient referred for screening. No history of mental health conditions.
+MEDICATIONS: Omeprazole
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a posterior dominant rhythm of 9-10 Hz. Drowsiness and stage II sleep are captured.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: This is a normal EEG study. Clinical correlation is recommended.

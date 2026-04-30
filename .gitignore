@@ -1,0 +1,22 @@
+/.codex
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local environments and caches
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Experiment outputs
+outputs/
+runs/
+wandb/
+logs/
+results/
+
+*.ckpt

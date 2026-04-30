@@ -1,0 +1,897 @@
+pathological: abnormal, age: 43, gender: F, CLINICAL HISTORY: 67 year old female found down and unresponsive. Locked in state following multiple infarcts.
+MEDICATIONS: Klonopin, previously treated with tramadol.
+INTRODUCTION: Digital video EEG was performed in the lab using standard 10-20 system of electrode placement with one-channel EKG. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: The background EEG is somewhat slow and disorganized. There is prominent 3-4 Hz activity on the left. The right hemisphere has more of a predominance of 4-5 Hz activity, but some of the same 2-3 Hz activity noted on the left. There is a glimpse of an alpha rhythm. Brief drowsiness is characterized by a decrease in eye movements and increase in rhythmicity of the background. Photic stimulation elicits a driving response although there is a fair amount of artifact noted in the background.
+IMPRESSION: Abnormal EEG due to: Right temporal slowing. Attenuation and infrequent sharp waves. Infrequent left anterior temporal slowing.
+CLINICAL CORRELATION: No focal nor epileptiform features were identified in the EEG today. The majority of this patient's EEGs have been normal, but there have been some with left temporal sharp waves. Additional EEG recording to capture this patient's spells may be of use.
+
+================================================================================
+
+pathological: normal, age: 44, gender: F, CLINICAL HISTORY: 39 year old right handed female with a past medical history of Bell palsy and a motor vehicle accident with head laceration. History of recurrent syncope, head trauma and a past history of partial coma.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system with 1 channel EKG. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In maximal wakefulness, the background EEG is low-voltage. There is a 9 Hz alpha rhythm. There is intermittent low-voltage theta and delta in what is otherwise a quite low-voltage record. There are sections of the record where the background is well organized with lambda. Prominent eye artifact is observed. Photic stimulation functions as an alerting response with symmetric driving.
+IMPRESSION: Normal EEG with two episodes of shaking during photic stimulation with no EEG correlate.
+CLINICAL CORRELATION: There is no epileptiform activity seen in this EEG. There is frequent eye blinking but no spike and wave activity.
+
+================================================================================
+
+pathological: normal, age: 65, gender: F, CLINICAL HISTORY: This is a 57-year-old woman with an episode of memory loss on January 5 lasting 30 minutes. She had an amnestic spell while in a bank. Since this time she has had intermittent right eye twitching.
+MEDICATIONS: Abilify, Benicar, Elavil, Astra Pro (?), Benadryl, Claritin, Trazodone, Veramyst, Ventolin, Gabapentin, Claritin,
+INTRODUCTION: Digital video EEG is performed in the lab using standard 10-20 system of electrode placement with 1-channel EKG. The patient seems to be very drowsy during the EEG.
+DESCRIPTION OF THE RECORD: The background EEG was markedly abnormal. The left hemisphere demonstrates a well organized pattern with 10 Hz alpha rhythm. The right hemisphere demonstrates a breach rhythm, disruption of the alpha rhythm, sharply contoured mixed state delta, and some sharp waves at T4. Features of drowsiness include an accentuation of the focal slowing, breach rhythm, and sharply contoured slowing in the right temple region. In addition, as the patient's transitions in and out of drowsiness, some of this transitions a bit more posteriorly. Photic stimulation demonstrates a driving response on the left.
+IMPRESSION: Abnormal EEG due to continuous right central temporal focal slowing as well as some intermittent left anterior temporal slowing.
+CLINICAL CORRELATION: There are no epileptiform features identified in this record. A normal EEG does not exclude a diagnosis of epilepsy. If this patient's events are frequent. An ambulatory monitoring session may be of value.
+
+================================================================================
+
+pathological: abnormal, age: 26, gender: F, CLINICAL HISTORY: A 36-year-old right-handed woman admitted after multiple seizures and Dilantin toxicity.
+MEDICATIONS: Dyazide, Clonidine, Risperdal. INTRODUCTION; Digital video EEG was performed In lab using standard 10-20 system of electrode placement with 1 channel of EKG. Hyperventilation and photic stimulation are performed. This is almost an exclusive sleep record.
+INTRODUCTION: Digital video EEG was performed at bedside using standard 10-20 system of electrode placement with 1 channel of EKG. The patient is described increasingly responsive during this overnight recording.
+DESCRIPTION OF THE RECORD: In wakefulness, the background EEG is somewhat slow. The alpha reaches 7.5 Hz. Features of drowsiness includes rhythmic background slowing with vertex waves, POSTS, as well as a handful of spindles in stage II sleep. Hyperventilation produces an increase in background theta. Photic stimulation elicits scant driving. Abnormalities in this EEG include slowing of the alpha rhythm. In addition, there are a handful of sharp waves, typically at T1, but with some at T3 noted in relaxed wakefulness and accentuated in hyperventilation.
+IMPRESSION: Abnormal EEG due to: Generalized slowing, anterior triphasics.
+CLINICAL CORRELATION: No focal or epileptiform features were identified. A normal EEG does not exclude a diagnosis of epilepsy. If seizures are an important consideration, a followup study capturing deeper stages of sleep may be of value.
+
+================================================================================
+
+pathological: abnormal, age: 59, gender: F, CLINICAL HISTORY: 71 year old right handed female with complaints of smell and taste hallucinations. The past medical history is significant for hypertension and memory loss.
+MEDICATIONS: Keppra, Metoprolol, Prednisone
+INTRODUCTION: A routine EEG was performed using the standard 10-20 electrode placement system with additional anterior temporal and single lead EKG electrode. The patient was recorded during wakefulness and sleep, stage I and stage II. Activating procedures included hyperventilation and photic stimulation.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates a rhythmic, slow pattern with a mixture of theta and delta. The primary frequency in the background is 1.2 Hz delta with smaller amounts of 6 Hz theta and over 80% of the record is now delta. Theta frequency activity is seen intermittently and sometimes diffusely or in the frontocentral regions. Stimulation of the patient elicits a withdrawal response but not much change in the EEG.
+IMPRESSION: Very mildly abnormal EEG due to: 1. Scant shifting slowing.
+CLINICAL CORRELATION: No epileptiform features were identified. This EEG supports a bihemispheric disturbance of cerebral function effect. The continuous focal slowing from the right with disturbance of faster frequency on the right is congruent with the right hemispheric infarct with mass effect and edema. The slowing on the left may be due to the mass effect in shift or may be due to other diffuse disturbances. No epileptiform features were identified. These findings may be correlated with imaging as a fluid collection can attenuate EEG activity on the right.
+
+================================================================================
+
+pathological: normal, age: 53, gender: F, CLINICAL HISTORY: A 63 year old woman with a recent episode of blurry vision and expressive aphasia for 1 hour, evaluate for TIA versus complex partial seizure.
+MEDICATIONS: Antivert, Meloxicam, Lorazepam, Naproxen, Venlafaxine, Duloxetine, Prilosec, Lipitor, ASA
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel EKG. The patient is extremely sleepy.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9-Hz posterior dominant rhythm. Frequent eye blinking is noted. Temporal theta is noted as the patient becomes drowsy. Hyperventilation produces eye artifact and small amounts of slowing. Photic stimulation is performed as the patient is drifting off to sleep and does elicit a driving response.
+IMPRESSION: Abnormal EEG due to: Excess theta. Background disorganization.
+CLINICAL CORRELATION: This EEG is consistent with a diagnosis of localization related epilepsy with seizures likely arising from the left frontal and/or midtemporal region. In addition, there is evidence of focal cerebral dysfunction and structural damage to that region which is consistent with the known tumor. No seizures were clearly seen.
+
+================================================================================
+
+pathological: abnormal, age: 87, gender: F, CLINICAL HISTORY: 40 year old right handed woman with epilepsy, recurrent nocturnal seizures.
+MEDICATIONS: Insulin, aspirin, others.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel of EKG. Photic stimulation is performed. This is an awake and drowsy record.
+DESCRIPTION OF THE RECORD: The background EEG is markedly slow. Relatively low voltage. It includes slow featureless delta and some more scant rhythmic theta with a few bursts of more paroxysmal rhythmic low voltage theta. In addition, there is a periodic transient noted in the right posterior quadrant. Sometimes this appears as a pled, other times as slow delta. It starts at P4 and ends at O2. It is sometimes spikier at O2 than it is at P2, but occurs first at P4. As the recording continues, this abnormality is less prominent and appears as an infrequent, periodic delta burst. Stimulation of the patient clearly produces a reactivity with an increase in faster frequency activity.
+IMPRESSION: This is a very mildly abnormal EEG due to: Intermittent bifrontal theta.
+CLINICAL CORRELATION: This child's previous EEGs were not available for comparison. This EEG supports a secondarily generalized mechanism for epilepsy and a hi-hemispheric CNS disturbance.
+
+================================================================================
+
+pathological: normal, age: 49, gender: F, CLINICAL HISTORY: A 72-year-old woman with 1 year history of headache and vertigo.
+MEDICATIONS: Tegretol, Klonopin, Zyprexa, Advair
+INTRODUCTION: Digital video EEG is performed at the bedside in the ICU using standard 10-20 system of electrode placement with 1 channel EKG. The patient has a tracheostomy. She receives Ativan during the EEG.
+DESCRIPTION OF THE RECORD: The record opens to a posterior dominant rhythm that at best reaches 9 Hz, which is reactive to eye opening. There is some frontal central beta seen. The patient is recorded during wakefulness and drowsiness. Photic stimulation produces no abnormal discharges.
+IMPRESSION: Abnormal EEG due to left temporal focal slowing and frequent sharp waves.
+CLINICAL CORRELATION: No epileptiform features were seen. This patient's myoclonus was not recorded. Total sleep time for this EEG was only 12 minutes. A followup, 1 hour EEG should be performed with a muscle twitch monitor to assess for myoclonus as well as to determine whether or not there are unusual sleep epochs captured in a routine EEG. If additional information is needed, please consider a polysomnogram.
+
+================================================================================
+
+pathological: abnormal, age: 73, gender: F, CLINICAL HISTORY: This is a 26-year-old woman with a history of a motor vehicle accident on the 12th of December, reports loss of consciousness and no seizure activity, now with headaches that are left frontal and blurry vision and vomiting.
+MEDICATIONS: Lamictal, Fentanyl, Gabapentin, Prednisone, Fexofenadine, Ventolin, Lunesta, Pravastatin, Amlodipine, Fluticasone, Sumatriptan.
+INTRODUCTION: Digital video EEG was performed in lab using the standard 10-20 system of electrode placement with 1 channel EKG. Hyperventilation was not performed but photic stimulation was completed.
+DESCRIPTION OF THE RECORD: In wakefulness, the background EEG is well organized with an 11 hertz alpha rhythm, 10 hertz, central mu activity is identified, but testing is not performed to confirm this. There is a somewhat unusual right frontal eye blink artifact. It is clearly artifactual and it is picked up in the EKG lead and the eye movement, but this resembles spike and wave activity. Photic stimulation elicits scant driving at faster frequencies. Brief stage II sleep was characterized by vertex waves, POSTS and K complexes.
+IMPRESSION: This is an abnormal EEG due to: Left anterior temporal focal slowing. Left frontal temporal sharp waves.
+CLINICAL CORRELATION: No epileptiform features were identified. A normal EEG does not exclude a diagnosis of epilepsy. If seizures are an important consideration, a followup EEG capturing deeper stages of sleep is suggested.
+
+================================================================================
+
+pathological: normal, age: 50, gender: F, CLINICAL HISTORY: 65 year old right handed woman with a feeling of dizziness and near syncope, past history of hypertension and depression.
+MEDICATIONS: Amitriptyline, metoprolol, aspirin, pravastatin, omeprazole, clonazepam.
+INTRODUCTION: A routine EEG was performed using the standard 10-20 electrode placement system with anterior temporal and single-lead EKG electrode. The patient was recorded during wakefulness and sleep. Activating procedures included photic stimulation only.
+DESCRIPTION OF THE RECORD: The record opens to a well-defined posterior dominant rhythm that reaches 9 Hz which is reactive to eye opening. There is an increased amount of frontocentral beta. Activating procedures including photic stimulation and hyperventilation produced no abnormal discharges.
+IMPRESSION: This is a normal EEG recording capturing wakefulness for a short period of time through stage 2 sleep for most part of this recording. No epileptiform abnormalities or seizures were identified in this recording.
+CLINICAL CORRELATION: This EEG does not meet criteria for declaration of brain death, as the duration of the study does not meet the requirement for 30 minutes. Despite this, there was no brain activity identified.
+
+================================================================================
+
+pathological: normal, age: 61, gender: F, CLINICAL HISTORY: 80 year old right handed female in status post cardiac arrest on February 5, 2010. Past history of seizures.
+MEDICATIONS: Topamax, Elavil
+INTRODUCTION: A routine EEG was performed using the standard 10-20 system of electrode placement with added channel anterior temporal and an EKG electrode. The patient was recorded during wakefulness and sleep. Activating procedures included photic stimulation.
+DESCRIPTION OF THE RECORD: The record opens to a well-defined posterior dominant rhythm of 9-10 Hz which is reactive to eye opening. There is normal frontocentral beta. Activating procedures including photic stimulation produced no abnormal discharges. The patient was recorded in wakefulness and stage 1 sleep. There was some mild excessive beta seen throughout.
+IMPRESSION: Abnormal EEG due to: Marked slow background. An amplitude asymmetry with slower activity in the right posterior quadrant.
+CLINICAL CORRELATION: There is prominent beta activity in the record. This may be due to this patient's medications or anxiety. If this patient continues to have frequent spells, an outpatient ambulatory EEG may be helpful to capture of one of her events.
+
+================================================================================
+
+pathological: abnormal, age: 44, gender: F, CLINICAL HISTORY: 92 year old right handed woman with epilepsy since her youth, post traumatic epilepsy after she was thrown from a horse. Seizure last Sunday characterized by confusion.
+MEDICATIONS: Fentanyl, Demerol, others.
+INTRODUCTION: A routine EEG was performed using the standard 10-20 electrode placement system with additional anterior temporal and a single lead EKG electrode. The patient was recorded during wakefulness and sleep. Activating procedures were not performed.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates a discontinuous pattern with prominent of generalized polyspike and wave activity as well as spike and wave activity. In some locations a bit of a polyspike can be noted in the right frontocentral region but on the whole the activity is quite symmetrical. There are brief periods of attenuation or suppression lasting to 3 seconds. On occasion there is a little bit of focality as the activity resumes with some suggestion of a bit more theta on the right. In the frontotemporal regions, however, the activity is bit more prominent on the left. Tactile stimulation of the patient does not activate the record.
+IMPRESSION: Abnormal EEG due to left anterior temporal focal slowing as well as simple partial seizures arising from the central region.
+CLINICAL CORRELATION: This EEG supports a localized mechanism for epilepsy.
+
+================================================================================
+
+pathological: normal, age: 60, gender: F, CLINICAL HISTORY: This is a 59-year-old right-handed woman with past medical history significant for dementia and asthma, who presents for worsening of forgetfulness and agitation.
+MEDICATIONS: Versed, Ativan, Dilantin.
+INTRODUCTION: A routine EEG was performed using the standard 10-20 electrode placement system with additional anterior temporal and single-lead EKG electrode. The patient was recorded while slightly responsive while sedated. Activating procedures were not performed.
+DESCRIPTION OF THE RECORD: In wakefulness there is a 10.5 Hertz 30 microvolt posterior dominant rhythm with a small amount of low voltage, frontocentral beta activity. Features of drowsiness include an increase in theta. Photic stimulation elicits a vigorous driving response. Hyperventilation increases the amplitude.
+IMPRESSION: Markedly abnormal EEG due to: 1. Predominate epileptiform activity in nearly every 10 second particularly from the right hemisphere.
+CLINICAL CORRELATION: This patient had a 7-minute behavioral episode without EEG change. This recording suggests a behavioral event rather than an electrical seizure.
+
+================================================================================
+
+pathological: abnormal, age: 72, gender: F, CLINICAL HISTORY: 79 year old right handed female with epilepsy.
+MEDICATIONS: Keppra and Lamictal.
+INTRODUCTION: Digital video EEG is performed in the lab using standard 10-20 system of electrode placement with one channel of EKG. Hyperventilation and photic stimulation are performed. The technologist noted that this patient seemed to have stable cognition throughout the EEG.
+DESCRIPTION OF THE RECORD: The record opens to a posterior dominant rhythm that reaches 9 Hz which is reactive to eye opening. There is normal frontocentral beta. Activating procedures included hyperventilation and photic stimulation that produced no abnormal discharges. The patient was recorded stage I and stage II sleep. Please note that the during stage I transition to stage II and drowsiness there were benign epileptiform transients of sleep (BETS) seen over the left and right hemisphere. Heart rate 66. Abnormal discharges: Focal slow waves seen at T3 intermittently at a frequency of 2-4 HZ and amplitude of 20-60 microvolts.
+IMPRESSION: Abnormal EEG due to: Left more than right anterior temporal slowing. Mild generalized theta slowing in wakefulness.
+CLINICAL CORRELATION: This EEG contrasts to a previous study 2 months ago, which identified right temporal sharp waves.
+
+================================================================================
+
+pathological: normal, age: 39, gender: F, CLINICAL HISTORY: 59 year old right handed woman with episodes of right hand shaking, amnestic for events, diabetes, hypertension, stroke.
+MEDICATIONS: Prednisone, Depakote.
+INTRODUCTION: Digital video EEG is performed in the postoperative care unit using standard 10-20 system of electrode placement with 1 channel of EKG. The patient initially appears to be still sedated postoperatively.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10 Hz, 60-70 microvolt posterior dominant rhythm. Mu activity is identified but testing is not performed to confirm this. Drowsiness is characterized by an increase in beta. POSTS are noted in stage I sleep. Hyperventilation produces an increase in amplitude in the background. Photic stimulation is performed as the patient is drifting off to sleep and does not activate the record.
+IMPRESSION: Abnormal EEG for an adult of this age due to: A small amount of background theta. A somewhat disorganized background.
+CLINICAL CORRELATION: This EEG reveals evidence of focal cerebral in the left anterior temporal region, which is nonspecific in regards to etiology. No seizures or epileptiform discharges were seen.
+
+================================================================================
+
+pathological: abnormal, age: 24, gender: F, CLINICAL HISTORY: 32 year old female with epilepsy since the age of 10, with tonic-clonic seizures. Last seizure was March 2009. This was an outpatient study for a 32-year-old female.
+MEDICATIONS: Clozapine, Divalproex, Levothyroxine, Topiramate
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel EKG. Hyperventilation and photic stimulation are performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is an interhemispheric asymmetry with a 9 Hz alpha rhythm sometimes disrupted on the right in addition, there is some focal slowing from the right hemisphere. In wakefulness there are high amplitude right anterior temporal spike and slow wave complexes and bursts and trains of right anterior temporal sharp waves. Testing is performed including a request for the patient to remember a word during one of these prolonged discharges, which is compatible with an electrographic seizure. The patient is able to remember a word during the discharge.
+IMPRESSION: Abnormal EEG due to: 1. Generalized slow waves. 2. Focal sharp waves in the left frontal region, later becoming blunted; but continues to become prominent during wakefulness. 3. Focal slower waves in the left centro-frontal region. 4. Lack of faster frequencies over the right hemisphere.
+CLINICAL CORRELATION: These findings can be correlated with imaging. A focal mechanism for seizures should be considered.
+
+================================================================================
+
+pathological: abnormal, age: 60, gender: F, CLINICAL HISTORY: 70 year old woman presenting with a syncopal episode that lasted about 2-3 minutes and then returned to baseline with tongue biting. No bladder or bowel incontinence. No history of seizures in the past.
+MEDICATIONS: Lovastatin, Phenytoin, Seroquel.
+INTRODUCTION: Digital video EEG was performed at bedside using standard 10-20 system of electrode placement with 1 channel EKG. The patient is somewhat somnolent.
+DESCRIPTION OF THE RECORD: The posterior dominant rhythm consists of a well formed and modulated low to moderate amplitude 11 Hz alpha activity that attenuates with eyes opening. There is an anterior to posterior frequency amplitude gradient. Lambda waves are occasionally captured. During sleep, vertex waves, sleep spindles, K complexes, and POSTS (positive occipital sharp transients of sleep) are captured. Hyperventilation was not performed. Photic stimulation results in symmetrical occipital driving. A regular rate is noted on the single EKG lead.
+IMPRESSION: Abnormal EEG due to: Subtle left temporal focal theta.
+CLINICAL CORRELATION: No epileptiform features were identified. A normal EEG does not exclude a diagnosis of epilepsy. The prominent beta activity described above may be due to this patient's medications.
+
+================================================================================
+
+pathological: abnormal, age: 53, gender: F, CLINICAL HISTORY: 48 year old right handed woman, with intracranial hemorrhage, cerebral hemorrhage, and dizziness.
+MEDICATIONS: Lisinopril, donepezil, atorvastatin.
+INTRODUCTION: Digital video EEG was performed at bedside using standard 10-20 electrode placement system with additional anterior temporal and single-lead EKG electrodes. No activating procedures were performed. The patient was recorded while slightly lethargic.
+DESCRIPTION OF THE RECORD: In the most alert state, the alpha rhythm is 9-10 Hz in frequency, 20-40 microvolts in amplitude seen in the occipital region, which attenuates with eye opening. There is a small amount of low amplitude, frontal central beta activity which is distributed symmetrically. Hyperventilation results in symmetric slowing of the background. Photic stimulation was performed at multiple flash frequencies and results in a symmetric driving response. Heart rate is 70-80 beats per minute.
+IMPRESSION: Very minimally abnormal EEG due to: 1. Subtle theta in the left temporal region.
+CLINICAL CORRELATION: This is a normal awake and sleep EEG. No seizures or epileptiform discharges were seen. The patient's event in which she was unresponsive had no EEG correlate. As such, it is consistent with the diagnosis of nonepileptic psychogenic event.
+
+================================================================================
+
+pathological: abnormal, age: 43, gender: F, CLINICAL HISTORY: A 63-year-old woman with a syncopal event after leaving the casino, intermittent positional dizziness, vertigo, numbness. History of chronic obstructive pulmonary disease (COPD), hypertension, transient ischemic attack (TIA) at age 40. This is an outpatient EEG.
+MEDICATIONS: Dilantin, Phenobarbital.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel of EKG. This is an awake and asleep EEG.
+DESCRIPTION OF THE RECORD: The record opens to a well-defined posterior dominant rhythm that reaches 9 Hz which is reactive to eye opening. There is normal frontocentral beta. The patient is recorded mainly in wakefulness only. Activating procedures produced no abnormal discharges. Heart rate 76.
+IMPRESSION: This is a normal awake only 22-minute electroencephalogram. No epileptiform discharges were captured, however, stage II sleep was not recorded. If clinical indications for seizures persists, a repeat study with stage II sleep may be of benefit. Excess beta could be secondary to medication effect such as benzodiazepines or barbiturates.
+CLINICAL CORRELATION: These findings are congruent with the MRI demonstrating a subcortical MCA infarct.
+
+================================================================================
+
+pathological: normal, age: 70, gender: F, CLINICAL HISTORY: The patient is a 58-year-old female with episodes of seizure-like activity. When she tried to get up, had shaking of left arms followed by shaking of her right upper and lower extremities for a minute. This was followed by post event confusion for 5 minutes.
+MEDICATIONS: Fentanyl, Ativan.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 electrode placement system with additional anterior temporal and single-lead EKG electrodes. The patient was recording during wakefulness and drowsiness. Activating procedures including photic stimulation and hyperventilation were performed.
+DESCRIPTION OF THE RECORD: The background EEG is slow and disorganized with diffuse theta. There is a glimpse of a 9 Hz alpha rhythm. There are posteriorly predominant bilateral triphasic waves noted which are ameliorated by tactile stimulation. Features of drowsiness include an increase in background slowing. Photic stimulation does not activate the record.
+IMPRESSION: Abnormal EEG due to: independent bilateral anterior temporal focal slow waves.
+CLINICAL CORRELATION: No epileptiform features were identified. A normal EEG does not exclude a diagnosis of epilepsy. If additional information is needed, either a study capturing sleep or comparison with patient's childhood EEGs is suggested.
+
+================================================================================
+
+pathological: normal, age: 31, gender: F, CLINICAL HISTORY: 51 year old right handed woman, with past nocturnal tonic clonic seizures. Seizure-free for many years. The patient had an episode earlier this year with right sided numbness which she describes as much different than the seizure she had many years ago. She has hyperlipidemia.
+MEDICATIONS: Dilantin, morphine, lorazepam.
+INTRODUCTION: The recording was performed according to the standard 10-20 system with the additional T1 and T2 electrodes and a single EKG lead. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In the most alert state, alpha rhythm is 9.5-10 Hz in frequency seen in the occipital region, which attenuates with eye opening. There is a small amount of low amplitude, frontocentral beta activity, which is distributed symmetrically. Drowsiness is characterized by disappearance of the alpha rhythms, slowing of the background, and absence of muscle and eye blink artifact. Hyperventilation results in symmetrical slowing of the background. Photic stimulation was performed at multiple flash frequencies and results in a symmetric driving response. Heart rate is 70 beats per minute.
+IMPRESSION: Normal wake and asleep EEG.
+CLINICAL CORRELATION: No focal or epileptiform features were identified in this record. Multiple normal variants were identified. This was a somewhat cold environment, and shiver artifact was also noted.
+
+================================================================================
+
+pathological: abnormal, age: 22, gender: F, CLINICAL HISTORY: 23 year old right handed woman with a learning disability and recurrent seizures in sleep with incontinence, tongue biting, and migraine headaches.
+MEDICATIONS: Keppra, Topamax, __________, Lexapro, Coreg, and ceftriaxone.
+INTRODUCTION: The recording was performed according to the standard 10/20 system with additional T1-T2 electrodes and a single EKG lead. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness there is a well defined 10 Hz, 40 microvolt, posterior dominant rhythm with a modest amount of low voltage frontal central beta. Hyperventilation is performed early in the record increasing the amplitude off the background, as well as increasing the beta and theta. Features of drowsiness include anterior spread of the alpha rhythm. Photic stimulation elicits a driving response.
+IMPRESSION: Mildly abnormal EEG due to: 1. Beta activity in the background. 2. Mild excess
+CLINICAL CORRELATION: No epileptiform features were identified. A high amplitude EEG is a normal finding and does not represent pathology. If seizures are an important consideration, a followup study capturing sleep is suggested.
+
+================================================================================
+
+pathological: abnormal, age: 23, gender: F, CLINICAL HISTORY: A 42-year-old woman with mitral valve prolapse, paroxysmal ventricular tachycardia, and recent Achilles tendon repair with episodes of staring, spacing out, and depersonalization.
+MEDICATIONS: Lamictal, Zonisamide.
+INTRODUCTION: The recording was performed according to the standard 10-20 system with additional T1 and T2 electrode and a single EKG lead. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: As the tracing begins, the patient is awake with primarily a pattern with generous, diffuse beta, some underlying more rhythmic 3 Hz to 4 Hz activity and intermittent, paroxysmal bursts of 11 Hz activity. In addition, there are also bursts of more sharply contoured, 5 Hz activity in the background which is bilaterally present, frontally predominant. Photic stimulation is performed early in the record and may, in fact, accentuate some paroxysmal frontal beta and the 5 Hz theta frequency activity. Although it is difficult to completely assess the patient, there may be an 11 Hz alpha rhythm in the background versus part of the entire background. In terms of eye opening and eye closure, there is no consistent pattern that suggests an alpha rhythm but this is a difficult to evaluate, handicapped young woman. The individual remains awake throughout much of the record with primarily a beta and theta pattern without the additional paroxysmal bursts of 5 Hz or 11 Hz activity or without so many of the additional bursts of paroxysmal activity. At the close of the record, again, paroxysmal approximately 12 Hz activity is observed in the background. The primary peak is really at 11 Hz overall and there may have been a beta buzz of 22 Hz activity just prior to the 11 Hz activity.
+IMPRESSION: Normal EEG in wakefulness.
+CLINICAL CORRELATION: This EEG is better organized than the previous EEG which was recorded in April for a seizure. Neither of these EEGs identified epileptiform activity.
+
+================================================================================
+
+pathological: normal, age: 39, gender: F, CLINICAL HISTORY: A 26-year-old woman with complaints of dizziness with lower extremity weakness in March 2011 and an episode of loss of consciousness and fall in August of 2011 diagnosed with vertigo and inner ear infection.
+MEDICATIONS: Vancomycin, Aspirin, Protonix, Insulin, Heparin, Isosorbide, Cefepime, Amlodipine.
+INTRODUCTION: Digital video routine EEG was performed using the standard 10-20 electrode placement system with additional anterior temporal and single-lead EKG electrode. The patient was recorded while lethargic. Activating procedures were not performed.
+DESCRIPTION OF THE RECORD: As the tracing begins the patient is in stage 2 sleep. There is generous beta. In wakefulness there is an 11 Hz alpha rhythm of 50 microvolts. Without stimulation she drifts back to sleep and hyperventilation is consequently not performed. The majority of the record includes generous stage 2 sleep with vertex waves, POSTS, and spindles. The patient Is awakened for photic stimulation. There is a driving response, but again she is struggling to stay awake during photic stimulation.
+IMPRESSION: Abnormal EEG due to multifocal left hemisphere and right hemisphere sharp waves, as well as triphasic discharges and generalized slow disorganized background.
+CLINICAL CORRELATION: There is no epileptiform features identified. This EEG demonstrated multiple, youthful patterns, including hypnagogic hypersynchronous in the transition to sleep. There were no epileptiform features noted. __________________________
+
+================================================================================
+
+pathological: normal, age: 45, gender: F, CLINICAL HISTORY: 22 year old left handed female with history of sarcoidosis, rheumatic fever at age 10 and migraines with first seizure on 09/02/2012 described as tonic clonic, lasting 2 to 3 minutes, stopped and started, post ictal for 20 minutes.
+MEDICATIONS: Neurontin, Actonel, Carbamazepine
+INTRODUCTION: â Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel of EKG. Hyperventilation and photic stimulation were completed.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates a reasonably well organized pattern on the right with a low voltage 9 Hertz alpha rhythm. The left hemisphere demonstrates intermittent, somewhat paroxysmal rhythmic delta. This is sharply contoured with a phase reversal at T1. As the patient becomes a little bit drowsy some of it shifts a bit posteriorly. Photic stimulation is performed at the end of the record producing scant driving. The focal slowing Is In the left mid to posterior temporal region at the end of the record as she becomes drowsy.
+IMPRESSION: Abnormal EEG due to continuous prefrontal slowing, as well as some left frontal temporal slowing. In addition, there is some intermittent frontal FIRDA activity.
+CLINICAL CORRELATION: The vigorous driving response. the wicket, and the generous beta are all normal variants. If epilepsy is an important consideration a follow up study may be performed with more extensive sleep.
+
+================================================================================
+
+pathological: normal, age: 32, gender: F, CLINICAL HISTORY: 43 year old woman with HIV disease, hepatitis C, epilepsy, stroke. The patient was observed to have jerking movements while awake associated with drooling.
+MEDICATIONS: Methadone, Wellbutrin, gabapentin, Vistaril, Risperdal, Topamax, albuterol, and Advair.
+INTRODUCTION: A routine EEG was performed using a standard 10-20 electrode placement system with additional anterior temporal and single lead EKG electrode. The patient was recorded during limited wakefulness and sleep. Activating procedures, included photic stimulation.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates continuous, high amplitude left frontal delta which is periodic in nature. There is a bit of faster frequency activity picked at T1 and at 7 but there are also some left frontal or frontotemporal sharp waves associated with these activities. The high-amplitude delta can be reviewed at a slower paper speed and does not have frequency evolution. Its overall frequency is 2 Hz. As times there is a suggestion of an 8.3 Hz alpha rhythm in the right posterior quadrant but there is significant slowing in the right frontal region. At times the delta in the left posterior quadrant is slower than that in the anterior quadrant.
+IMPRESSION: This EEG abnormal due to: 1. Left temporal sharp waves with a question of a pair of temporal sharp waves on the right.
+CLINICAL CORRELATION: This EEG reveals evidence of focal cerebral dysfunction in the bilateral anterior temporal regions, which is nonspecific in regards to etiology, but may be due at least in part to the previous stroke. No seizures or epileptiform discharges were seen.
+
+================================================================================
+
+pathological: abnormal, age: 67, gender: F, CLINICAL HISTORY: 41 year old female with epilepsy since 2000, status post childhood head trauma. Seizure free since March 11, 2010. Asymmetric limb length.
+MEDICATIONS: Versed, Vecuronium, Ativan
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 electrode placement system with additional temporal and single lead EKG electrode. The patient was recorded in wakefulness and sleep. Activating procedures, including hyperventilation and photic stimulation, were performed.
+DESCRIPTION OF THE RECORD: This is a very low-voltage, relatively featureless pattern. It is intermittently obscured by muscle artifact. There is some very low voltage, slow delta, and muscle artifact noted. Stimulation of the patient produces an increase in muscle.
+IMPRESSION: Abnormal EEG due to: Focal slowing in the left frontal region. Generalized low amplitude slow waves with lack of reactivity.
+CLINICAL CORRELATION: The alpha squeak phenomenon and the vigorous driving are both normal phenomenon. If this individual is thought to have seizures, a more prolonged study may be helpful to characterize epileptiform activity. If these are thought to be confusional spells, outpatient EEG monitoring can be helpful.
+
+================================================================================
+
+pathological: normal, age: 21, gender: F, CLINICAL HISTORY: 41 year old right handed woman with episodes lasting 10-15 minutes with eyes rolling back in head, head turning to the left, confusion, seizure versus nonepileptic seizure.
+MEDICATIONS: Ampicillin, Ativan, others.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel of EKG. Hyperventilation and photic stimulation are performed. Sleep stage I is recorded.
+DESCRIPTION OF THE RECORD: The record opens to an ill defined posterior dominant rhythm at 9-10 Hz which is reactive to eye opening. There is a normal amount of frontal central beta seen throughout the recording. It seems that she has increased beta activity due to head rocking artifact. Activating procedures, including hyperventilation and photic stimulation produced no abnormal discharges.
+IMPRESSION: Normal low voltage EEG.
+CLINICAL CORRELATION: No focal nor epileptiform features were noted.
+
+================================================================================
+
+pathological: abnormal, age: 88, gender: F, CLINICAL HISTORY: This is a 72-year-old female admitted with syncope and a sudden change in mental status after a code with tachycardia and hypertension.
+MEDICATIONS: Depakote, Norvasc, Simvastatin.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel of EKG. The patient was experiencing clenching of her jaw and could not relax during the EEG. She also demonstrated eye flutter. Hyperventilation and photic stimulation were attempted.
+DESCRIPTION OF THE RECORD: In wakefulness, the background EEG includes a low voltage pattern with generous beta. Hyperventilation serves to increase the amplitude in the background. Prominent Wicket is identified from the left to the right temporal region. Some to this is exquisitely focal at T3. Photic stimulation elicits a driving response.
+IMPRESSION: Abnormal EEG due to: Marked background slowing. A slow, periodic complex in the right occipital or parietal region which improves over time. Right posterior focal slowing.
+CLINICAL CORRELATION: No epileptiform features are observed. A normal EEG does not exclude a diagnosis of epilepsy and if further information is needed to characterize this patient's epilepsy, a follow up study is suggested .
+
+================================================================================
+
+pathological: normal, age: 63, gender: F, CLINICAL HISTORY: 46 year old woman with past medical history of seizures, first ones in 1989 and none until 2000, also headaches and asthma.
+MEDICATIONS: Diltiazem, Neurontin, hydralazine, Ativan and trazodone.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel of EKG. Photic simulation was completed. This is an awake and briefly drowsy record.
+DESCRIPTION OF THE RECORD: The background EEG is well organized with a 10.5 Hz, 50 mV posterior dominant rhythm. Features of drowsiness include attenuation of the alpha rhythm and slow rolling eye movements. Hyperventilation produces an increase in amplitude in background. Photic stimulation elicits a vigorous driving response.
+IMPRESSION: This is a normal awake and asleep 21-minute EEG. The lack of epileptiform discharges in a routine EEG does not preclude the clinical diagnosis of epilepsy.
+CLINICAL CORRELATION: No epileptiform features were identified. Normal EEG does not exclude a diagnosis of epilepsy. If seizures are an important consideration, a repeat tracing capturing deeper stages of sleep is suggested.
+
+================================================================================
+
+pathological: abnormal, age: 19, gender: F, CLINICAL HISTORY: 44 year old woman with epilepsy, seizures characterized by ringing in the right ear, dizziness, and woke up with tonic-clonic activity.
+MEDICATIONS: Morphine, Oxycodone, Narcan, Insulin, Morphine, Amlodipine, Metoprolol, Lovenox
+INTRODUCTION: A digital video EEG was performed in the lab using the standard 10-20 system of electrode placement with one channel of EKG. Hyperventilation and photic stimulation were completed. This is an awake and asleep record.
+DESCRIPTION OF THE RECORD: The background EEG is somewhat disorganized. There is a glimpse of an 11 Hz alpha rhythm. There is a bit more variability in the alpha rhythm than would otherwise be expected. There is excess background theta. As the patient becomes a bit drowsy, there is occasional focal slowing characterized by subtle underlying theta or delta from the left hemisphere. Deeper stages of sleep were not sustained. Hyperventilation did not significantly activate the record. Heart rate 108 BPM.
+IMPRESSION: This is a normal awake and drowsy 28-minute EEG. Excess beta could be secondary to medication effect such as benzodiazepines or barbiturates. No epileptiform discharges were captured; however, the patient's sleep was not recorded. If clinical indications for seizures persists, a study with stage II sleep may be of benefit.
+CLINICAL CORRELATION: No epileptiform features were identified in the record. A normal EEG does not exclude a diagnosis of epilepsy. Because this was the patient's third normal EEG, long-term video EEG monitoring was initiated.
+
+================================================================================
+
+pathological: normal, age: 57, gender: F, CLINICAL HISTORY: A 53-year-old woman with seizures described as pain in the stomach, lightheadedness, foaming at the mouth, eyes rolled back, with a history of hypertension, schizophrenia, bipolar disease, anxiety, and diabetes.
+MEDICATIONS: Lovastatin, Phenytoin, Seroquel.
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system with additional anterior temporal and single-lead EKG electrode. The patient was recorded in wakefulness and sleep. Activating procedures including photic stimulation were performed and hyperventilation as well.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10-Hz alpha rhythm with a generous amount of low-voltage frontocentral beta. Drowsiness is characterized by attenuation of the alpha rhythm with slow-rolling eye movements and central theta. Stage II sleep was not sustained. Hyperventilation produces an increase in amplitude of the background. Photic stimulation was performed while the patient was drifting in and out of sleep and did not significantly activate the record. Heart rate 96 bpm.
+IMPRESSION: Abnormal EEG due to the lack of any normal electrical cerebral activity.
+CLINICAL CORRELATION: This is a normal awake and asleep EEG. No seizures or epileptiform discharges were seen. Please note that a normal EEG does not exclude the diagnosis of epilepsy. Prolonged recording may aid in eliciting epileptiform discharges.
+
+================================================================================
+
+pathological: normal, age: 29, gender: F, CLINICAL HISTORY: A 19-year-old right-handed woman with epilepsy since age 13, patient had difficulty recalling or describing seizures. Last seizures include loss of consciousness and postictal confusion. Date of last seizure unclear. Currently 5 months' pregnant.
+MEDICATIONS: Depakote, Ativan, Keppra, and others.
+INTRODUCTION: Digital video EEG was performed at bedside using the standard 10-20 system of electrode placement with 1 of EKG. The patient is intubated and poorly responsive. Hyperventilation and are performed.
+DESCRIPTION OF THE RECORD: The posterior dominant rhythm consists of a well formed and modulated low to moderate amplitude 10 Hz alpha activity that attenuates with eyes opening. There is an anterior to posterior frequency amplitude gradient with faster frequencies at lower amplitudes anteriorly. During drowsiness, POSTS (positive occipital sharp transients of sleep) and vertex waves are captured. Hyperventilation produces several bursts of diffuse polymorphic delta activity as well as mild symmetrical background slowing. Photic stimulation results in occipital driving at multiple flash frequencies. A single EKG lead reveals a regular heart rate.
+IMPRESSION: Normal awake and sleep EEG and 3 non-epileptic events.
+CLINICAL CORRELATION: These findings may be correlated with clinical history and imaging. They are congruent with the MRI.
+
+================================================================================
+
+pathological: normal, age: 63, gender: F, CLINICAL HISTORY: 81 year old right handed woman with depression, osteopenia, epilepsy, admitted with recurrent focal seizures one year after she stopped her seizure medication.
+MEDICATIONS: Dilantin, Norvasc, Coreg, and others.
+INTRODUCTION: A routine EEG was performed using standard 10-20 electrode placement system with the addition of anterior temporal and EKG electrode. The patient was recorded in wakefulness and stage I and stage II sleep. Activating procedures included hyperventilation and photic stimulation.
+DESCRIPTION OF THE RECORD: The record opens to a well-defined posterior dominant rhythm which is 9 Hz which is reactive to eye opening. There is some frontal central beta. The patient is recorded in wakefulness. Activating procedures were not performed. Heart rate 78.
+IMPRESSION: This EEG demonstrates multiple normal variants for a young adult.
+CLINICAL CORRELATION: This is a normal awake and asleep EEG with no seizures or epileptiform discharges. The episodes captured above had no EEG correlate and are consistent with nonepileptic events. No seizure.
+
+================================================================================
+
+pathological: normal, age: 39, gender: F, CLINICAL HISTORY: 49 year old woman status post treatment of subarachnoid hemorrhage with dysconjugate gaze and unresponsive to verbal stimulation.
+MEDICATIONS: Dexamethasone, Lovenox and metoprolol.
+INTRODUCTION: A digital EEG was performed in the laboratory using the standard International 10-20 System of electrode placement in addition to T1 and T2 electrodes and 1 channel of EKG monitoring, hyperventilation and photic stimulation were performed. This tracing captures wakefulness through drowsiness.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9 Hz alpha rhythm. There is generous beta. The patient seems to be very anxious during the EEG and is at times inattentive. Some sections of the record demonstrate excess theta in apparent wakefulness. Vertex waves were noted in stage 1 sleep. In later sections of the record, in wakefulness, the patient was moving about and the EEG was somewhat obscured by artifact. Photic stimulation did elicit a bilateral driving response. Heart rate 55 BPM.
+IMPRESSION: Abnormal EEG due to: Excess theta. Shifting slowing, particularly in the right hemisphere, some of which is sharply contoured, particularly at T4.
+CLINICAL CORRELATION: No epileptiform features were observed. Normal EEG does not exclude a diagnosis of epilepsy. If this patient's epileptic seizures are not well defined, a followup study capturing deeper stages of sleep is suggested.
+
+================================================================================
+
+pathological: abnormal, age: 20, gender: F, CLINICAL HISTORY: 61 year old right handed female with right parietal stroke, left hygroma, admitted with encephalopathy and weakness.
+MEDICATIONS: Unclear. No longer Dilantin.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel of EKG. Hyperventilation and photic simulation were performed. This is an awake and sleep record.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10 Hz alpha rhythm. Hyperventilation accentuates a focal slowing in the left mid temple region. Stage 2 includes vertex K-complexes, spindles, and POSTS. Photic stimulation elicits a driving response bilaterally. Heart rate 80 BPM.
+IMPRESSION: Abnormal electroencephalogram due to single right frontocentral sharp wave in addition to right mid temporal continuous focal slowing and breach.
+CLINICAL CORRELATION: This EEG reveals evidence of focal cerebral dysfunction in the left mid temporal region, which is nonspecific in regards to etiology. No seizures or epileptiform discharges were clearly seen. Please note that BETS were noted during this recording.
+
+================================================================================
+
+pathological: abnormal, age: 62, gender: F, CLINICAL HISTORY: 55 year old right handed woman with life long epilepsy and learning disability, now with 4 tonic-clonic seizures this past month and staring spells in the clinic.
+MEDICATIONS: Citalopram, Alprazolam, Temazepam, Amantadine, Fluphenazine
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel of EKG. Hyperventilation and photic stimulation are performed. This Is an awake through stage 2 sleep record.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates a markedly abnormal pattern. The activity from the left hemisphere is markedly suppressed and slow. There is a breach rhythm identified on the right. In addition, throughout much of the record the activity is quite slow in the right frontal region but there is some beta accentuation in the right frontal region as well as a somewhat periodic sharp wave maximum at 4. Stimulation of the patient does produce some artifact as well as a small amount of rhythmic activity in the right hemisphere but this is difficult to discern at the left hemisphere and at both hemispheres, the use of slow paper speed is necessary to see changes. There is variability in the right hemisphere.
+IMPRESSION: Abnormal EEG due to very frequent left anterior temporal and independent right anterior temporal sharp waves in wakefulness and sleep, as well as focal slowing in those regions.
+CLINICAL CORRELATION: The features described above are nonspecific. There are no definitive epileptiform features. If epilepsy is an important consideration, a follow-up study may be of value.
+
+================================================================================
+
+pathological: normal, age: 49, gender: F, CLINICAL HISTORY: The patient is a 50-year-old woman with a history of a traumatic brain injury and subsequent seizures. Her seizures are characterized as loss of consciousness, urinary incontinence, and generalized convulsions lasting approximately 3 to 4 minutes.
+MEDICATIONS: Abilify, Benicar, Elavil, Astra Pro (?), Benadryl, Claritin, Trazodone, Veramyst, Ventolin, Gabapentin, Claritin,
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system with additional anterior temporal and single lead EKG electrode. The patient was recorded in wakefulness and stage I sleep. Activating procedures, including hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10 Hz alpha rhythm with a small amount of low voltage, frontal central beta. Features of drowsiness include anterior spread of the alpha rhythm and an increase in beta. Hyperventilation does not activate the record. Photic stimulation elicits bilateral driving.
+IMPRESSION: This is a normal awake and asleep 22- minute EEG. Lack of epileptiform discharges does not preclude a clinical diagnosis of epilepsy.
+CLINICAL CORRELATION: This is a limited normal awake EEG. No seizures were seen.
+
+================================================================================
+
+pathological: abnormal, age: 54, gender: F, CLINICAL HISTORY: 21 year old right handed female with epilepsy since 2007 with abnormal lesions found on MRI. Last seizure 2 weeks ago.
+MEDICATIONS: Vimpat, Keppra, Lamictal, Plavix, aspirin, and others.
+INTRODUCTION: A routine EEG was performed using the standard 10-20 system of electrode placement with added channel anterior temporal and an EKG electrode. The patient was recorded during wakefulness and sleep. Activating procedures included photic stimulation.
+DESCRIPTION OF THE RECORD: In wakefulness, the background EEG includes an 8.7 hertz alpha rhythm with a small amount of low voltage, frontocentral beta. Drowsiness is characterized by slow rolling eye movements and occasional bursts of frontal delta. Sleep was not sustained. Hyperventilation was not feasible. Photic stimulation elicited scant driving. Heart rate was 78.
+IMPRESSION: Abnormal EEG due to: 1. Intermittent left temporal slow waves.
+CLINICAL CORRELATION: There were no epileptiform features identified. The background is within normal limits. If epilepsy is an important consideration, a more prolonged study capturing one of her events is suggested.
+
+================================================================================
+
+pathological: normal, age: 46, gender: F, CLINICAL HISTORY: 62 year old right handed female with focal seizures found to have a left parasagittal meningioma status post resection, left parietal frontal craniectomy.
+MEDICATIONS: Gabapentin, Provera, Excedrin, ibuprofen, Dulera, may others.
+INTRODUCTION: Digital video EEG is performed at the bedside using standard 10-20 system of electrode placement with one channel of EKG. This was an awake record with photic stimulation.
+DESCRIPTION OF THE RECORD: The background EEG is a very low voltage, scant, 9.5 Hz alpha rhythm. There is a small amount of bilateral background slowing and a slight amount of shifting asymmetry. Photic stimulation does not active the record.
+IMPRESSION: Abnormal EEG due to: 1. Frontally predominant 3-5 hertz spike in wave activity. 2. Occasional spike in wave discharge which may be a little bit more asymmetric or posteriorly predominant
+CLINICAL CORRELATION: Although this remains a prominently epileptiform EEG in sleep, no seizures were recorded and the overall pattern was improving. Of note, the patient was following commands and was out of bed although confused by the end of the EEG session on the 30th.
+
+================================================================================
+
+pathological: normal, age: 57, gender: F, CLINICAL HISTORY: 84 year old right handed female with bilateral subdural 15 days ago with bur holes, now returned for reaccumulation status post left crania, now with change in mental status.
+MEDICATIONS: Mirtazapine, Lisinopril, Hydrochlorothiazide, Oxcarbazepine, Naproxen.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel of EKG. Photic simulation was performed. This is an awake and asleep record.
+DESCRIPTION OF THE RECORD: In wakefulness, the background EEG is well organized with symmetric reactive 10 Hz, 50-70 microvolt alpha rhythm. Drowsiness is characterized by attenuation of the alpha rhythm. Deeper stages of sleep are not sustained. Hyperventilation produces an increase in the amplitude of the background. Photic stimulation elicits subtle bilateral driving.
+IMPRESSION: Abnormal EEG due to: Focal slowing in the right anterior temporal region accentuated by hyperventilation.
+CLINICAL CORRELATION: This EEG supports a severe bihemispheric disturbance of cerebral dysfunction affecting the right hemisphere more than the left. No seizures were noted.
+
+================================================================================
+
+pathological: normal, age: 75, gender: F, CLINICAL HISTORY: 57 year old right handed woman with a history of schizophrenia, memory disorder, hypertension, alcohol abuse, stroke, high cholesterol, and seizures who presented with seizures described as shaking with loss of consciousness, today having complaints of dizziness and headaches.
+MEDICATIONS: Prozac, Folate, Cyclobenzaprine
+INTRODUCTION: Digital video EEG was performed at the bedside in the ICU using standard 10-20 system with one channel EKG. The patient was awake.
+DESCRIPTION OF THE RECORD: In wakefulness, the background EEG is slow and disorganized. There is an asymmetry noted. There is a bit more faster frequency activity noted in the left hemisphere, particularly in the left frontal region compared to the right. With stimulation, there is an alerting response and an 8 Hz alpha rhythm is identified bilaterally. As the patient drifted in and out of sleep, there was shifting in delta activity but the activity is a bit slower on the right compared to the left. Features of drowsiness included an increase in background slowing. Heart rate 60 bpm.
+IMPRESSION: This is an abnormal EEG for an adult of this age due to: A small amount of background theta. A small amount of disorganization.
+CLINICAL CORRELATION: This EEG reveals a lack of normal electrocerebral activity; however, there is a marked amount of multi-electrode artifact which makes it difficult to make any certain conclusions about the underlying electrical patterns. No seizures or overt epileptiform activity were seen.
+
+================================================================================
+
+pathological: normal, age: 57, gender: F, CLINICAL HISTORY: 21 year old right handed female with epilepsy since 2007 with abnormal lesions found on MRI. Last seizure 2 weeks ago.
+MEDICATIONS: Zofran, Lovenox, ASA, Lovenox
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel of EKG. This is an awake and drowsy record. Hyperventilation and photic simulation are completed.
+DESCRIPTION OF THE RECORD: In wakefulness, the EEG is somewhat slow. In addition, there is an apparent breach rhythm present, but not prominent on the right with higher amplitude activity on that side. Intermittent focal slowing is noted on the right with some sharp wave contours, delta in the right central temporal region. Alerting seems to ameliorate this. Photic stimulation elicits scant bilateral driving. Heart rate 66 bpm.
+IMPRESSION: Normal awake and drowsy EEG. No seizures or epileptiform activity was seen.
+CLINICAL CORRELATION: Based on this initial study, long-term video EEG monitoring was initiated.
+
+================================================================================
+
+pathological: abnormal, age: 21, gender: F, CLINICAL HISTORY: 45 year old woman with unsteady gait and bladder dysfunction for 10 days. Past history of lead poisoning, mental retardation, obstructive sleep apnea, bipolar disease, and kidney impairment.
+MEDICATIONS: Oxcarbazepine.
+INTRODUCTION: PROCEDURE A routine EEG was performed using the 10/20 standard electrode placement system along with anterior temporal and EKG electrodes. Wakefulness and stage 1 sleep were recorded. Activation procedures with photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.5 Hz, symmetric reactive alpha rhythm. Alpha squeak is identified. There is a subtle driving response noted in photic stimulation. Drowsiness is characterized by an increase in theta. Hyperventilation produces a small increase in amplitude of the background.
+IMPRESSION: This is a normal sleep EEG.
+CLINICAL CORRELATION: The right temporal slowing could be suggestive of an underlying structural abnormality in the right hemisphere or right temporal dysfunction. No epileptiform abnormalities are identified in this record. No seizures were captured. This does not rule out the diagnosis of epilepsy or intermittent seizures. Clinical correlation is recommended.
+
+================================================================================
+
+pathological: normal, age: 25, gender: F, CLINICAL HISTORY: A 59-year-old woman with a history of nocturnal seizures and incontinence with recent evidence of loss of consciousness.
+MEDICATIONS: Current medications include Depakote, Dilantin, __________ and others.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel EKG. Hyperventilation and photic stimulation are performed. This is an awake EEG.
+DESCRIPTION OF THE RECORD: In stage II sleep, there are vertex waves, K-complexes, spindles, and posts. The technologist alerts the patient for hyperventilation, producing an alpha rhythm of 9 Hz. Hyperventilation does not otherwise activate the record and the patient drifts in and out of stage II sleep with multiple brief arousals. Photic stimulation elicited a driving response despite the fact that the patient was drifting off to sleep. Heart rate: 60 beats per minute.
+IMPRESSION: Abnormal EEG due to: Right anterior temporal focal slowing.
+CLINICAL CORRELATION: No focal or epileptiform features were identified in this EEG. The muscle twitch monitor was able to capture the typical symptoms that this patient was experiencing.
+
+================================================================================
+
+pathological: normal, age: 51, gender: F, CLINICAL HISTORY: A 44-year-old woman who was treated with Levaquin for a sinus infection and began to have increasing small seizure-like symptoms characterized by an electrical feeling followed by a spacey feeling. The patient then began to take more Ativan.
+MEDICATIONS: Tegretol, Phenobarbital, Diltiazem, Atenolol
+INTRODUCTION: The recording was performed according to a standard 10-20 system with additional T1 and T2 electrodes and a single EKG lead. Both hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: The posterior dominant rhythm consists of polymorphic moderate amplitude 10.5-11 Hz alpha activity that attenuates with eyes opening. There is an anterior to posterior frequency amplitude gradient with faster frequencies at lower amplitudes anteriorly. Both slow and fast alpha variant are captured. Diffuse excess beta is observed. During sleep symmetrical vertex waves, sleep spindles, K-complexes and POSTS (positive occipital sharp transient of sleep) are captured. Hyperventilation is performed with good effort and produces mild diffuse background slowing. Step photic stimulation results in symmetrical occipital driving at multiple flash frequencies. No focal slowing or epileptiform discharges are captured. A regular heart rate is noted on a single EKG lead.
+IMPRESSION: This is a normal awake, only 23-minute EEG. No epileptiform discharges were captured, however, stage 2 sleep was not recorded. If clinical indication for seizure persists, a repeat study with stage 2 sleep may be of benefit. Excess beta could be secondary to medication effect such as benzodiazepines or barbiturates.
+CLINICAL CORRELATION: This patient's sleep pattern with frequent transitions between stage I and stage II sleep and prominent snoring may be part of an underlying sleep disturbance and can contribute to the nocturnal seizures. The asynchronous sleep wave forms may be correlated with imaging. No definitive epileptiform findings were noted, however.
+
+================================================================================
+
+pathological: abnormal, age: 48, gender: F, CLINICAL HISTORY: 51 year old right handed woman with depression, anxiety, schizophrenia and epilepsy. Seizures are characterized by shaking with tongue biting and incontinence, last seizure was 1 week ago.
+MEDICATIONS: Lamictal, Keppra
+INTRODUCTION: A routine EEG was performed using the standardized 10/20 electrode placement system with an addition of an EKG lead. The patient was recorded during wakefulness and drowsiness and activating procedures included photic stimulation.
+DESCRIPTION OF THE RECORD: The drowsy state includes generous beta and low-voltage theta. Vertex waves appear, as do spindles. Brief stimulation of the patient produces a brief alerting with theta but sustained wakefulness was not identified. Photic stimulation is performed while the patient is drifting in and out of sleep and did not activate the record.
+IMPRESSION: Abnormal EEG due to: Subtle focal slowing from the left hemisphere.
+CLINICAL CORRELATION: No epileptiform features are identified. Although normal values for subjects of this age are not so easily defined, and maximal wakefulness, the overall background is acceptable and there are no epileptiform features.
+
+================================================================================
+
+pathological: abnormal, age: 19, gender: F, CLINICAL HISTORY: 59 year old right handed woman with asthma, depression, 3 strokes, positional dizziness, and frequent headaches. Syncope.
+MEDICATIONS: Keppra, Topamax, flecainide, cetirizine, many others.
+INTRODUCTION: Digital video EEG is performed in the lab using standard 10-20 system of electrode placement with 1-channel EKG. Photic stimulation was completed. This is an awake and drowsy record.
+DESCRIPTION OF THE RECORD: The record opens to a well-defined posterior dominant rhythm that reaches 9-10 Hz which is reactive to eye opening. There is some frontocentral beta, however this is again somewhat obscured by the muscle artifact. Activating procedures including hyperventilation stimulation which caused no abnormal discharges. The patient is recorded in wakefulness and very limited drowsiness.
+IMPRESSION: Abnormal EEG due to: 1. An unusual sharp wave in the left hemisphere with at times an unusual dipole positivity as well as negativity. 2. Focal slowing in the left temporal region. 3. Intermittent slowing and disorganization, left greater than right.
+CLINICAL CORRELATION: This EEG reveals evidence of mild cerebral dysfunction, which is nonspecific in regards to etiology. No seizures or epileptiform discharges were clearly seen.
+
+================================================================================
+
+pathological: abnormal, age: 71, gender: F, CLINICAL HISTORY: 46 year old woman with past medical history of seizures, first ones in 1989 and none until 2000, also headaches and asthma.
+MEDICATIONS: __________, simvastatin, Celexa, promethazine inhaler, and clonidine.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 electrode placement system with additional anterior temporal and single-lead EKG electrodes. The patient was recorded while lethargic and confused. No activating procedures were performed.
+DESCRIPTION OF THE RECORD: The record opens to a posterior dominant rhythm that reaches 9 Hz which is reactive to eye opening. There is normal frontal central beta. The patient is recorded in wakefulness. Activating procedures, including hyperventilation and photic stimulation produced no abnormal discharges. Note: The patient continues to flutter her eyes throughout the entire recording, making it difficult to make any good description of the frontal patterns. Abnormal discharges: None. Heart rate: 84.
+IMPRESSION: Abnormal EEG due to: Left anterior temporal slowing. Intermittent right anterior temporal slowing.
+CLINICAL CORRELATION: No epileptiform features are observed. The background EEG is rich in beta frequency activity, however, this is not a pathological finding.
+
+================================================================================
+
+pathological: normal, age: 81, gender: F, CLINICAL HISTORY: 54 year old right handed woman with epilepsy, status post aneurysm surgery including a clip and left craniotomy today. The patient has a number of clear cut seizures in the recovery room treated with Ativan and propofol, now unresponsive with ocular fluttering.
+MEDICATIONS: Vesicare, Naprosyn, Omeprazole, Neurontin, Lisinopril.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 electrode placement system with additional anterior temporal, single-lead EKG electrode. The patient was recorded in wakefulness and sleep. Activating procedures including photic stimulation and hyperventilation were performed.
+DESCRIPTION OF THE RECORD: As the tracing begins, the patient is awake. The background is diffusely slow with a mixture of theta and smaller amounts of delta. Occasional, right or left anterior temporal spikes were noted in the background. There are independent, right or left temporal sharp waves and spikes noted in wakefulness. There are more noted on the right in comparison to the left. In addition, the epileptiform activity is at times complex with an extensive field of spread or some variability in terms of maximum at T2 and/or spread to the frontal regions. As the patient became a bit drowsy, epileptiform activity with the field of spread which included posterotemporal regions and even a polyspike component was noted. During photic stimulation, there are independent sharp waves or spikes noted. In addition, during the 3 Hz stimulation, there is a run of rhythmic 4 Hz activity, but without frequency evolution. Similar activity was not seen on the left. Heart rate 96 BPM.
+IMPRESSION: This is an abnormal EEG due to: Prominent excess beta. Occasional, isolated right or left temporal focal slowing.
+CLINICAL CORRELATION: No epileptiform features were identified. A normal EEG does not exclude a diagnosis of epilepsy. If additional information is needed, either a study capturing sleep or comparison with patient's childhood EEGs is suggested.
+
+================================================================================
+
+pathological: abnormal, age: 19, gender: F, CLINICAL HISTORY: 33 year old left handed woman with seizures.
+MEDICATIONS: Dilantin and Neurontin.
+INTRODUCTION: Digital video routine EEG was performed using the standard 10-20 electrode placement system with additional anterior temporal and single-lead EKG electrodes. The patient was recorded in wakefulness and sleep, stage I and stage II, and deeper stages of sleep including REM. Activating procedures included hyperventilation and photic stimulation.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10 hertz alpha rhythm. Drowsiness is characterized by increase in background theta. Hyperventilation produces an increase in amplitude. Photic stimulation elicits bilateral driving.
+IMPRESSION: Normal EEG in wakefulness through stage I sleep.
+CLINICAL CORRELATION: This EEG supports a focal mechanism for epilepsy. The background slowing and the focal slowing may be correlated with imaging.
+
+================================================================================
+
+pathological: normal, age: 49, gender: F, CLINICAL HISTORY: 44 year old right handed woman with left-sided numbness and tingling.
+MEDICATIONS: Trileptal, Lamictal, Valium, Morphine, Diovan
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system with anterior temporal single lead EEG electrodes. The patient was recorded in wakefulness and sleep. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, EEG is appropriately organized for age with a 10 Hz alpha rhythm and a small amount of low voltage, frontocentral beta. Hyperventilation was performed early in the record and clearly accentuated frontally predominant 3-4 Hz spike and wave activity. In hyperventilation, bursts were approximately 2.5 seconds in duration, frontally predominant and symmetric. Following hyperventilation, bursts were seen typically less in a second in duration. Testing was performed during the bursts and no impairment of awareness could be demonstrated. The spike and wave discharges were seen on occasion as the patient transitioned to a drowsy state with attenuation of the alpha rhythm and an increase in beta. Deeper stages of sleep were not sustained. Photic stimulation elicited a driving response but spike and wave discharges occurred after, not during the photic stimulation period. Heart rate 54 BPM.
+IMPRESSION: Abnormal EEG due to: 1. Background slowing. 2. Absence of the normal morphologies for an adult of this age. 3. Sharp waves primarily right mid temporal but sometimes left anterior temporal.
+CLINICAL CORRELATION: This EEG is more compatible with a generalized mechanism for seizures. It is similar to previous studies and carries some feature similar to her siblings pattern. No clinical seizures were recorded. If drop attacks are frequent, additional EEG recording may be of use.
+
+================================================================================
+
+pathological: abnormal, age: 72, gender: F, CLINICAL HISTORY: The patient is a 26-year-old woman with a longstanding history of seizures, now with increased seizure frequency for the last approximately month and a half. Seizures are described as general tonic-clonic convulsions associated with occasional tongue biting, lethargy and self-injury.
+MEDICATIONS: Tegretol, Lamictal.
+INTRODUCTION: Digital video EEG was performed at bedside using standard 10-20 system of electrode placement with 1 channel EKG. The patient is unable to participate in the testing. She has continuous movements of face and head, as well as chewing movements.
+DESCRIPTION OF THE RECORD: In maximal wakefulness, there is an alpha rhythm of 7.8 to 8.3 Hz. There are some shifting asymmetries but on top of this there is some focal slowing with arrhythmic delta activity in the right hemisphere, particularly in the temporal and posterior quadrants but with some shifting asymmetries. Vertex waves are noted. The focal slowing in the right hemisphere is more prominent in sleep.
+IMPRESSION: Abnormal EEG due to: 1. Generalized background slowing. 2. Rhythmic slowing.
+CLINICAL CORRELATION: This EEG is diagnostic of localization related epilepsy with a single seizure arising from the left anterior temporal region. In addition, there is evidence of focal structural cerebral dysfunction in the left frontal region, which is consistent with the known stroke and craniotomy.
+
+================================================================================
+
+pathological: normal, age: 51, gender: F, CLINICAL HISTORY: 64 year old left handed female with epilepsy currently seizure free for the last 7 months. Past history of stroke with mild left hemiparesis.
+MEDICATIONS: Dilantin, Xanax, Fioricet, Claritin.
+INTRODUCTION: Digital video EEG was performed in the lab using standard 10-20 system of electrode placement with one-channel EKG. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness there is a 10 Hertz alpha rhythm with a generous amount of low voltage, frontocentral beta activity. There is occasional left greater than right temporal theta and delta and in relaxed wakefulness rare left temporal sharp waves. As the patient becomes drowsy there is a little bit more rhythmic theta in the left frontocentral region. Photic stimulation elicits a harmonic driving response.
+IMPRESSION: Abnormal EEG due to rare left anterior temporal slowing.
+CLINICAL CORRELATION: This is a low-voltage EEG which is a normal finding. If epilepsy is an important consideration, a repeat study can be obtained.
+
+================================================================================
+
+pathological: abnormal, age: 70, gender: F, CLINICAL HISTORY: A 24-year-old woman, 20 weeks pregnant, with an episode of loss of consciousness for 10-12 minutes and an inability to speak with associated dizziness.
+MEDICATIONS: Aspirin, and other medications.
+INTRODUCTION: Routine digital video EEG was performed in lab using standard 10-20 system of electrode placement with one channel EKG. Hyperventilation and photic stimulation were completed. This is a technically satisfactory record.
+DESCRIPTION OF THE RECORD: In wakefulness, the background EEG is poorly organized. A posterior dominant rhythm of 10 hertz is noted bilaterally. It is higher amplitude on the left compared to the right. A rhythmic delta is noted in either temporal region, right more so than the left. Despite the breech rhythm, sharp waves were noted in the right central temporal region. In addition, there are occasional sharp waves noted in pairs on the left. Hyperventilation produces an increase in amplitude of the background. At the close of hyperventilation, as the patient becomes drowsy, additional sharp waves are noted, more so in the left temporal region than the right. In sleep, with an increase in background beta, epileptiform activity is seen from the right anterior temporal region. Occasional bursts of shifting slowing, including the posterior temporal regions or posterior regions, was also identified. Photic stimulation elicited a bilateral driving response. In addition, the patient was starting to transition into stage 2 sleep during photic stimulation. Right anterior temporal polyspike activity was noted in that transition to stage 2 sleep. Heart rate: 66 BPM.
+IMPRESSION: Mildly abnormal EEG due to: 1. Modest background slowing.
+CLINICAL CORRELATION: This is an abnormal EEG which supports an underlying generalized mechanism of epilepsy.
+
+================================================================================
+
+pathological: abnormal, age: 71, gender: F, CLINICAL HISTORY: 83 year old female with a change in mental status. She is status post single seizure last about 7 minutes currently in postictal state. The past medical history is significant for hypertension, seizures and CVA.
+MEDICATIONS: Tegretol, Baclofen, Gabapentin, Risperdal, METFORMIN, Lisinopril, Microgestin, Benztropine, Chlorpromazine
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel EKG. Hyperventilation was not performed but photic stimulation was completed.
+DESCRIPTION OF THE RECORD: In wakefulness, there was an 11 Hz alpha rhythm. Alpha supra-harmonic was noted on occasion. Mu activity was noted, but testing was not performed to confirm this. Lambda was also seen in wakefulness. Drowsiness was characterized by anterior spread of the alpha rhythm followed by brief stage 1 sleep and very brief stage 2 sleep with spindles and K complexes and POSTS. Photic stimulation elicited vigorous driving with harmonic and supra-harmonic driving. Hyperventilation produced rhythmic slowing of the background. On one occasion, there was a subtle suggestion of an asymmetry in hyperventilation. Heart rate: 66 BPM.
+IMPRESSION: Abnormal EEG due to moderate to severe generalized slowing in addition to triphasic waves.
+CLINICAL CORRELATION: No epileptiform features were identified. If further characterization of this individual's epilepsy is important, a follow up study capturing sleep Is suggested.
+
+================================================================================
+
+pathological: normal, age: 18, gender: F, CLINICAL HISTORY: 43 year old right handed female with a history of seizure disorder since age 17. The last seizure was one week ago, a tonoclonic seizure with postictal confusion.
+MEDICATIONS: Clozapine, Divalproex, Levothyroxine, Topiramate
+INTRODUCTION: Digital video EEG is performed in the lab using standard 10-20 system of electrode placement with one channel of EKG. Hyperventilation and photic stimulation are performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a symmetric, 10 Hz alpha rhythm with a small amount of low voltage, frontocentral beta. Hyperventilation produces a small amount of theta. Stage 1 sleep is characterized by POSTs and an increase in beta. Photic stimulation elicited bilateral driving.
+IMPRESSION: This is an abnormal EEG due to: Generalized background slowing. Shifting asymmetries.
+CLINICAL CORRELATION: No focal or epileptiform features were identified. The patient was uncomfortable but drifting in and out of sleep. Clinical correlation regarding underlying sleep deficit and/or somatic discomfort is suggested.
+
+================================================================================
+
+pathological: normal, age: 24, gender: F, CLINICAL HISTORY: A 21-year-old woman with episodes of auditory disturbance and change in mental status, lupus, and hypothyroidism.
+MEDICATIONS: Xanax, Prozac, Ativan, Neurontin.
+INTRODUCTION: Digital video EEG was performed at bedside using standard 10-20 system of electrode placement with 1 channel of EKG. The patient is poorly responsive.
+DESCRIPTION OF THE RECORD: The record opens to a well-defined posterior dominant rhythm that reaches 9-10 Hz which is reactive to eye opening. There is normal frontocentral beta. Activating procedures were not performed. The patient is recorded during wakefulness, stage 1, stage 2 and deeper stages of sleep including REM.
+IMPRESSION: Abnormal EEG due to: Focal sharp waves in the right posterior quadrant. Generalized slow waves with intermittent periods of attenuation.
+CLINICAL CORRELATION: This EEG is consistent with electrocerebral silence. In the absence of any sedative medications and/or hypothermia it is consistent with lack of any electrical brain activity. No seizures were seen.
+
+================================================================================
+
+pathological: normal, age: 79, gender: F, CLINICAL HISTORY: 68 year old female with a seizure and a history of previous CVA, hypertension and diabetes.
+MEDICATIONS: Keppra, Zonegran, Synthroid, Effexor
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 electrode placement system with additional temporal and single lead EKG electrode. The patient was recorded in wakefulness and sleep. Activating procedures, including hyperventilation and photic stimulation, were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9 Hz 40 microvolt posterior dominant rhythm. The patient's seizure is identified and is characterized in the EEG at 11:26. The patient has eye flutter and trembling of the left hand. She is somewhat interactive with the tech but does not answer questions until the event is over. The EEG demonstrates a normal awake pattern throughout the event. When the event ends, the patient becomes a little bit drowsy with attenuation of the alpha rhythm. During photic stimulation, the patient starts shaking her head. There are no epileptiform features, just a normal driving response.
+IMPRESSION: Abnormal EEG due to: Focal slow waves in the left anterior temporal region.
+CLINICAL CORRELATION: The features described above are relatively characteristic of temporal lobe epilepsy pattern. No seizures were recorded.
+
+================================================================================
+
+pathological: normal, age: 15, gender: F, CLINICAL HISTORY: 22 year old left handed female, agenesis of the corpus callosum, epilepsy, now essentially seizure free, asthma, depression, behavioral disorder. The patient is left handed.
+MEDICATIONS: Lorazepam, Protonix, Lisinopril, Percocet, Plavix, Lovenox
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel EKG. Photic stimulation is completed. Electrode placement had to be modified due to the patient's sutures.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.5 Hz, 85 microvolt posterior dominant rhythm with a small amount of posterior slow waves. Drowsiness is characterized by rhythmic theta followed by vertex waves in stage I sleep. Brief epochs of stage II sleep with bursts of K-complexes and spindles are interrupted with an awake pattern. Head rocking artifact is picked up particularly in the posterior regions. Photic stimulation elicits a scant driving response. Some electrode artifacts and pops are noted during photic.
+IMPRESSION: Abnormal EEG due to: Independent bilateral anterior temporal slowing. Mild excessive theta in wakefulness.
+CLINICAL CORRELATION: No seizures or epileptiform discharges were seen. Please note that a normal EEG does not exclude the diagnosis of epilepsy.
+
+================================================================================
+
+pathological: normal, age: 81, gender: F, CLINICAL HISTORY: 66 year old female with bilateral cerebral metastasis including left parietal and bilateral cerebellar status post craniotomy 6 days ago, now with an episode of unresponsiveness and eyes deviated to the right.
+MEDICATIONS: Actonel, Nifedipine, Indapamide
+INTRODUCTION: Digital video EEG is performed in the lab using standard 10-20 system of electrode placement with one channel of EKG.
+DESCRIPTION OF THE RECORD: The record opens to a well-defined posterior dominant rhythm that reaches 9 Hz, which is reactive to eye opening. There is normal frontocentral beta. The patient was recorded during wakefulness and stage 1 sleep. Activating procedures including hyperventilation and photic stimulation produced no abnormal discharges.
+IMPRESSION: Normal awake and limited sleep EEG.
+CLINICAL CORRELATION: This EEG is consistent with a diagnosis of symptomatic generalized epilepsy. In addition, there is evidence of diffuse cerebral dysfunction, which is nonspecific with regards to etiology. No seizures were seen. __________________________
+
+================================================================================
+
+pathological: normal, age: 48, gender: F, CLINICAL HISTORY: 58 year old woman with acute left PCA infarct, right PCA parietal infarct as well who presented with a seizure.
+MEDICATIONS: Ciprofloxacin, Hydralazine, Zosyn, Pantoprazole, Metoprolol
+INTRODUCTION: Digital video EEG is performed in the lab using standard 10-20 system of electrode placement with one channel of EKG. Photic simulation was performed.
+DESCRIPTION OF THE RECORD: In maximal wakefulness, the EEG is acceptably organized, but as the patient becomes drowsy, there are higher amplitude, paroxysmal bursts. There is sharply contoured activity in the frontal regions bilaterally. In addition, focal spikes are noted in the left temporal region. These are accentuated by hyperventilation. EKG artifact is picked up in the right temporal region and there are some subtle, broadly contoured right temporal sharp waves. Photic stimulation elicits a driving response. In addition, around the time of photic stimulation, there are some discrete bifrontal sharp waves not clearly elicited by photic stimulation.
+IMPRESSION: EEG within normal limits for an adult of this age.
+CLINICAL CORRELATION: The intermittent excess theta is a nonspecific finding and can be seen in the context of a diffuse disturbance of cerebral function such as underlying ischemic cerebrovascular disease or dementia. No epileptiform features have been seen in any of her EEGs. If epilepsy is an important consideration, a followup study is suggested.
+
+================================================================================
+
+pathological: abnormal, age: 74, gender: F, CLINICAL HISTORY: 36 year old right handed female with past medical history of seizures and brain injury after a motor vehicle accident with memory loss, insomnia, and episodes of loss of consciousness, urinary incontinence, and possible 2 seizures after a motor vehicle accident.
+MEDICATIONS: Protonix, aspirin, Lovenox, and Lipitor.
+INTRODUCTION: The posterior dominant rhythm consists of a low __________ modulated 10.5 Hz alpha activity that attenuates with eyes opening. __________ posterior frequency with subsequent frequency of low amplitude anteriorly. During sleep, symmetrical vertex waves and sleep spindles are captured. Intermittent left temporal theta delta activity is observed. Hyperventilation is not performed. Photic stimulation does not result in additional abnormalities.
+DESCRIPTION OF THE RECORD: The record reveals a posterior dominant rhythm that at best reaches 10-11 Hz which is reactive to eye opening. There is an increased amount of diffusely seen beta rhythm. The patient is recorded in wakefulness and stage I and stage II sleep. Activating procedures produced no abnormal discharges.
+IMPRESSION: Abnormal EEG due to: Left temporal focal slowing.
+CLINICAL CORRELATION: This EEG reveals evidence of diffuse cerebral dysfunction, which is nonspecific with regards to etiology. No seizures or epileptiform discharges were seen.
+
+================================================================================
+
+pathological: abnormal, age: 51, gender: F, CLINICAL HISTORY: 67 year old woman with increased shortness of breath and productive sputum found to be hypoxic and in respiratory failure and acute kidney failure. She was found to have decreased movement of the right side and a left MCA hypodensity on CAT scan. Now she remains less responsive despite decreased sedation.
+MEDICATIONS: Acyclovir, vancomycin, cefepime, famotidine, metoprolol, and insulin.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel of EKG. This is an awake and drowsy record with photic stimulation.
+DESCRIPTION OF THE RECORD: The record opens to a diffusely slow background with no posterior dominant rhythm or frontocentral beta. There was no normal sleep architectural and no activating procedures were performed. Overall, the background was consistent with a diffuse delta pattern at 2-4 Hz and an amplitude 20-40 microvolts. __________ there is frontal by frontal slowing and sharp waves seen frequently throughout the recording.
+IMPRESSION: Abnormal EEG due to: 1. Generalized background slowing. 2. Rhythmic slowing.
+CLINICAL CORRELATION: In comparison to previous studies or even the end of the patient's long term monitoring 48 hours ago, the epileptiform activity is starting to build up, but clinical seizures were not seen and more well defined ictal discharges were not identified.
+
+================================================================================
+
+pathological: normal, age: 55, gender: F, CLINICAL HISTORY: A 36-year-old woman with a history of seizures since age 12, seizure-free for 3 years, there was a change in medication last Sunday.
+MEDICATIONS: The patient's medications include Plavix, warfarin, ceftazidime, simvastatin, Ambien, Coreg, lorazepam, midazolam, and Topamax.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with one channel EKG. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: As the tracing begins, the patient is awake with primarily a pattern with generous, diffuse beta, some underlying more rhythmic 3 Hz to 4 Hz activity and intermittent, paroxysmal bursts of 11 Hz activity. In addition, there are also bursts of more sharply contoured, 5 Hz activity in the background which is bilaterally present, frontally predominant. Photic stimulation is performed early in the record and may, in fact, accentuate some paroxysmal frontal beta and the 5 Hz theta frequency activity. Although it is difficult to completely assess the patient, there may be an 11 Hz alpha rhythm in the background versus part of the entire background. In terms of eye opening and eye closure, there is no consistent pattern that suggests an alpha rhythm but this is a difficult to evaluate, handicapped young woman. The individual remains awake throughout much of the record with primarily a beta and theta pattern without the additional paroxysmal bursts of 5 Hz or 11 Hz activity or without so many of the additional bursts of paroxysmal activity. At the close of the record, again, paroxysmal approximately 12 Hz activity is observed in the background. The primary peak is really at 11 Hz overall and there may have been a beta buzz of 22 Hz activity just prior to the 11 Hz activity.
+IMPRESSION: Normal EEG in stage 2 sleep.
+CLINICAL CORRELATION: This patient's 2007 EEG is available for comparison and did not identify epileptiform activity, but older EEGs in the data base have. The temporal features described above did not include sharp waves or spikes and a relatively nonspecific finding in an adult with epilepsy.
+
+================================================================================
+
+pathological: abnormal, age: 49, gender: F, CLINICAL HISTORY: A 48-year-old woman with headaches, left scalp ache and short-term memory loss for 1.5 years. Arm pain, hypertension.
+MEDICATIONS: Simvastatin, Carvedilol, ASA, Plavix
+INTRODUCTION: Digital video EEG was performed in the lab using standard 10-20 system of electrode placement with one channel of EKG. The patient has reportedly had recently coiling. Technically, this is a difficult study in a patent who keeps scratching and moving about.
+DESCRIPTION OF THE RECORD: The record opens to a diffusely abnormal background with no normal posterior dominant rhythm or frontal central beta. There is no normal sleep architecture or frontal-central beta to the EEG. At one point, the tech does ocular stimulation. There appears to be no activity. Overall, there is no clear electrocerebral activity; however, there is a vast amount of EKG and ventilator artifact throughout the recording. Specifically, at Pz there is continuous, what appears to be an electrode pop or maybe a drip artifact. Seizures: None.
+IMPRESSION: Somewhat unusual, but normal EEG in wakefulness through stage II sleep.
+CLINICAL CORRELATION: There are no epileptiform features noted. If epilepsy is an important consideration, a follow up study capturing deeper stages of sleep is suggested.
+
+================================================================================
+
+pathological: abnormal, age: 58, gender: F, CLINICAL HISTORY: 78 year old woman status post PEA code for 40 minutes, then 6 minutes in the emergency room, now with episodes of diffuse body shaking.
+MEDICATIONS: Keppra, Morphine, Zofran, and Percocet.
+INTRODUCTION: The recording was performed according to the standard 10-20 system with additional T1 and T2 electrode and a single EKG lead. Both hypoventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, the background EEG includes a well-defined, 10.5 Hz, 70 microvolt, posterior dominant rhythm with a small amount of low voltage, frontocentral beta activity. Hyperventilation produces an increase in amplitude. With the background, photic stimulation elicits scant slowing.
+IMPRESSION: Abnormal EEG due to: 1. Background much slower than expected for age. 2. FIRDA. 3. Occasional occipitally predominant delta.
+CLINICAL CORRELATION: No focal or epileptiform features were identified in this record. Neither hyperventilation nor photic stimulation produced epileptiform activity. If epilepsy is an important consideration or if additional information is needed, a repeat study capturing deeper stages of sleep is suggested.
+
+================================================================================
+
+pathological: normal, age: 42, gender: F, CLINICAL HISTORY: 19 year old right handed female with epilepsy characterized by loss of awareness lasting 5 to 10 second. Last seizure on 9/22/2010.
+MEDICATIONS: Keppra, Dilantin, Bactrim, Sinemet, ASA, Protonix, Lovenox, Levothyroxine, Labetalol, Clonazepam
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel of EKG. Photic simulation is performed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.5 Hz 50 microvolt posterior dominant rhythm with a generous amount of frontocentral beta. Hyperventilation produces slowing of the background. Drowsiness is characterized by hypersynchronous rhythmic slowing. Brief vertex waves are observed. Photic stimulation elicits scant driving.
+IMPRESSION: This is an abnormal EEG for an adult of this age due to: Background slowing and disorganization. Shifting slowing with more prominent arrhythmic delta activity and disruption of faster frequency activity on the right compared to the left.
+CLINICAL CORRELATION: No epileptiform features were identified. This patient's medications for neuropsychiatric history may play a role in the disorganization and the slowing described above. __________________________
+
+================================================================================
+
+pathological: normal, age: 19, gender: F, CLINICAL HISTORY: 30 year old right handed woman with epilepsy, seizure free for the last 3 years.
+MEDICATIONS: Vicodin, Zolpidem Tartrate, HCTZ, Lisinopril, Alprazolam, Wellbutrin, Prilosec
+INTRODUCTION: Digital video EEG is performed in the lab/bedside using standard 10-20 system of electrode placement with one channel of EKG. Hyperventilation and photic stimulation were completed. The recording began when the patient was drowsy but she was able to follow commands.
+DESCRIPTION OF THE RECORD: In wakefulness there is a 10 Hz alpha rhythm with a small amount of low voltage, frontal central beta activity. Brief drowsiness is characterized by an increase in background theta. There is a very subtle abnormality identified with occasional rhythmic frontal theta. Hyperventilation produces scant background slowing. Photic stimulation elicits a small degree of driving.
+IMPRESSION: Abnormal EEG due to: Replacement or normal background with an intermittently discontinuous pattern. Slow and suppressed pattern.
+CLINICAL CORRELATION: A normal EEG does not rule out the diagnosis of epilepsy. If seizures are a clinical concern, a repeat EEG capturing deeper stages of sleep or 24-hour ambulatory EEG may be helpful.
+
+================================================================================
+
+pathological: normal, age: 39, gender: F, CLINICAL HISTORY: 24 year old right handed female with headaches that last for 3-4 days with vomiting, bifrontal pain.
+MEDICATIONS: Prenatal Multivitamins.
+INTRODUCTION: Digital video EEG is performed in the lab/bedside using standard 10-20 system of electrode placement with one channel of EKG. Hyperventilation and photic stimulation are completed.
+DESCRIPTION OF THE RECORD: The record opens to a well-defined posterior dominant rhythm that reaches 9-10 Hz which is reactive to eye opening. There is normal frontocentral beta. The patient reached stage I and stage II sleep. She also during the recording had short periods of rapid eye movement noted. Hyperventilation and photic stimulation were performed and produced no abnormal discharges.
+IMPRESSION: This is an abnormal EEG due to: Diffuse slowing of the background with theta activity seen in wakefulness and slowing of the posterior dominant rhythm. Left focal temporal slowing.
+CLINICAL CORRELATION: This EEG reveals evidence of focal structural dysfunction and acute irritability in the right posterior temporal region, which has a high correlation with seizures arising from that area. In addition, there is evidence of mild to moderate diffuse cerebral dysfunction, which is nonspecific in regards to etiology and may be due at least in part to medication effects.
+
+================================================================================
+
+pathological: normal, age: 32, gender: F, CLINICAL HISTORY: 57 year old right handed woman with a funny feeling in her head for the last 2 years. Episodes last 10-15 minutes. The patient is aware of surrounding and can respond to outsiders.
+MEDICATIONS: Lovenox, Vancomycin, Acyclovir.
+INTRODUCTION: Digital video EEG is performed in the postoperative care unit using standard 10-20 system of electrode placement with 1 channel of EKG. The patient initially appears to be still sedated postoperatively.
+DESCRIPTION OF THE RECORD: The record opens to a diffuse background which is disorganized, mainly in the delta/theta frequencies with no normal posterior dominant rhythm and no normal frontocentral beta. No normal sleep architecture is also seen.
+IMPRESSION: Abnormal EEG due to: 1. Intermittent rhythmic background slowing.
+CLINICAL CORRELATION: The pattern described above is nonspecific and could be seen in a toxic or metabolic encephalopathy. No epileptiform features were identified today.
+
+================================================================================
+
+pathological: abnormal, age: 51, gender: F, CLINICAL HISTORY: A 72-year-old woman with 1 year history of headache and vertigo.
+MEDICATIONS: Procardia, aspirin, Zocor, and heparin.
+INTRODUCTION: Digital video EEG was performed at bedside using standard 10-20 system of electrode placement with 1 channel of EKG. The patient has a tracheostomy and is unresponsive but has eye movements.
+DESCRIPTION OF THE RECORD: The background EEG includes a slow pattern with features of stage II sleep including spindles. There is some subtle slowing in the right central temporal region with a bit more delta. Stimulation of the patient barely produces an arousal and, in fact, the patient has her blood drawn during the EEG and remains essentially stage I and stage II sleep. Photic stimulation does not activate the record.
+IMPRESSION: Normal awake and limited sleep EEG.
+CLINICAL CORRELATION: No epileptiform features were identified. This EEG supports a bihemispheric disturbance of cerebral function effect. The continuous focal slowing from the right with disturbance of faster frequency on the right is congruent with the right hemispheric infarct with mass effect and edema. The slowing on the left may be due to the mass effect in shift or may be due to other diffuse disturbances. No epileptiform features were identified. These findings may be correlated with imaging as a fluid collection can attenuate EEG activity on the right.
+
+================================================================================
+
+pathological: normal, age: 31, gender: F, CLINICAL HISTORY: 27 year old woman pregnant with hyperglycemia coma.
+MEDICATIONS: Keppra, Depakote.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel of EKG. Photic stimulation was performed. The patient is extremely somnolent. The patient is essentially asleep throughout the entire record.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates a slow and disorganized pattern. The overall pattern is a mixture of delta and theta frequency activity. Stimulation of the patient produces an increase in muscle artifact.
+IMPRESSION: This is a normal EEG recording capturing wakefulness through stage 2 sleep. No epileptiform abnormalities or seizures are identified in this record.
+CLINICAL CORRELATION: This EEG is similar to a previous study performed April 1, 2011 with left temporal focal slowing and left anterior temporal sharp waves. It is characteristic of a complex partial epilepsy.
+
+================================================================================
+
+pathological: abnormal, age: 49, gender: F, CLINICAL HISTORY: 76 year old right handed woman with lupus, heart failure and carotid stenosis.
+MEDICATIONS: Dilantin, Phenobarbital.
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system with anterior temporal single lead EEG electrodes. The patient was recorded in wakefulness and sleep. Hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: In wakefulness, the background EEG includes a pattern with generous beta and an 11 Hz alpha rhythm. The patient becomes drowsy quite rapidly with an increase in central theta. Spindles and posts are noted as the patient transitions in and out of sleep. Photic stimulation is performed while the patient is transitioning in and out of stage 2 sleep with vertex waves, K complexes spindles and posts, but there is a driving response.
+IMPRESSION: Abnormal EEG due to: Generalized background slowing. Disorganization. Posteriorly predominant triphasic waves.
+CLINICAL CORRELATION: This EEG supports a localization-related mechanism for epilepsy.
+
+================================================================================
+
+pathological: normal, age: 44, gender: F, CLINICAL HISTORY: The patient is a 42-year-old woman with a history of seizures. She has been seizure-free since August 2012. Over the past 3 weeks the patient has been having issues with depth perception, stumbling backward, falls, vertigo and slurred speech. A pacemaker was inserted in 2003.
+MEDICATIONS: Antibiotics, norepinephrine, vancomycin, and phenobarbital.
+INTRODUCTION: Digital video EEG was performed at bedside using standard 10-20 system of electrode placement with 1 channel of EKG. The patient is poorly responsive. Hyperventilation and photic stimulation are performed.
+DESCRIPTION OF THE RECORD: In wakefulness there is a 9.5 Hz alpha rhythm. There is minimal drowsiness. Photic stimulation elicits bilateral driving.
+IMPRESSION: Abnormal EEG due to: Infrequent left anterior temporal slowing.
+CLINICAL CORRELATION: No epileptiform features were noted. The features described above, including the low voltage pattern and scant alpha are not pathologic in this age group. If epilepsy is an important consideration, a repeat study may be considered, particularly when capturing deeper stages of sleep.
+
+================================================================================
+
+pathological: normal, age: 39, gender: F, CLINICAL HISTORY: 82 year old woman with a large left-sided lesion, no new events reported since May 12.
+MEDICATIONS: Keppra, Diovan.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel EKG. Photic stimulation was completed.
+DESCRIPTION OF THE RECORD: The record opens to a well-defined posterior dominant rhythm that at best reaches 9 Hz and is reactive to eye opening. There is a normal amount of frontocentral beta. Patient is recorded during wakefulness, sleep stage I and stage II. Activating procedures with photic stimulation and hyperventilation produced no abnormal discharges.
+IMPRESSION: Markedly abnormal EEG due to: Markedly abnormal background with a slow pattern. A variable pattern sometimes with slow featureless delta, but with spontaneous arousals, although still a slow pattern. Rare triphasic waves. Intermittent attenuation.
+CLINICAL CORRELATION: This EEG reveals evidence of focal cerebral dysfunction in the right midtemporal region, which is nonspecific with regard to etiology. No seizures or epileptiform discharges were seen.
+
+================================================================================
+
+pathological: normal, age: 57, gender: F, CLINICAL HISTORY: 79 year old woman admitted this past weekend with possible new stroke and seizure, shaking movements of the right arm and leg.
+MEDICATIONS: Currently unknown.
+INTRODUCTION: Digital video EEG was performed in lab using standard 1o-20 system of electrode placement with 1 channel of EKG. Hyperventilation and photic stimulation are performed. This is an awake through stage 2 sleep record in a very drowsy patient
+DESCRIPTION OF THE RECORD: In wakefulness, there is a low voltage 11 Hz alpha rhythm with generous low voltage beta. Rhythmic central theta is noted as the patient transitions to stage 1 sleep with vertex waves, POSTS and again generous beta. The patient transitions in and out of sleep. Photic stimulation elicits vigorous driving with harmonic and supraharmonic driving. Hyperventilation produces an increase in amplitude of the background. Heart rate 60 BPM.
+IMPRESSION: Normal electroencephalogram is wakefulness and brief drowsiness.
+CLINICAL CORRELATION: This patient has an interesting but normal EEG including the mu activity and the alpha rhythm with the alpha supra-harmonic. No epileptiform features were identified. If additional information is needed to characterize this individual's epilepsy, a more prolonged study can be considered. Although benzodiazepines were not listed in this patient's medications, benzodiazepines or other similar medications might account for the prominent beta noted in the record.
+
+================================================================================
+
+pathological: abnormal, age: 62, gender: F, CLINICAL HISTORY: 20 year old right handed female with a history of hydrocephalus and pre-maturity presents with new onset seizures and postictal confusion.
+MEDICATIONS: Methadone, Neurontin, Synthroid, and Risperdal.
+INTRODUCTION: Digital video EEG was performed at bedside using standard 10-20 system of electrode placement with 1 channel of EKG. The patient is initially quite somnolent but by the end of the record has transitioned from a face mask to nasal cannula oxygen and is uncomfortable, intermittently shifting her arms and is quite tachypneic. Hyperventilation and photic simulation are performed.
+DESCRIPTION OF THE RECORD: The record opens to a well-defined posterior dominant rhythm that reaches at 9-10 Hz which is reactive to eye opening. There is excessive frontocentral beta. Activating procedures including hyperventilation and photic stimulation produced abnormal discharges. The patient was recorded in wakefulness, stage 1 and stage 2 sleep.
+IMPRESSION: This is an abnormal EEG due to: Left anterior temporal focal slowing. Left frontal temporal sharp waves.
+CLINICAL CORRELATION: No epileptiform features were identified. A normal EEG does not exclude a diagnosis of epilepsy or stroke.
+
+================================================================================
+
+pathological: abnormal, age: 69, gender: F, CLINICAL HISTORY: A 57 -year-old, right-handed woman with seizures, seizure-free for an extended period of time, but with recurrent seizures this year in February. She does well with very low doses of Phenytoin.
+MEDICATIONS: Prenatal Multivitamins.
+INTRODUCTION: Digital video EEG was performed in the lab using the standard 10-20 system of electrode placement with one channel EKG. Hyperventilation and photic stimulation were completed.
+DESCRIPTION OF THE RECORD: The posterior dominant rhythm consists of polymorphic moderate amplitude 10.5-11 Hz alpha activity that attenuates with eyes opening. There is an anterior to posterior frequency amplitude gradient with faster frequencies at lower amplitudes anteriorly. Both slow and fast alpha variant are captured. Diffuse excess beta is observed. During sleep symmetrical vertex waves, sleep spindles, K-complexes and POSTS (positive occipital sharp transient of sleep) are captured. Hyperventilation is performed with good effort and produces mild diffuse background slowing. Step photic stimulation results in symmetrical occipital driving at multiple flash frequencies. No focal slowing or epileptiform discharges are captured. A regular heart rate is noted on a single EKG lead.
+IMPRESSION: Abnormal EEG due to: 1. Significant background slowing, particularly posterior slowing.
+CLINICAL CORRELATION: These findings are similar to a single previous EEG which was found in the file and dated 2008.
+
+================================================================================
+
+pathological: normal, age: 52, gender: F, CLINICAL HISTORY: 43 year old left handed female with refractory epilepsy for consideration for vagal nerve stimulator.
+MEDICATIONS: Lisinopril, hydrochlorothiazide, others.
+INTRODUCTION: Digital video routine EEG was performed using the 10-20 electrode placement system with additional anterior temporal and single-lead EKG electrode. The patient was recorded while unresponsive. Activating procedures were not performed.
+DESCRIPTION OF THE RECORD: In maximal wakefulness with stimulation, the background EEG includes a 9.5-Hz alpha rhythm, but early in relaxed wakefulness the background becomes somewhat slower with a bit of 6-Hz activity. Relaxed wakefulness and hyperventilation both accentuate focal slowing in the right hemisphere with right temporal focal slowing and sharp waves noted at T2 and F8. Following hyperventilation, the patient waxes in and out of a drowsy state. There are some bursts of generalized mixed theta-delta. This is a paroxysmal burst of slowing, somewhat irregular, a little bit more so on the right than the left. Photic stimulation elicits minimal driving bilaterally. Deeper stages of sleep are not achieved.
+IMPRESSION: Abnormal EEG due to generalized slowing and diffuse oppression.
+CLINICAL CORRELATION: This EEG reveals evidence of focal cerebral dysfunction in the left midtemporal region and the loss of faster frequencies consistent with the known left subdural hemorrhage. In addition, there is evidence of diffuse cerebral dysfunction, which is nonspecific with regards to etiology. No seizures or epileptiform discharges were seen.
+
+================================================================================
+
+pathological: abnormal, age: 62, gender: F, CLINICAL HISTORY: A 44-year-old woman who was treated with Levaquin for a sinus infection and began to have increasing small seizure-like symptoms characterized by an electrical feeling followed by a spacey feeling. The patient then began to take more Ativan.
+MEDICATIONS: Ability, Alendronate, Advair, Singulair, ASA
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel EKG. Hyperventilation and photic stimulation are performed. This is an awake EEG.
+DESCRIPTION OF THE RECORD: The background EEG is somewhat slow and disorganized. There is prominent 3-4 Hz activity on the left. The right hemisphere has more of a predominance of 4-5 Hz activity, but some of the same 2-3 Hz activity noted on the left. There is a glimpse of an alpha rhythm. Brief drowsiness is characterized by a decrease in eye movements and increase in rhythmicity of the background. Photic stimulation elicits a driving response although there is a fair amount of artifact noted in the background.
+IMPRESSION: Abnormal EEG due to: Excess theta. Excess beta. Somewhat poorly organized pattern for age. FIRDA.
+CLINICAL CORRELATION: Generous beta is a nonspecific finding but can be seen in the context of anxiety or benzodiazepines. If this patient's spells are frequent, either a repeat EEG capturing one of her events or an additional long-term EEG monitoring session may be valuable.
+
+================================================================================
+
+pathological: abnormal, age: 42, gender: F, CLINICAL HISTORY: A 37-year-old woman with epilepsy, 1-2 seizures per month for the last 2 years. They occur out of sleep, are tonic-clonic, and associated with tongue biting.
+MEDICATIONS: Neurontin, Actonel, Carbamazepine
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with one channel of EKG. The patient was recorded during wakefulness and sleep and no activating procedures were performed.
+DESCRIPTION OF THE RECORD: As the tracing opens, the patient is not having a seizure, but she starts to have repetitive partial complex seizures out of the right temporal region why rhythmic, 4Hz to 5Hz activity. Initially there is a break between the seizures which are about 110 seconds in duration but as the recording continues, the seizures start, stop and have not completely stopped before she generates into the last seizure. The EEG ends at 4:07:02, at which point she has stopped having seizures but she has some rhythmic sharp wave contoured activity in the right mid to posterior temporal region.
+IMPRESSION: This is an abnormal EEG due to frontally predominant 3-4 Hz spike and wave activity with polyspike and wave activity accentuated by hyperventilation and early drowsiness.
+CLINICAL CORRELATION: No seizures or epileptiform discharges were seen. Please that a normal EEG does not exclude the diagnosis of epilepsy.
+
+================================================================================
+
+pathological: normal, age: 18, gender: F, CLINICAL HISTORY: 25 year old right handed female, refractory epilepsy with developmental delay and CMV infection. Seizures described as staring and dropping things from the hands. Seizure free for the last 6 years.
+MEDICATIONS: Cymbalta, Albuterol, Midodrine, Ativan
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 electrode placement system with additional anterior temporal and single-lead EKG electrodes. The patient was recorded in wakefulness and sleep. No activating procedures were performed.
+DESCRIPTION OF THE RECORD: The record is mainly recorded in sleep but in the limited wakefulness there appears to be a posterior dominant rhythm that reaches 9 Hz. There is normal frontocentral beta during this limited wakefulness. Photic stimulation produced no abnormal discharges. The patient is recorded again mainly in sleep with stage I and II recorded.
+IMPRESSION: Abnormal EEG due to: 1. Focal slowing from the right hemisphere characterized by rhythmic slowing and disruption of faster frequency activity. 2. Rare sharply contoured slowing from the right. 3. Asymmetric photic driving
+CLINICAL CORRELATION: No epileptiform features are observed. A normal EEG does not exclude a diagnosis of epilepsy. If additional information is needed, a followup study capturing deeper stages of sleep is suggested.
+
+================================================================================
+
+pathological: abnormal, age: 87, gender: F, CLINICAL HISTORY: 45 year old right handed woman with one week episode of left sided twitching lasting 15 minutes. The symptoms start and stop for about 5 minutes. They occurred over a 3-day period. In addition, she experiences lightheadedness, no history of seizures, but a history of head and neck injuries.
+MEDICATIONS: Keppra, Klonopin, trazodone, buspirone, and others.
+INTRODUCTION: Digital video EEG was performed at bedside using standard 10-20 electrode placement system with additional anterior temporal and single-lead EKG electrodes. No activating procedures were performed. No normal sleep was captured.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.5 Hz, 85 microvolt posterior dominant rhythm with a small amount of posterior slow waves. Drowsiness is characterized by rhythmic theta followed by vertex waves in stage I sleep. Brief epochs of stage II sleep with bursts of K-complexes and spindles are interrupted with an awake pattern. Head rocking artifact is picked up particularly in the posterior regions. Photic stimulation elicits a scant driving response. Some electrode artifacts and pops are noted during photic.
+IMPRESSION: This is an abnormal EEG due to: Generalized background slowing. Shifting slowing with attenuation of some of the faster frequency activity on the right compared to the left.
+CLINICAL CORRELATION: This EEG reveals evidence of focal structural cerebral dysfunction in the right posterior temporal region, which is consistent with the known hemorrhage. No seizures or epileptiform discharges are clearly seen.
+
+================================================================================
+
+pathological: abnormal, age: 84, gender: F, CLINICAL HISTORY: 21 year old right handed woman with epilepsy, seven seizures this past week described as syncopal spells with tongue biting and nocturnal seizures. Family history of epilepsy on the father's side.
+MEDICATIONS: Phenobarbital.
+INTRODUCTION: Digital video EEG was performed in the lab using the standard 10-20 system of electrode placement with one channel EKG. Hyperventilation was performed in this bedside record, but photic stimulation was deferred. Impedances were acceptable with the exception of the T1/T2 electrodes.
+DESCRIPTION OF THE RECORD: In wakefulness, the background EEG demonstrates a small amount of disorganization with a low voltage, 10 Hz alpha rhythm and generous beta. There is also some background theta noted. Prominent theta frequency activity is noted in the temporal regions as the patient transitions in and out of sleep. This is irregular, sharply contoured, and resembled wicket aside from its irregularity. No definitive sharp waves are noted in these discharges, however. Other features of drowsiness include an increase in beta and overall background slowing as well as attenuation of the alpha rhythm. Hyperventilation did not significantly activate the record. Photic stimulation was performed as the patient was drifting in and out of sleep and scant driving was noted. Heart rate 90 bpm.
+IMPRESSION: Markedly abnormal EEG due to: Markedly abnormal background. Essentially suppressed pattern from the right. Markedly slow and attenuated pattern on the left with intermittent, somewhat periodic activity.
+CLINICAL CORRELATION: No slow spike in wave activity nor focal temporal sharp waves were identified today. This represents an improvement for this individual who has previously demonstrated prominent epileptiform activity.
+
+================================================================================
+
+pathological: normal, age: 54, gender: F, CLINICAL HISTORY: 29 year old light handed woman with a tonic-clonic seizure, 8/10/2010, lasting 35 minutes followed by postictal confusion.
+MEDICATIONS: Labetalol, ASA, Metformin, Amlodipine
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 electrode placement system with additional anterior temporal and single-lead EKG electrodes. The patient was recorded in wakefulness and sleep. Activating procedure including only photic stimulation was performed.
+DESCRIPTION OF THE RECORD: The record opens to well defined posterior dominant rhythm that reaches 9-10 Hz which is reactive to eye opening. There is a normal amount of frontocentral beta. The patient was recorded in wakefulness and sleep stage 1. Activating procedures produced no abnormal discharges.
+IMPRESSION: EEG within normal limits for an adult of this age.
+CLINICAL CORRELATION: No epileptiform features were observed. This EEG is similar to previous studies.
+
+================================================================================
+
+pathological: normal, age: 18, gender: F, CLINICAL HISTORY: 39 year old right-hand woman with a confusional state, slowed speech.
+MEDICATIONS: Zonegran, Keppra, Vimpat; HCTZ
+INTRODUCTION: Digital video EEG is performed in the lab using standard 10-20 system of electrode placement with 1 channel of EKG. Photic stimulation is performed.
+DESCRIPTION OF THE RECORD: The background EEG includes a continuous pattern low to medium amplitude with mixed frequency background. There are portions of the record with arousal with beta and theta frequency activity and when the patient becomes drowsy, there is an increase in frontally predominant delta.
+IMPRESSION: Abnormal EEG due to: 1. Focal slowing in the left central temporal region.
+CLINICAL CORRELATION: This EEG supports a bihemispheric pathology, but the patient's seizures seem to have certainly slowed down and had stopped in the last 2 days of recording.
+
+================================================================================
+
+pathological: abnormal, age: 62, gender: F, CLINICAL HISTORY: A 52-year-old woman with a history of recurrent episodes of loss of balance and seizures for 6 months.
+MEDICATIONS: Keppra, Ativan, Morphine, Zofran, Heparin
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel of EKG. Hyperventilation and photic stimulation are complete.
+DESCRIPTION OF THE RECORD: In the most alert state, the posterior dominant rhythm was 9 Hz in frequency seen in the occipital region, which attenuates with eye opening. There is a small amount of low amplitude, frontocentral beta activity, which is distributed symmetrically. Hyperventilation results in symmetric slowing of the background. Photic stimulation was performed at multiple flash frequencies and results in a symmetric driving response. No epileptiform activities or seizures were identified in this record. Heart rate was 90 beats per minute and regular.
+IMPRESSION: Abnormal EEG due to: 1. Background slowing. 2. Focal slowing from the left temporal region which seems to be improving over time. 3. Triphasic waves. 4. Bursts of bifrontal sharp waves.
+CLINICAL CORRELATION: No epileptiform features were identified. If epilepsy is an important consideration, a followup study capturing deeper stages of sleep may be valuable. There was a small amount of shifting slowing noted in hyperventilation, but this is not outside of the range of normal for age.
+
+================================================================================
+
+pathological: normal, age: 32, gender: F, CLINICAL HISTORY: 39 year old right handed woman, with memory loss for the last 10 years, now worsening. The patient forgets how to do things on a daily basis.
+MEDICATIONS: Famotidine, Probenecid, Hydralazine, Aspirin.
+INTRODUCTION: A routine EEG was performed using standard 10-20 system of electrode placement with anterior temporal and single lead electrocardiogram electrodes. The patient was recorded during wakefulness and sleep. Activating procedures included hyperventilation and photic stimulation.
+DESCRIPTION OF THE RECORD: In wakefulness, the background EEG is appropriately organized. There is an 11.5 Hz, 40 microvolt, posterior dominant rhythm in a background rich with low voltage, frontocentral beta activity. Drowsiness is characterized by slow rolling eye movements. Hyperventilation produces an increase in amplitude of the background. Photic stimulation elicits a scant driving response.
+IMPRESSION: This is a normal awake and sleep 22 minute EEG. The lack of epileptiform discharges on the routine EEG does not preclude a clinical diagnosis of epilepsy.
+CLINICAL CORRELATION: These findings are similar to previous study with both a right hemispheric process and background slowing and disorganization. This is the first EEG in 1.5 years. The patient had been relatively seizure free since February 2008.
+
+================================================================================
+
+pathological: normal, age: 46, gender: F, CLINICAL HISTORY: 61 year old woman with hyperlipidemia and vertigo, evaluated for syncope.
+MEDICATIONS: Methadone, Wellbutrin, gabapentin, Vistaril, Risperdal, Topamax, albuterol, and Advair.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel EKG. Hyperventilation and photic stimulation are performed. This is an awake and a sleep record.
+DESCRIPTION OF THE RECORD: This EEG demonstrates a slow pattern, rich in beta. Frequent eye blink artifact is noted. A discrete sharp wave is noted in the right temporal region. It has a variable field and can include T2 and T4.
+IMPRESSION: Abnormal EEG due to left anterior temporal focal slowing which is frequent and at times sharply contoured.
+CLINICAL CORRELATION: This EEG reveals evidence of focal structural dysfunction and acute irritability in the right posterior temporal region, which has a high correlation with seizures arising from that area. In addition, there is evidence of mild to moderate diffuse cerebral dysfunction, which is nonspecific in regards to etiology and may be due at least in part to medication effects.
+
+================================================================================
+
+pathological: abnormal, age: 48, gender: F, CLINICAL HISTORY: 54 year old right handed female with a history of what may have been lupus cerebritis in 2006, complex partial seizures as well as other events which may be behavioral in nature.
+MEDICATIONS: Depakote and Klonopin.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 electrode placement system with additional anterior temporal and single lead EKG electrode. The patient was recorded in wakefulness and drowsiness. Activating procedures, including photic stimulation, were performed.
+DESCRIPTION OF THE RECORD: Background EEG demonstrates a burst suppression pattern with approximately 2 bursts every 20 seconds. The bursts are 1 to 3 seconds in duration, and are associated with a little bit of jerking and oral facial movements. In addition, in the period of time when the EEG is suppressed, following the bursts there is a very slow oral movement and then eye flicker, a bit of jerking, and oral bursts, and then the mouth opening and closing one more time while the EEG is suppressed. Tactile stimulation does not activate the record. The bursts of activity are high amplitude, almost with a 4Hz spike and wave-like burst and then a suppressed background. Heart rate difficult to discern at times due to the background artifact, but 96 beats per minute.
+IMPRESSION: Technically challenging but normal EEG.
+CLINICAL CORRELATION: This EEG reveals evidence of diffuse cerebral dysfunction, which is nonspecific with regards to etiology. No seizures or epileptiform discharges were seen.
+
+================================================================================
+
+pathological: normal, age: 34, gender: F, CLINICAL HISTORY: 24 year old right handed woman with an episode 1 to 2 years ago of loss of consciousness and confusion for which she is amnestic. Also a history of headaches, evaluate for complicated migraine.
+MEDICATIONS: Aspirin, Zyrtec, Benadryl, Mucinex, tramadol, Klonopin, ibuprofen.
+INTRODUCTION: Digital video EEG was performed in the lab using standard 10-20 system of electrode placement with 1 channel EKG. Photic stimulation was completed.
+DESCRIPTION OF THE RECORD: The record opens to a posterior dominant rhythm that reaches 9-10Hz and reactive to eye opening. However, the posterior dominant rhythm can be best seen over the left hemisphere and is very attenuated over the right hemisphere. There is frontocentral beta seen mainly over the left hemisphere also, not that clearly seen over the right, although there is some. The patient was recorded in wakefulness and drowsiness. Activating procedures were not performed.
+IMPRESSION: This is an abnormal 23-minute study due to mild to moderate diffuse cerebral dysfunction. This finding indicates etiologically nonspecific diffuse cerebral dysfunction. The lack of epileptiform discharges in a routine EEG does not preclude the clinical diagnosis of epilepsy.
+CLINICAL CORRELATION: This is a normal awake and asleep LTM EEG. No events were captured.
+
+================================================================================
+
+pathological: abnormal, age: 82, gender: F, CLINICAL HISTORY: 68 year old right handed woman with complex partial epilepsy.
+MEDICATIONS: Glipizide, Protonix, Aspirin, Metformin, Lovenox
+INTRODUCTION: A digital video EEG was performed in the lab using standard 10-20 system of electrode placement with one channel of EKG. Hyperventilation and photic stimulation were performed. This is an awake and sleep record.
+DESCRIPTION OF THE RECORD: In wakefulness, the background EEG includes an 11 hertz, 40 microvolts posterior dominant rhythm. There is a small amount of background theta. Drowsiness is characterized by Increase in background slowing. Hyperventilation is performed with good effort, increasing theta in the temporal regions as well as eye blink artifact. There are some sharply contoured discharges, but none that do not overlap with either the EKG or the eyes artifact. Photic stimulation elicits vigorous driving response.
+IMPRESSION: This is an abnormal EEG due to frontally predominant 3-4 Hz spike and wave activity with polyspike and wave activity accentuated by hyperventilation and early drowsiness.
+CLINICAL CORRELATION: There are no epileptiform intermittent, right focal slowing may be correlated with a on the right. post right two seizures during hypertension, CLL, using standard 10 patient is awake and 9 Hz alpha rhythm on the There is a small amount theta. In this bedside occasional focal delta These findings noted. The or functional process
+
+================================================================================
+
+pathological: abnormal, age: 64, gender: F, CLINICAL HISTORY: 58 year old woman with acute left PCA infarct, right PCA parietal infarct as well who presented with a seizure.
+MEDICATIONS: Lamictal, ASA
+INTRODUCTION: A routine EEG was performed using standard 10-20 system of electrode placement with additional anterior temporal and single-lead EKG. The patient was recorded during wakefulness and sleep. Activating procedures included photic stimulation only.
+DESCRIPTION OF THE RECORD: In wakefulness, the background EEG is very low voltage with a 1 0 Hz alpha rhythm and small amount of low voltage frontocentral beta activity. Brief stage I sleep is seen with low voltage vertex waves. Hyperventilation is performed with good effort and produces some rhythmic slowing as well as head rocking artifact. Photic stimulation is obscured by muscle artifact as is much of the EEG.
+IMPRESSION: This is a normal EEG recording capturing wakefulness through stage 1 sleep. No epileptiform abnormalities or seizures were identified in this record.
+CLINICAL CORRELATION: This EEG reveals evidence of diffuse cerebral dysfunction which may be due at least in part to metabolic effect or a metabolic disturbance. No seizures or epileptiform discharges were seen.
+
+================================================================================
+
+pathological: abnormal, age: 24, gender: F, CLINICAL HISTORY: 54 year old right handed female with a history of refractory epilepsy, seizure free until she was switched to generic Tegretol. Neuronal migrational disorder and psychiatric history.
+MEDICATIONS: Ciprofloxacin, Hydralazine, Zosyn, Pantoprazole, Metoprolol
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel of EKG. Her previous EEGs are not available for comparison.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10-Hz alpha rhythm. At times in apparent wakefulness there is excess theta and beta. Hyperventilation is performed early on in the record. Hyperventilation elicits a focal hyperventilation response with more disrupted activity in the right temporal region compared to the left followed by right temporal sharp waves. In relaxed wakefulness and early sleep, medium to high amplitude right anterior temporal sharp and slow wave and spike and slow wave complexes are noted. There are a number of normal variants also noted, including lateral rectus spikes which represent eye movement. Hyperventilation is performed while the patient is drifting in and out of sleep and does not significantly activate the record.
+IMPRESSION: Abnormal EEG due to mild generalized slowing.
+CLINICAL CORRELATION: This EEG is consistent with diffuse cortical dysfunction and injury, which is consistent with the known hypoxic injury. In addition, there is evidence of right posterior quadrant irritability which has a high likelihood of seizures arising from that region. No seizures wee seen during the recording. Lastly, during the stimulation the patient's frequency appeared to improve, which suggests a somewhat more favorable prognosis.
+
+================================================================================
+
+pathological: normal, age: 24, gender: F, CLINICAL HISTORY: A 61-year-old woman with a history of heart failure and possible seizure. The patient presented to the emergency room with unresponsiveness. Previous stroke involving the right side with left hemi-neglect.
+MEDICATIONS: Aspirin, simvastatin, Nexium, clopidogrel, hydrochlorothiazide, lisinopril, and oyster shell.
+INTRODUCTION: Digital video EEG was performed in lab using the standard international 10/20 system of electrode placement in addition to 1 channel of EKG monitoring. Hyperventilation and photic stimulation were not performed. This tracing captures wakefulness only.
+DESCRIPTION OF THE RECORD: In wakefulness, the background EEG is diffusely slow with slowing of the alpha rhythm to 6 hertz. There are bursts of arrhythmic delta activity from either hemisphere. There are a bit more prominent bursts of focal slowing from the left compared to the right. Features of drowsiness include an increase in background slowing followed by vertex waves. At the end of the record, as the patient emerges from sleep, the alpha rhythm seems to emerge a little earlier from the right hemisphere compared to the left. Photic stimulation elicits no driving response.
+IMPRESSION: Abnormal EEG due to marked generalized slowing.
+CLINICAL CORRELATION: This EEG reveals evidence of focal structural cerebral dysfunction in the right posterior temporal region, which is consistent with the known hemorrhage. No seizures or epileptiform discharges are clearly seen.
+
+================================================================================
+
+pathological: abnormal, age: 82, gender: F, CLINICAL HISTORY: 79 year old woman admitted this past weekend with possible new stroke and seizure, shaking movements of the right arm and leg.
+MEDICATIONS: Keppra, Versed, Ativan, Heparin, Compazine, Vimpat.
+INTRODUCTION: A routine EEG was performed using standard 10-20 electrode placement system with anterior temporal and single lead EKG electrode. The patient was recorded during wakefulness. Activating procedures included photic stimulation.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates a rhythmic, slow pattern with a mixture of theta and delta. The primary frequency in the background is 1.2 Hz delta with smaller amounts of 6 Hz theta and over 80% of the record is now delta. Theta frequency activity is seen intermittently and sometimes diffusely or in the frontocentral regions. Stimulation of the patient elicits a withdrawal response but not much change in the EEG.
+IMPRESSION: Abnormal EEG due to: Focal slowing in the left hemisphere, primarily characterized by slowing and faster frequency activity. An asymmetric photic driving response.
+CLINICAL CORRELATION: No focal nor epileptiform features were observed and the normal developmental milestones for a child of this age including hypnagogic hypersynchrony were observed.
+
+================================================================================
+
+pathological: normal, age: 46, gender: F, CLINICAL HISTORY: A 49-year-old woman with history of reported MS with episodes of vomiting and shaking with loss of consciousness as well as headaches here for differential and classification.
+MEDICATIONS: Dopamine, Keppra, Insulin.
+INTRODUCTION: A routine EEG was performed using the standard 10-20 electrode placement system with anterior temporal and single-lead EKG electrodes. Patient was recorded during wakefulness and sleep, stage 1, stage 2. Activating procedures including hyperventilation and photic stimulation were performed.
+DESCRIPTION OF THE RECORD: The record opens to a well-defined posterior dominant rhythm of 9 to 10 Hz with an amplitude of 20 to 60 microvolts, which is reactive to eye opening. There is a normal amount of frontocentral beta. The patient is recorded during wakefulness and drowsiness. Activating procedures including photic stimulation reveal no abnormal discharges.
+IMPRESSION: Normal EEG primarily in stage II sleep.
+CLINICAL CORRELATION: This EEG supports a severe disturbance of cerebral function. Although the pattern described is nonspecific, it can be seen in meningitis. Characteristic features of a herpes encephalitis are not seen, but any severe brain disturbance could produce the pattern described above.
+
+================================================================================
+
+pathological: normal, age: 57, gender: F, CLINICAL HISTORY: A 47-year-old woman who developed petit mal epilepsy in 1997 after a car accident in 2010, she has frequent generalized seizures which began without warning. She also suffers from bipolar disease. Seizures tend to occur under stress.
+MEDICATIONS: Tegretol, Keppra, Ambien
+INTRODUCTION: Digital video EEG was performed at the bedside using standard 10-20 system of electrode placement with 1 channel of EKG. Hyperventilation and photic stimulation were deferred. This Is an awake and asleep record. It Is technically satisfactory, although there were some problems with the T1-T2 electrodes.
+DESCRIPTION OF THE RECORD: In wakefulness there is a 9 Hz alpha rhythm. Drowsiness is characterized by anterior spread of the alpha rhythm and an increase in beta. Hyperventilation produces a small amount of slowing. Photic stimulation elicits bilateral driving
+IMPRESSION: This is a normal EEG recording, capturing wakefulness through stage 2 sleep. No epileptiform abnormalities or seizures were identified in this record.
+CLINICAL CORRELATION: No epileptiform activity or focal features were found. Absence of epileptiform activity does not exclude the diagnosis of epilepsy. Additional EEG may be useful to capture any epileptiform activity. May want to consider outpatient DigiTrace.
+
+================================================================================
+
+pathological: normal, age: 32, gender: F, CLINICAL HISTORY: 68 year old right handed woman with seizures, memory loss, and takotsubo cardiomyopathy, stress related anxiety. Past history of complex partial status, currently seizure free on Depakote.
+MEDICATIONS: Keppra, Zoloft, Advair.
+INTRODUCTION: Digital video EEG was performed in lab using standard 10-20 system of electrode placement with 1 channel EKG. Hyperventilation and photic stimulation were completed.
+DESCRIPTION OF THE RECORD: In wakefulness, there is an 11 Hz posterior dominant rhythm reaching amplitudes of 70 microvolts. Posterior slow waves of youth were identified. Brief drowsiness is characterized by hypersynchronous rhythmic slowing. Photic stimulation elicits a vigorous driving response. Heart rate 90 bpm.
+IMPRESSION: This is a normal awake and drowsy 28-minute electroencephalogram. No epileptiform discharges were captured, however, stage 2 sleep was not recorded. If clinical indications for seizures persists, a repeat study with stage 2 may be of benefit.
+CLINICAL CORRELATION: No previous EEGs were available for comparison. We will try and identify this patient's care providers to arrange for follow-up care.

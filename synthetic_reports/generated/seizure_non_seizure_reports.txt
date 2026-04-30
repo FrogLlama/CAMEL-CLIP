@@ -1,0 +1,897 @@
+CLINICAL HISTORY: This is a 10 year old male referred for screening for abnormalities.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 19 year old male referred for screening for abnormalities.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 16 year old right-handed male referred for routine EEG evaluation.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 9 year old male referred for monitoring for seizure activity.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Female patient, age 12 referred for post-treatment evaluation.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 20 year old right-handed male referred for routine EEG evaluation.
+MEDICATIONS: Phenobarbital
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 15-year-old male patient referred for routine EEG evaluation.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Female patient, age 14 referred for routine EEG evaluation.
+MEDICATIONS: Phenobarbital
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Female patient, age 3 referred for routine EEG evaluation.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Male patient, age 19 referred for follow-up study.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 14 year old right-handed male referred for follow-up study.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 5-year-old female patient referred for screening for abnormalities.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 19 year old male referred for routine EEG evaluation.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 9 year old male referred for post-treatment evaluation.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 11 year old male referred for assessment of brain activity.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 19 year old right-handed male referred for follow-up study.
+MEDICATIONS: Phenobarbital
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 11 year old female referred for post-treatment evaluation.
+MEDICATIONS: Phenobarbital
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 18 year old right-handed female referred for follow-up study.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 3 year old right-handed male referred for screening for abnormalities.
+MEDICATIONS: Phenobarbital
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 21 year old female referred for routine EEG evaluation.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Male patient, age 21 referred for monitoring for seizure activity.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 6 year old right-handed male referred for evaluation of neurological status.
+MEDICATIONS: Phenobarbital
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Male patient, age 19 referred for routine EEG evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 3 year old right-handed female referred for baseline recording.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 7 year old right-handed female referred for post-treatment evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 22 year old male referred for baseline recording.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 10-year-old male referred for baseline recording.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 17 year old right-handed female referred for post-treatment evaluation.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 17-year-old female patient referred for baseline recording.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 13-year-old female patient referred for routine EEG evaluation.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 7-year-old female patient referred for baseline recording.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Male patient, age 6 referred for evaluation of neurological status.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 13 year old right-handed male referred for assessment of brain activity.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 21-year-old female patient referred for assessment of brain activity.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 4-year-old female patient referred for post-treatment evaluation.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Female patient, age 5 referred for baseline recording.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 21-year-old male patient referred for monitoring for seizure activity.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 18 year old right-handed male referred for follow-up study.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 17-year-old female patient referred for evaluation of neurological status.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 7 year old right-handed male referred for screening for abnormalities.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 22-year-old female referred for follow-up study.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 16 year old right-handed male referred for evaluation of neurological status.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 20-year-old female referred for routine EEG evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 17 year old right-handed male referred for follow-up study.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 17-year-old male referred for screening for abnormalities.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 14 year old male referred for routine EEG evaluation.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Female patient, age 18 referred for baseline recording.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 18 year old right-handed female referred for evaluation of neurological status.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 8-year-old female referred for follow-up study.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 17 year old right-handed male referred for screening for abnormalities.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Male patient, age 3 referred for monitoring for seizure activity.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Female patient, age 20 referred for follow-up study.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 12-year-old female patient referred for monitoring for seizure activity.
+MEDICATIONS: Phenobarbital
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Female patient, age 12 referred for baseline recording.
+MEDICATIONS: Phenobarbital
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 13 year old right-handed female referred for assessment of brain activity.
+MEDICATIONS: Phenobarbital
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 13-year-old male referred for post-treatment evaluation.
+MEDICATIONS: Phenobarbital
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Male patient, age 13 referred for post-treatment evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 9-year-old male referred for baseline recording.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Male patient, age 8 referred for monitoring for seizure activity.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 17 year old right-handed female referred for evaluation of neurological status.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 19-year-old female referred for monitoring for seizure activity.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 8 year old female referred for baseline recording.
+MEDICATIONS: Phenobarbital
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 16-year-old male patient referred for routine EEG evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 22 year old right-handed female referred for post-treatment evaluation.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 7-year-old male patient referred for monitoring for seizure activity.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 15 year old female referred for routine EEG evaluation.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Male patient, age 16 referred for screening for abnormalities.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 16-year-old male patient referred for screening for abnormalities.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 10-year-old male referred for evaluation of neurological status.
+MEDICATIONS: Phenobarbital
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 6 year old female referred for evaluation of neurological status.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Female patient, age 17 referred for post-treatment evaluation.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 20 year old male referred for assessment of brain activity.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 3 year old right-handed female referred for follow-up study.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 11-year-old male referred for monitoring for seizure activity.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 10 year old female referred for evaluation of neurological status.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Male patient, age 6 referred for routine EEG evaluation.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 4-year-old female referred for post-treatment evaluation.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 21-year-old female referred for routine EEG evaluation.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 20 year old male referred for post-treatment evaluation.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 9-year-old male referred for baseline recording.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Male patient, age 6 referred for post-treatment evaluation.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: A 18 year old right-handed female referred for assessment of brain activity.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 15-year-old male patient referred for post-treatment evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern without seizure activity or sharp wave discharges.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 15 year old female referred for routine EEG evaluation.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 22-year-old female referred for assessment of brain activity.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 12-year-old female referred for assessment of brain activity.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 11 year old female referred for baseline recording.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 10 year old male referred for routine EEG evaluation.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 22-year-old female patient referred for assessment of brain activity.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 11 year old female referred for monitoring for seizure activity.
+MEDICATIONS: Phenobarbital
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 18-year-old male patient referred for screening for abnormalities.
+MEDICATIONS: Keppra
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 21 year old female referred for baseline recording.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 4-year-old female referred for evaluation of neurological status.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 13-year-old male patient referred for baseline recording.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This is a 20 year old female referred for screening for abnormalities.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: No ictal or interictal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: Female patient, age 21 referred for assessment of brain activity.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No epileptiform features or seizure activity detected.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 5-year-old male referred for follow-up study.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: No ictal or interictal epileptiform activity identified during the recording.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 21-year-old female referred for follow-up study.
+MEDICATIONS: Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: EEG within normal limits.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: The patient is a 14-year-old female referred for monitoring for seizure activity.
+MEDICATIONS: Phenobarbital
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity without epileptiform discharges.
+IMPRESSION: Normal EEG without epileptiform discharges.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.
+
+================================================================================
+
+CLINICAL HISTORY: This 13-year-old female patient referred for screening for abnormalities.
+MEDICATIONS: Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity remains normal throughout the recording without abnormalities.
+IMPRESSION: No seizure activity detected.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age.

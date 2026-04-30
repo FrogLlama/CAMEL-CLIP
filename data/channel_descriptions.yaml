@@ -1,0 +1,604 @@
+# ==============================================================================
+# EEG 10-20 System Channel Knowledge Base
+# ==============================================================================
+#
+# Sources:
+#   [1] St. Louis EK, Frey LC (Eds.). Electroencephalography (EEG): An Introductory
+#       Text and Atlas. Chicago: American Epilepsy Society; 2016.
+#       URL: https://www.ncbi.nlm.nih.gov/books/NBK390354/
+#       License: CC BY-NC-SA 4.0
+#   [2] NCBI StatPearls - EEG Abnormal Waveforms (2025)
+#   [3] NCBI StatPearls - EEG Benign Variants (2024)
+#   [4] Medscape - Normal Sleep EEG
+#   [5] NCBI StatPearls - Physiology, K Complex (2023)
+#   [6] Wikipedia - P300 (neuroscience) - CC BY-SA
+#   [7] learningeeg.com - Normal Variants, Epileptiform Activity, Normal Asleep
+#   [8] Pinto et al. (2014) J Clin Neurophysiol - Sleep Spindle Localization
+#
+# ==============================================================================
+
+# ==============================================================================
+# 1. System Overview & Nomenclature
+# ==============================================================================
+
+# Compact system description for use in text_template
+system_description_compact: |
+  10-20 EEG system: Midline (Fz/Cz/Pz/Oz), Temporal (F7-T7-P7), Parasagittal (F3-C3-P3) chains.
+
+# Full system description [1]
+system_description: |
+  The 10-20 system is an internationally recognized method to describe and apply the location of scalp electrodes.
+  Each electrode position is identified by a letter and number. The letters indicate the position:
+  Fp (frontopolar), F (frontal), C (central), T (temporal), P (parietal), O (occipital).
+  Odd numbers are used over the left hemisphere and even numbers over the right hemisphere.
+  'z'-labeled sites are in the midline, and 'A' or auricular sites are on the mastoid processes/ears.
+  The nomenclature '10-20' represents standard intervals of 10 or 20 percent for positioning electrodes.
+
+# ==============================================================================
+# 2. Detailed Channel Descriptions (10-20 System Only)
+# ==============================================================================
+channels:
+  # =============================================================================
+  # Frontal Polar (Fp)
+  # =============================================================================
+
+  FP1:
+    location: "Left Frontal Pole"
+    findings:
+      # [1] The Normal EEG - Common Physiological Artifacts
+      - type: "Artifact"
+        description: "Eye blink artifacts appear as large-voltage, diphasic potentials due to Bell phenomenon (upward eye rotation during blink)"
+      # [1] Appendix 4 - Eye Movements
+      - type: "Artifact"
+        description: "Eye flutter and rapid eye movements generate spike-like discharges in frontopolar derivations"
+      # [7] learningeeg.com - Montages
+      - type: "Technical"
+        description: "End-of-chain electrode in longitudinal bipolar montage; phase reversals may not be visible without referential montage"
+
+  FP2:
+    location: "Right Frontal Pole"
+    findings:
+      # [1] The Normal EEG - Common Physiological Artifacts
+      - type: "Artifact"
+        description: "Eye blink artifacts appear as large-voltage, diphasic potentials due to Bell phenomenon"
+      # [1] Appendix 4 - Eye Movements
+      - type: "Artifact"
+        description: "Eye flutter and rapid eye movements generate spike-like discharges in frontopolar derivations"
+      # [7] learningeeg.com - Montages
+      - type: "Technical"
+        description: "End-of-chain electrode; symmetric with FP1 for artifact assessment"
+
+  # =============================================================================
+  # Frontal (F)
+  # =============================================================================
+
+  F3:
+    location: "Left Frontal"
+    findings:
+      # [1] The Normal EEG - Other Features of the Normal Waking Background
+      - type: "Normal"
+        description: "Beta frequencies (>13 Hz, low amplitude) prominent in fronto-centro-temporal regions"
+      # [2] StatPearls - EEG Abnormal Waveforms
+      - type: "Abnormal"
+        description: "FIRDA (Frontal Intermittent Rhythmic Delta Activity, 1-3 Hz) visible here; associated with metabolic encephalopathy, diffuse dysfunction"
+      # [1] Appendix 4 - Electrode Artifacts (Figure 91)
+      - type: "Artifact"
+        description: "Susceptible to electrode 'pop' artifact"
+      # [6] P300 Research
+      - type: "Research/ERP"
+        description: "P3a (novelty P3) component visible; peaks 250-280ms, associated with attention orienting"
+
+  F4:
+    location: "Right Frontal"
+    findings:
+      # [1] The Normal EEG
+      - type: "Normal"
+        description: "Beta frequencies (>13 Hz, low amplitude) prominent in fronto-centro-temporal regions"
+      # [2] StatPearls - EEG Abnormal Waveforms
+      - type: "Abnormal"
+        description: "FIRDA visible here; bilateral, rhythmic delta (1-3 Hz), indicates subcortical or diffuse dysfunction"
+      # [1] Appendix 4 - Movement Artifacts (Figure 89)
+      - type: "Artifact"
+        description: "Pulse artifact can create rhythmic slow wave artifact mirroring cardiac cycle"
+      # [6] P300 Research
+      - type: "Research/ERP"
+        description: "P3a component visible; frontal maximum for novelty detection"
+
+  F7:
+    location: "Left Inferior Frontal / Anterior Temporal"
+    findings:
+      # [1] The Normal EEG - Common Physiological Artifacts
+      - type: "Artifact"
+        description: "Lateral eye movements cause slow potential changes; involved in slow rolling eye movements of drowsiness (SEMS)"
+      # [1] Appendix 2 - Principles of Digital EEG
+      - type: "Localization"
+        description: "Despite 'F' designation, actually overlies anterior temporal region"
+      # [1] EEG in the Epilepsies
+      - type: "Abnormal"
+        description: "Temporal lobe seizure onset often shows rhythmic delta with phase-reversal at F7-T7"
+      # [3] StatPearls - EEG Benign Variants
+      - type: "Normal Variant"
+        description: "Wicket spikes may extend to anterior temporal area (F7-T7); benign, 6-11 Hz, arciform"
+
+  F8:
+    location: "Right Inferior Frontal / Anterior Temporal"
+    findings:
+      # [1] The Normal EEG - Common Physiological Artifacts
+      - type: "Artifact"
+        description: "Lateral eye movements cause slow potential changes; involved in SEMS of drowsiness"
+      # [1] Appendix 2 - Principles of Digital EEG
+      - type: "Localization"
+        description: "Despite 'F' designation, actually overlies anterior temporal region"
+      # [1] EEG in the Epilepsies
+      - type: "Abnormal"
+        description: "Right temporal lobe seizure onset may show rhythmic delta with phase-reversal at F8-T8"
+      # [3] StatPearls - EEG Benign Variants
+      - type: "Normal Variant"
+        description: "Wicket spikes may extend to anterior temporal area; benign, arciform morphology"
+
+  FZ:
+    location: "Midline Frontal"
+    findings:
+      # [4] Medscape - Normal Sleep EEG
+      - type: "Sleep"
+        description: "K-complexes maximal at midline (Fz or Cz); high amplitude (>100μV), diphasic, >0.5s duration"
+      # [4] Medscape - Normal Sleep EEG
+      - type: "Sleep"
+        description: "Sleep spindles (12-16 Hz, typically 14 Hz) may predominate in frontal regions in deeper Stage II"
+      # [1] The Normal EEG - Drowsiness and Sleep
+      - type: "Sleep"
+        description: "Vertex waves have fronto-central predominance"
+      # [2] StatPearls - EEG Abnormal Waveforms
+      - type: "Abnormal"
+        description: "FIRDA maximal at Fz; bilateral, symmetric, sinusoidal 1-3 Hz delta"
+      # [1] EEG in the Epilepsies
+      - type: "Abnormal"
+        description: "Generalized 3 Hz spike-wave (absence seizures) shows frontal predominance, maximal at Fz"
+
+  # =============================================================================
+  # Central (C)
+  # =============================================================================
+
+  C3:
+    location: "Left Central"
+    findings:
+      # [1] The Normal EEG - Other Features of the Normal Waking Background
+      - type: "Normal Variant"
+        description: "Mu rhythm: 8-12 Hz, arch-shaped (arciform) waves, seen in 20-40% of normal adults"
+      # [1] The Normal EEG
+      - type: "Normal Variant"
+        description: "Mu attenuates with contralateral movement, somatosensory stimulus, or thought of movement (unlike alpha)"
+      # [4] Medscape - Normal Sleep EEG
+      - type: "Sleep"
+        description: "Sleep spindles (12-16 Hz) maximal in central regions (C3, C4, Cz) in early Stage II"
+      # [8] Pinto et al. 2014
+      - type: "Sleep"
+        description: "Vertex waves, K-complexes, and sleep spindles localized around perirolandic area"
+      # [2] StatPearls - EEG Abnormal Waveforms
+      - type: "Abnormal"
+        description: "Centrotemporal spikes (Rolandic spikes) characteristic of BECTS; horizontal dipole with negativity here"
+      # [1] The Normal EEG
+      - type: "Normal"
+        description: "Beta frequencies seen in fronto-centro-temporal regions"
+
+  C4:
+    location: "Right Central"
+    findings:
+      # [1] The Normal EEG
+      - type: "Normal Variant"
+        description: "Mu rhythm: 8-12 Hz, arch-shaped (arciform) waves, seen in 20-40% of normal adults"
+      # [1] The Normal EEG
+      - type: "Normal Variant"
+        description: "Mu attenuates with contralateral movement, somatosensory stimulus, or thought of movement"
+      # [4] Medscape - Normal Sleep EEG
+      - type: "Sleep"
+        description: "Sleep spindles maximal in central regions (C3, C4, Cz) in early Stage II"
+      # [8] Pinto et al. 2014
+      - type: "Sleep"
+        description: "Vertex waves, K-complexes, and sleep spindles localized around perirolandic area"
+      # [2] StatPearls - EEG Abnormal Waveforms
+      - type: "Abnormal"
+        description: "Centrotemporal spikes (Rolandic spikes) may appear here; BECTS shows horizontal dipole"
+      # [1] The Normal EEG
+      - type: "Normal"
+        description: "Beta frequencies seen in fronto-centro-temporal regions"
+
+  CZ:
+    location: "Midline Central (Vertex)"
+    findings:
+      # [4] Medscape - Normal Sleep EEG
+      - type: "Sleep"
+        description: "Vertex waves (V-waves): bilateral phase-reversing sharp transients, maximal at Cz, mark Stage I sleep onset"
+      # [7] learningeeg.com
+      - type: "Sleep"
+        description: "V-waves are diphasic, sharply contoured, surface-negative waves followed by small positive phase, 70-200ms duration"
+      # [4] Medscape - Normal Sleep EEG
+      - type: "Sleep"
+        description: "V-wave amplitude: 100-150μV in adults, up to 250μV in children"
+      # [5] StatPearls - K Complex
+      - type: "Sleep"
+        description: "K-complexes maximal at midline (Cz or Fz); sharp, biphasic wave >0.5s, largest event in healthy human EEG"
+      # [4] Medscape - Normal Sleep EEG
+      - type: "Sleep"
+        description: "Sleep spindles (12-16 Hz) maximal at vertex in early Stage II sleep"
+      # [1] Benign Variants
+      - type: "Normal Variant"
+        description: "Midline theta rhythm (Ciganek's rhythm): prominent theta at vertex during drowsiness; benign"
+
+  # =============================================================================
+  # Temporal (T) - 10-20 nomenclature: T3/T4/T5/T6
+  # =============================================================================
+
+  T3:
+    location: "Left Mid-Temporal"
+    alternate_name: "T7 (10-10 nomenclature)"
+    findings:
+      # [1] EEG in the Epilepsies
+      - type: "Abnormal"
+        description: "Common site for interictal epileptiform discharges in temporal lobe epilepsy"
+      # [3] StatPearls - EEG Benign Variants
+      - type: "Normal Variant"
+        description: "Wicket spikes: 6-11 Hz, arciform, temporal region, no after-going slow wave; most common benign variant"
+      # [3] StatPearls - EEG Benign Variants
+      - type: "Normal Variant"
+        description: "Wicket waves often show phase-reversal at T3; may be mistaken for epileptiform discharges"
+      # [3] StatPearls - EEG Benign Variants
+      - type: "Normal Variant"
+        description: "BETS (Benign Epileptiform Transients of Sleep / Small Sharp Spikes): low amplitude (<50μV), <50ms, temporal regions"
+      # [9] PMC Review - TLE
+      - type: "Normal Variant"
+        description: "RMTD (Rhythmic Midtemporal Theta of Drowsiness): 5-7 Hz, notched, unilateral; benign psychomotor variant"
+      # [1] The Normal EEG
+      - type: "Artifact"
+        description: "Susceptible to muscle artifact from temporalis muscle"
+      # [2] StatPearls
+      - type: "Abnormal"
+        description: "TIRDA (Temporal Intermittent Rhythmic Delta Activity): epileptogenic, unlike FIRDA"
+
+  T4:
+    location: "Right Mid-Temporal"
+    alternate_name: "T8 (10-10 nomenclature)"
+    findings:
+      # [1] EEG in the Epilepsies
+      - type: "Abnormal"
+        description: "Common site for interictal epileptiform discharges in temporal lobe epilepsy"
+      # [3] StatPearls - EEG Benign Variants
+      - type: "Normal Variant"
+        description: "Wicket spikes: 6-11 Hz, arciform, temporal region, no after-going slow wave"
+      # [3] StatPearls - EEG Benign Variants
+      - type: "Normal Variant"
+        description: "BETS: low amplitude, brief spikes during early sleep; no clinical significance"
+      # [9] PMC Review - TLE
+      - type: "Normal Variant"
+        description: "RMTD: 5-7 Hz rhythmic theta during drowsiness; does not evolve like seizures"
+      # [1] The Normal EEG
+      - type: "Artifact"
+        description: "Susceptible to muscle artifact from temporalis muscle"
+      # [2] StatPearls
+      - type: "Abnormal"
+        description: "TIRDA: epileptogenic pattern; indicates temporal lobe hyperexcitability"
+
+  T5:
+    location: "Left Posterior Temporal"
+    alternate_name: "P7 (10-10 nomenclature)"
+    findings:
+      # [1] Appendix 4 - Electrode Artifacts (Figure 90)
+      - type: "Artifact"
+        description: "Electrode 'pop' artifact can simulate rhythmic seizure activity"
+      # [1] The Normal EEG
+      - type: "Normal"
+        description: "May show extension of posterior alpha rhythm"
+      # [3] StatPearls - EEG Benign Variants
+      - type: "Normal Variant"
+        description: "14- and 6-Hz positive spikes: posterior temporal, bursts of arciform waves; benign in adolescents"
+
+  T6:
+    location: "Right Posterior Temporal"
+    alternate_name: "P8 (10-10 nomenclature)"
+    findings:
+      # [1] The Normal EEG
+      - type: "Normal"
+        description: "May show extension of posterior alpha rhythm"
+      # [3] StatPearls - EEG Benign Variants
+      - type: "Normal Variant"
+        description: "14- and 6-Hz positive spikes: posterior temporal, benign; most common in ages 12-20"
+
+  # =============================================================================
+  # Parietal (P)
+  # =============================================================================
+
+  P3:
+    location: "Left Parietal"
+    findings:
+      # [1] Appendix 4 - Movement Artifacts (Figure 88)
+      - type: "Artifact"
+        description: "Movement artifact can mimic partial seizure discharge"
+      # [1] The Normal EEG
+      - type: "Assessment"
+        description: "Evaluated for symmetry with P4; amplitude asymmetry >50% is abnormal"
+      # [6] Wikipedia - P300
+      - type: "Research/ERP"
+        description: "P3b (P300) component maximal over parietal regions; 300-500ms latency"
+      # [6] P300 Research
+      - type: "Research/ERP"
+        description: "P3b amplitude reflects attentional resource allocation; used in cognitive assessment and BCI"
+      # [9] Scientific Reports
+      - type: "Research"
+        description: "Parietal electrodes (P3, P4, Pz) show changes in dementia (AD, FTD); 95% accuracy in detection studies"
+
+  P4:
+    location: "Right Parietal"
+    findings:
+      # [1] The Normal EEG
+      - type: "Assessment"
+        description: "Evaluated for symmetry with P3; amplitude asymmetry >50% is abnormal"
+      # [6] Wikipedia - P300
+      - type: "Research/ERP"
+        description: "P3b component maximal over parietal regions; reflects decision-making and cognitive processing"
+      # [9] Scientific Reports
+      - type: "Research"
+        description: "Right parietal regions show gamma-band (40-62 Hz) changes in Parkinson's disease"
+      # [9] tDCS Research
+      - type: "Research"
+        description: "P4 overlies right intraparietal sulcus (IPS); involved in magnitude processing and numerical cognition"
+
+  PZ:
+    location: "Midline Parietal"
+    findings:
+      # [1] The Normal EEG - Drowsiness and Sleep
+      - type: "Sleep"
+        description: "K-complexes and sleep spindles may extend to midline parietal region"
+      # [6] Wikipedia - P300
+      - type: "Research/ERP"
+        description: "P3b (P300) often shows maximum amplitude at Pz; centro-parietal distribution"
+      # [6] P300 Research
+      - type: "Research/ERP"
+        description: "P3 amplitude at Pz: indicator of cognitive processing; latency reflects information processing efficiency"
+      # [9] PMC Studies
+      - type: "Research"
+        description: "P3 amplitude/latency extracted from CPz, CP1, CP2, Cz, Pz for cognitive research"
+
+  # =============================================================================
+  # Occipital (O)
+  # =============================================================================
+
+  O1:
+    location: "Left Occipital"
+    findings:
+      # [1] The Normal EEG - The Posterior Dominant Rhythm
+      - type: "Normal"
+        description: "Primary site for posterior dominant rhythm (alpha, 8-12 Hz)"
+      # [1] The Normal EEG
+      - type: "Normal"
+        description: "Alpha attenuates with eye opening (reactivity); Berger effect"
+      # [1] The Normal EEG
+      - type: "Assessment"
+        description: "Amplitude asymmetry >50% with O2 is abnormal (lower side usually abnormal)"
+      # [7] learningeeg.com - Normal Asleep
+      - type: "Sleep"
+        description: "POSTS (Positive Occipital Sharp Transients of Sleep): positive polarity, triangular, sail-like morphology"
+      # [9] Neupsy Key
+      - type: "Sleep"
+        description: "POSTS: phase reversal at O1/O2, 80-200ms duration, 20-75μV amplitude, appear in Stage I sleep"
+      # [7] learningeeg.com
+      - type: "Normal"
+        description: "Lambda waves: positive, occipital, during visual scanning/saccades; similar to POSTS but in wakefulness"
+      # [9] IOMCWORLD
+      - type: "Assessment"
+        description: "Unilateral absence of lambda waves may indicate occipital structural lesion (e.g., PCA stroke)"
+      # [1] The Normal EEG
+      - type: "Normal"
+        description: "Photic driving response: entrainment of alpha to flash frequency"
+      # [2] StatPearls - EEG Abnormal Waveforms
+      - type: "Abnormal"
+        description: "OIRDA (Occipital Intermittent Rhythmic Delta Activity): 2-4 Hz, symmetric; associated with childhood epilepsy"
+      # [7] learningeeg.com
+      - type: "Technical"
+        description: "End-of-chain electrode; may need circumferential/referential montage for proper phase reversal visualization"
+
+  O2:
+    location: "Right Occipital"
+    findings:
+      # [1] The Normal EEG
+      - type: "Normal"
+        description: "Primary site for posterior dominant rhythm (alpha, 8-12 Hz)"
+      # [1] The Normal EEG
+      - type: "Normal"
+        description: "Alpha attenuates with eye opening (reactivity)"
+      # [1] The Normal EEG
+      - type: "Assessment"
+        description: "Must be synchronous and symmetric with O1; >50% asymmetry is abnormal"
+      # [7] learningeeg.com
+      - type: "Sleep"
+        description: "POSTS: positive occipital transients during N1 sleep; may be asymmetric (up to 60% amplitude difference normal)"
+      # [9] Neupsy Key
+      - type: "Sleep"
+        description: "POSTS occur 50-94% of healthy adults if adequate sleep recorded; most common ages 15-50"
+      # [7] learningeeg.com
+      - type: "Normal"
+        description: "Lambda waves: positive, sharp, during saccadic eye movements; evoked response"
+      # [1] The Normal EEG
+      - type: "Normal"
+        description: "Photic driving response: entrainment of alpha to flash frequency"
+      # [2] StatPearls
+      - type: "Abnormal"
+        description: "OIRDA: 2-4 Hz rhythmic delta maximal at O1/O2; suggests occipital epilepsy in children"
+      # [7] learningeeg.com
+      - type: "Technical"
+        description: "End-of-chain electrode in longitudinal bipolar montage"
+
+  # =============================================================================
+  # Reference Electrodes (Ear/Mastoid)
+  # =============================================================================
+
+  A1:
+    location: "Left Earlobe / Mastoid"
+    findings:
+      # [1] The Normal EEG
+      - type: "Reference"
+        description: "Reference electrode placed on the left earlobe or mastoid process"
+      # [1] The Normal EEG
+      - type: "Reference"
+        description: "Often used as a reference point for unipolar montages; combined with A2 for linked-ears reference"
+      # [1] Common Physiological Artifacts
+      - type: "Artifact"
+        description: "May pick up ECG artifacts due to proximity to carotid artery"
+
+  A2:
+    location: "Right Earlobe / Mastoid"
+    findings:
+      # [1] The Normal EEG
+      - type: "Reference"
+        description: "Reference electrode placed on the right earlobe or mastoid process"
+      # [1] The Normal EEG
+      - type: "Reference"
+        description: "Combined with A1 to create a neutral reference (average of both ears)"
+      # [1] Common Physiological Artifacts
+      - type: "Artifact"
+        description: "Comparing A1 vs A2 referenced signals helps identify lateralized abnormalities"
+
+# ==============================================================================
+# 3. General Findings (applicable to multiple/all channels)
+# ==============================================================================
+
+general_findings:
+  # [1] The Normal EEG
+  alpha_rhythm:
+    description: "Posterior dominant rhythm (PDR): 8-12 Hz, occipital maximum, attenuates with eye opening"
+    location: "O1, O2, extending to T5, T6"
+    clinical_note: "Frequency <8 Hz in adults suggests slowing; asymmetry >50% is abnormal"
+
+  # [1] The Normal EEG
+  beta_rhythm:
+    description: "Beta activity (>13 Hz): low amplitude, frontocentrally predominant"
+    location: "F3, F4, Fz, C3, C4, Cz"
+    clinical_note: "Enhanced by benzodiazepines and barbiturates"
+
+  # [1] The Normal EEG
+  mu_rhythm:
+    description: "8-12 Hz, arciform/wicket-shaped, central regions; attenuates with movement or thought of movement"
+    location: "C3, C4"
+    clinical_note: "Differentiates from alpha by non-reactivity to eye opening; attenuates with motor/sensory activity"
+
+  # [2] StatPearls
+  firda:
+    description: "Frontal Intermittent Rhythmic Delta Activity: 1-3 Hz, rhythmic, sinusoidal"
+    location: "Fp1, Fp2, F3, F4, Fz (frontal maximum)"
+    clinical_note: "Associated with metabolic encephalopathy, diffuse dysfunction; NOT epileptogenic"
+
+  # [2] StatPearls
+  oirda:
+    description: "Occipital Intermittent Rhythmic Delta Activity: 2-4 Hz, symmetric, sinusoidal"
+    location: "O1, O2 (occipital maximum)"
+    clinical_note: "Associated with childhood epilepsy; cortical origin"
+
+  # [2] StatPearls
+  tirda:
+    description: "Temporal Intermittent Rhythmic Delta Activity: rhythmic delta, temporal region"
+    location: "T3, T4, F7, F8"
+    clinical_note: "EPILEPTOGENIC - unlike FIRDA; indicates temporal lobe hyperexcitability"
+
+  # [1] EEG in the Epilepsies
+  generalized_spike_wave:
+    description: "3 Hz spike-and-wave complexes in absence seizures"
+    location: "Generalized, frontal predominance (Fz, Cz maximum)"
+    clinical_note: "Activated by hyperventilation; inhibited by alertness"
+
+  # Sleep Architecture
+  sleep_n1:
+    description: "Stage N1 (light sleep): vertex waves, POSTS, dropout of alpha"
+    location: "Vertex waves at Cz; POSTS at O1, O2"
+
+  sleep_n2:
+    description: "Stage N2: sleep spindles (12-16 Hz) and K-complexes"
+    location: "Spindles at C3, C4, Cz, Fz; K-complexes at Fz, Cz"
+
+  # [3] StatPearls
+  benign_variants:
+    wicket_spikes: "Temporal, 6-11 Hz, arciform; no after-going slow wave; most common benign variant"
+    bets: "Benign Epileptiform Transients of Sleep; temporal/frontal, <50μV, <50ms"
+    posts: "Positive Occipital Sharp Transients of Sleep; occipital, Stage I+, positive polarity"
+    rmtd: "Rhythmic Midtemporal Theta of Drowsiness; 5-7 Hz, notched, non-evolving"
+    fourteen_and_six: "14- and 6-Hz positive spikes; posterior temporal, adolescents"
+
+# ==============================================================================
+# 4. Nomenclature Reference
+# ==============================================================================
+
+nomenclature:
+  letters:
+    Fp: "Frontopolar"
+    F: "Frontal"
+    C: "Central"
+    T: "Temporal"
+    P: "Parietal"
+    O: "Occipital"
+
+  numbers:
+    odd: "Left hemisphere (1, 3, 5, 7)"
+    even: "Right hemisphere (2, 4, 6, 8)"
+    z: "Midline (zero)"
+
+  old_to_new:
+    T3: "T7"
+    T4: "T8"
+    T5: "P7"
+    T6: "P8"
+
+# ==============================================================================
+# 5. Text Templates for LLM
+# ==============================================================================
+
+# Compact template for channel description
+text_template: |
+  {report}
+  Channel {channel_name} ({location}).
+  {findings_detail}
+
+# Channel-only template (without report)
+text_template_channel_only: |
+  {system_description}
+  Channel {channel_name} ({location}).
+  {findings_detail}
+
+# ==============================================================================
+# 6. Source Citations
+# ==============================================================================
+
+# sources:
+#   primary:
+#     - id: 1
+#       citation: "St. Louis EK, Frey LC (Eds.). Electroencephalography (EEG): An Introductory Text and Atlas of Normal and Abnormal Findings. Chicago: American Epilepsy Society; 2016."
+#       url: "https://www.ncbi.nlm.nih.gov/books/NBK390354/"
+#       license: "CC BY-NC-SA 4.0"
+#       access: "Free - NCBI Bookshelf"
+
+#   secondary:
+#     - id: 2
+#       citation: "NCBI StatPearls - EEG Abnormal Waveforms (Updated 2025)"
+#       url: "https://www.ncbi.nlm.nih.gov/books/NBK557655/"
+
+#     - id: 3
+#       citation: "NCBI StatPearls - EEG Benign Variants (Updated 2024)"
+#       url: "https://www.ncbi.nlm.nih.gov/books/NBK555899/"
+
+#     - id: 4
+#       citation: "Medscape - Normal Sleep EEG"
+#       url: "https://emedicine.medscape.com/article/1140322-overview"
+
+#     - id: 5
+#       citation: "NCBI StatPearls - Physiology, K Complex (Updated 2023)"
+#       url: "https://www.ncbi.nlm.nih.gov/books/NBK557469/"
+
+#     - id: 6
+#       citation: "Wikipedia - P300 (neuroscience)"
+#       url: "https://en.wikipedia.org/wiki/P300_(neuroscience)"
+#       license: "CC BY-SA"
+
+#     - id: 7
+#       citation: "learningeeg.com - Educational EEG Resource"
+#       url: "https://www.learningeeg.com/"
+
+#     - id: 8
+#       citation: "Pinto ALR et al. Localization of sleep spindles, K-complexes, and vertex waves with subdural electrodes in children. J Clin Neurophysiol. 2014;31(4):367-74."
+#       url: "https://pubmed.ncbi.nlm.nih.gov/25083850/"

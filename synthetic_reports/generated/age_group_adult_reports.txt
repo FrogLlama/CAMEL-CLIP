@@ -1,0 +1,897 @@
+Patient is adult. CLINICAL HISTORY: This 38-year-old male patient referred for routine EEG evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.6 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: A 64 year old right-handed male referred for routine EEG evaluation.
+MEDICATIONS: Aspirin, Lisinopril
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.8 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 44 year old female referred for routine EEG evaluation.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 9.5 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: A 26 year old right-handed female referred for baseline recording.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 10.2 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 56 year old male referred for post-treatment evaluation.
+MEDICATIONS: Aspirin, Lisinopril
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.8 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: A 51 year old right-handed female referred for baseline recording.
+MEDICATIONS: Keppra, Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10.4 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: The patient is a 46-year-old male referred for baseline recording.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.6 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: The patient is a 39-year-old male referred for monitoring for seizure activity.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 10.3 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: Female patient, age 50 referred for baseline recording.
+MEDICATIONS: Levothyroxine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 10.2 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This is a 22 year old male referred for post-treatment evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.9 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This 28-year-old male patient referred for monitoring for seizure activity.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.0 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This 31-year-old female patient referred for routine EEG evaluation.
+MEDICATIONS: Aspirin, Amlodipine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: A 55 year old right-handed female referred for screening for abnormalities.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 9.9 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 23 year old female referred for monitoring for seizure activity.
+MEDICATIONS: Keppra, Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 9.8 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: Male patient, age 60 referred for assessment of brain activity.
+MEDICATIONS: Metformin, Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.8 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This 40-year-old female patient referred for monitoring for seizure activity.
+MEDICATIONS: Aspirin, Amlodipine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.0 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This is a 63 year old male referred for routine EEG evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 10.5 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 45 year old male referred for assessment of brain activity.
+MEDICATIONS: Metformin, Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.5 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: The patient is a 26-year-old male referred for baseline recording.
+MEDICATIONS: Aspirin, Lisinopril
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.9 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: The patient is a 52-year-old male referred for follow-up study.
+MEDICATIONS: Metformin, Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 9.8 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: Female patient, age 28 referred for assessment of brain activity.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 9.6 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: The patient is a 47-year-old female referred for baseline recording.
+MEDICATIONS: Levothyroxine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.9 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 31 year old female referred for evaluation of neurological status.
+MEDICATIONS: Keppra, Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 10.2 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: Male patient, age 33 referred for routine EEG evaluation.
+MEDICATIONS: Keppra, Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 10.1 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 33 year old female referred for screening for abnormalities.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 10.3 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: The patient is a 31-year-old female referred for post-treatment evaluation.
+MEDICATIONS: Levothyroxine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 9.9 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 63 year old male referred for evaluation of neurological status.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.0 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This 41-year-old female patient referred for post-treatment evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 10.5 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: Female patient, age 46 referred for baseline recording.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10.2 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This is a 57 year old female referred for monitoring for seizure activity.
+MEDICATIONS: Keppra, Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.3 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: A 30 year old right-handed female referred for post-treatment evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 10.4 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This 53-year-old male patient referred for post-treatment evaluation.
+MEDICATIONS: Keppra, Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 9.7 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This 38-year-old male patient referred for assessment of brain activity.
+MEDICATIONS: Metformin, Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.3 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: The patient is a 62-year-old female referred for assessment of brain activity.
+MEDICATIONS: Aspirin, Amlodipine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 10.3 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: A 62 year old right-handed female referred for evaluation of neurological status.
+MEDICATIONS: Keppra, Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 9.6 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: A 23 year old right-handed female referred for screening for abnormalities.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 9.5 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: A 53 year old right-handed male referred for post-treatment evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 9.5 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: Male patient, age 62 referred for evaluation of neurological status.
+MEDICATIONS: Keppra, Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.8 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 30 year old male referred for routine EEG evaluation.
+MEDICATIONS: Keppra, Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10.1 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: A 63 year old right-handed female referred for post-treatment evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 10.1 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: The patient is a 23-year-old female referred for baseline recording.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.2 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This 28-year-old female patient referred for evaluation of neurological status.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10.0 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: A 57 year old right-handed male referred for evaluation of neurological status.
+MEDICATIONS: Aspirin, Lisinopril
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 10.1 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: Male patient, age 27 referred for post-treatment evaluation.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10.0 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This 43-year-old male patient referred for monitoring for seizure activity.
+MEDICATIONS: Keppra, Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 9.5 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: Female patient, age 45 referred for baseline recording.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 10.4 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: A 26 year old right-handed female referred for baseline recording.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.1 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 34 year old female referred for post-treatment evaluation.
+MEDICATIONS: Levothyroxine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.9 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This 52-year-old female patient referred for follow-up study.
+MEDICATIONS: Aspirin, Amlodipine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10.0 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: Female patient, age 60 referred for post-treatment evaluation.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 9.9 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: A 64 year old right-handed female referred for monitoring for seizure activity.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 10.2 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This 24-year-old male patient referred for screening for abnormalities.
+MEDICATIONS: Metformin, Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 10.3 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This 36-year-old male patient referred for routine EEG evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.5 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: The patient is a 49-year-old male referred for routine EEG evaluation.
+MEDICATIONS: Metformin, Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 9.7 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This is a 52 year old male referred for monitoring for seizure activity.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.5 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 38 year old female referred for baseline recording.
+MEDICATIONS: Keppra, Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.3 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: The patient is a 23-year-old female referred for baseline recording.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 10.2 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 53 year old male referred for assessment of brain activity.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 10.2 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 34 year old male referred for follow-up study.
+MEDICATIONS: Aspirin, Lisinopril
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.5 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: A 30 year old right-handed female referred for post-treatment evaluation.
+MEDICATIONS: Aspirin, Amlodipine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.5 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: Female patient, age 58 referred for screening for abnormalities.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.8 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This 27-year-old female patient referred for screening for abnormalities.
+MEDICATIONS: Keppra, Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 10.5 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This 20-year-old male patient referred for assessment of brain activity.
+MEDICATIONS: Metformin, Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.7 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: A 65 year old right-handed female referred for routine EEG evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.9 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: Male patient, age 30 referred for follow-up study.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 10.0 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: A 50 year old right-handed female referred for assessment of brain activity.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.3 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This 48-year-old male patient referred for monitoring for seizure activity.
+MEDICATIONS: Metformin, Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 9.8 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This 29-year-old male patient referred for assessment of brain activity.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.9 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This 20-year-old female patient referred for post-treatment evaluation.
+MEDICATIONS: Levothyroxine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 9.5 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This 40-year-old male patient referred for routine EEG evaluation.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.8 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 40 year old male referred for screening for abnormalities.
+MEDICATIONS: Aspirin, Lisinopril
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.7 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: The patient is a 30-year-old male referred for monitoring for seizure activity.
+MEDICATIONS: Aspirin, Lisinopril
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 10.3 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: A 29 year old right-handed female referred for baseline recording.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.7 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: A 39 year old right-handed male referred for baseline recording.
+MEDICATIONS: Aspirin, Lisinopril
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 10.1 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: The patient is a 30-year-old male referred for monitoring for seizure activity.
+MEDICATIONS: Metformin, Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 10.1 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 55 year old female referred for evaluation of neurological status.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 10.2 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This 29-year-old male patient referred for post-treatment evaluation.
+MEDICATIONS: Metformin, Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10.5 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This 45-year-old male patient referred for evaluation of neurological status.
+MEDICATIONS: Keppra, Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.6 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This is a 55 year old male referred for baseline recording.
+MEDICATIONS: Metformin, Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 10.4 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: Male patient, age 56 referred for assessment of brain activity.
+MEDICATIONS: Aspirin, Lisinopril
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.1 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 25 year old male referred for follow-up study.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 10.4 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This 30-year-old female patient referred for screening for abnormalities.
+MEDICATIONS: Levothyroxine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 10.4 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: The patient is a 33-year-old female referred for post-treatment evaluation.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.1 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This 44-year-old female patient referred for follow-up study.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.5 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This is a 34 year old male referred for screening for abnormalities.
+MEDICATIONS: Keppra, Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10.4 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This 29-year-old male patient referred for post-treatment evaluation.
+MEDICATIONS: Keppra, Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 10.5 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: Female patient, age 21 referred for routine EEG evaluation.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 10.0 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: The patient is a 23-year-old female referred for screening for abnormalities.
+MEDICATIONS: Keppra, Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Background activity is characterized by a 10.5 Hz alpha rhythm in the posterior regions. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This is a 56 year old male referred for assessment of brain activity.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.7 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: The patient is a 53-year-old male referred for monitoring for seizure activity.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10.2 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This 32-year-old male patient referred for screening for abnormalities.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 9.8 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 18 year old female referred for evaluation of neurological status.
+MEDICATIONS: None reported
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 9.7 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 61 year old male referred for assessment of brain activity.
+MEDICATIONS: Keppra, Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 9.7 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal EEG in wakefulness and sleep.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: Male patient, age 52 referred for monitoring for seizure activity.
+MEDICATIONS: Metformin, Atorvastatin
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10.1 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Normal awake and sleep EEG.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: A 32 year old right-handed male referred for evaluation of neurological status.
+MEDICATIONS: Aspirin, Lisinopril
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 10.0 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: The patient is a 63-year-old female referred for screening for abnormalities.
+MEDICATIONS: None
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 10.1 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: A 36 year old right-handed female referred for follow-up study.
+MEDICATIONS: Aspirin, Amlodipine
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The background EEG demonstrates normal organized activity with a well-defined posterior dominant rhythm of 10.4 Hz. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is adult. CLINICAL HISTORY: This is a 65 year old male referred for post-treatment evaluation.
+MEDICATIONS: Aspirin, Lisinopril
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: In wakefulness, there is a 10.2 Hz posterior dominant rhythm with good organization. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: This is a normal EEG study.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This 31-year-old female patient referred for assessment of brain activity.
+MEDICATIONS: Keppra, Depakote
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: Normal EEG pattern with 10.2 Hz posterior dominant rhythm and appropriate reactivity. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: No epileptiform discharges or focal abnormalities.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
+
+================================================================================
+
+Patient is mature patient. CLINICAL HISTORY: This is a 53 year old male referred for screening for abnormalities.
+MEDICATIONS: Keppra, Lamictal
+INTRODUCTION: Digital video EEG was performed using standard 10-20 electrode placement system. The patient was recorded during wakefulness and sleep.
+DESCRIPTION OF THE RECORD: The recording shows a 10.3 Hz alpha rhythm with normal anterior-posterior gradient. Sleep stages including drowsiness and light sleep are captured with appropriate sleep architecture.
+IMPRESSION: Within normal limits for age.
+CLINICAL CORRELATION: No epileptiform features identified. Normal study for age and gender.
