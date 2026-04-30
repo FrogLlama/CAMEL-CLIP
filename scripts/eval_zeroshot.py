@@ -13,11 +13,8 @@ from torch.utils.data import DataLoader
 from sklearn.metrics import accuracy_score, balanced_accuracy_score, classification_report
 
 from config import TUAB_CHANNELS, TUAB_PREPROCESSED_DIR
-from camelclip.models.clip_model_channel_aware import (
-    CBraModCLIPChannelAwareSeparate,
-    CBraModCLIPChannelAwareSeparateV2G,
-)
-from camelclip.datasets.tuab_dataset_channel_aware import TUABPatchDatasetChannelAwareSeparate
+from camelclip.models.clip_model_channel_aware import CAMELCLIP
+from camelclip.datasets.tuab_dataset_channel_aware import TUABDatasetCAMELCLIP
 from camelclip.utils.helpers import set_seed, worker_init_fn
 from camelclip.utils.channel_text import get_all_cached_channel_infos, get_cached_descriptions
 
@@ -27,28 +24,17 @@ AVAILABLE_TASKS = ['pathological', 'gender', 'under_50']
 
 def load_clip_model(checkpoint_path: str):
     """
-    Load CLIP model from checkpoint, auto-detecting model type (V2 vs V2G).
+    Load CAMEL-CLIP model from checkpoint.
 
     Args:
         checkpoint_path: Path to checkpoint file
 
     Returns:
-        Tuple of (clip_model, model_type)
-        model_type: 'separate' or 'v2g'
+        clip_model: Loaded CAMELCLIP model
     """
-    checkpoint = torch.load(checkpoint_path, map_location='cpu')
-    state_dict = checkpoint.get('state_dict', checkpoint)
-
-    is_v2g = any('report_global_proj' in key for key in state_dict.keys())
-
-    if is_v2g:
-        print("  Detected: V2G (Separate + Global) Model")
-        clip_model = CBraModCLIPChannelAwareSeparateV2G.load_from_checkpoint(checkpoint_path)
-        return clip_model, 'v2g'
-    else:
-        print("  Detected: V2 (Separate Encoding) Model")
-        clip_model = CBraModCLIPChannelAwareSeparate.load_from_checkpoint(checkpoint_path)
-        return clip_model, 'separate'
+    print("  Loading CAMEL-CLIP model...")
+    clip_model = CAMELCLIP.load_from_checkpoint(checkpoint_path)
+    return clip_model
 
 
 def get_task_config(task_name):
@@ -117,7 +103,7 @@ def load_synthetic_reports_safe(task_name: str, class_name: str, n_reports: int 
         return []
 
 
-def extract_ensemble_prototype_embeddings_separate(
+def extract_ensemble_prototype_embeddings(
     model,
     device,
     task_name,
@@ -125,7 +111,7 @@ def extract_ensemble_prototype_embeddings_separate(
     channel_infos=None
 ):
     """
-    Extract ensemble prototype embeddings from synthetic reports (Separate encoding).
+    Extract ensemble prototype embeddings from synthetic reports.
 
     Returns:
         class_embeddings: dict mapping class_name to normalized embedding tensor
@@ -139,7 +125,7 @@ def extract_ensemble_prototype_embeddings_separate(
     class_names = task_config['class_names']
     fallback_reports = task_config['fallback_reports']
 
-    print(f"\n=== Extracting Ensemble Prototypes for '{task_name}' (Separate) ===")
+    print(f"\n=== Extracting Ensemble Prototypes for '{task_name}' ===")
 
     class_embeddings = {}
 
@@ -177,14 +163,14 @@ def extract_ensemble_prototype_embeddings_separate(
     return class_embeddings
 
 
-def extract_simple_text_prototype_embeddings_separate(
+def extract_simple_text_prototype_embeddings(
     model,
     device,
     task_name,
     channel_infos=None
 ):
     """
-    Extract prototype embeddings using simple one-line texts (Separate encoding).
+    Extract prototype embeddings using simple one-line texts.
 
     Returns:
         class_embeddings: dict mapping class_name to normalized embedding tensor
@@ -198,7 +184,7 @@ def extract_simple_text_prototype_embeddings_separate(
     class_names = task_config['class_names']
     simple_texts = task_config['simple_texts']
 
-    print(f"\n=== Extracting Simple Text Prototypes for '{task_name}' (Separate) ===")
+    print(f"\n=== Extracting Simple Text Prototypes for '{task_name}' ===")
 
     class_embeddings = {}
 
@@ -229,7 +215,7 @@ def extract_single_prompt_prototype_embeddings_separate(
     channel_infos=None
 ):
     """
-    Extract prototype embeddings using single prompts (Separate encoding).
+    Extract prototype embeddings using single text prompts.
 
     Returns:
         class_embeddings: dict mapping class_name to normalized embedding tensor
@@ -243,7 +229,7 @@ def extract_single_prompt_prototype_embeddings_separate(
     class_names = task_config['class_names']
     single_prompts = task_config['single_prompts']
 
-    print(f"\n=== Extracting Single Prompt Prototypes for '{task_name}' (Separate) ===")
+    print(f"\n=== Extracting Single Prompt Prototypes for '{task_name}' ===")
 
     class_embeddings = {}
 
@@ -305,7 +291,7 @@ def evaluate_single_task_separate(
     verbose=True
 ):
     """
-    Evaluate zero-shot classification for a single task (Separate encoding model)
+    Evaluate zero-shot classification for a single task.
     """
     descriptions = get_cached_descriptions()
     channel_infos = get_all_cached_channel_infos(TUAB_CHANNELS, descriptions)
@@ -317,11 +303,11 @@ def evaluate_single_task_separate(
                 model, device, task_name, channel_infos
             )
         elif simple_text:
-            class_embeddings = extract_simple_text_prototype_embeddings_separate(
+            class_embeddings = extract_simple_text_prototype_embeddings(
                 model, device, task_name, channel_infos
             )
         else:
-            class_embeddings = extract_ensemble_prototype_embeddings_separate(
+            class_embeddings = extract_ensemble_prototype_embeddings(
                 model, device, task_name, n_reports, channel_infos
             )
 
@@ -402,7 +388,7 @@ def evaluate_single_task_separate(
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Zero-shot Classification (Separate Encoding)')
+    parser = argparse.ArgumentParser(description='Zero-shot Classification with CAMEL-CLIP')
 
     # Model
     parser.add_argument('--checkpoint', type=str, required=True,
@@ -437,9 +423,9 @@ def main():
     # Device
     device = torch.device(f'cuda:{args.gpu}')
 
-    # Load model (auto-detect V2 vs V2G)
+    # Load CAMEL-CLIP model
     print(f"Loading model from {args.checkpoint}")
-    model, model_type = load_clip_model(args.checkpoint)
+    model = load_clip_model(args.checkpoint)
     model.to(device)
     model.eval()
 
@@ -447,14 +433,11 @@ def main():
     for param in model.parameters():
         param.requires_grad = False
 
-    if model_type == 'v2g':
-        print(f"Model loaded. Per-channel dim: {model.per_channel_dim}, Global dim: {model.global_dim}")
-    else:
-        print(f"Model loaded. Per-channel dim: {model.per_channel_dim}")
+    print(f"Model loaded. Per-channel dim: {model.per_channel_dim}, Global dim: {model.global_dim}")
 
     # Load dataset
-    print(f"\nLoading TUAB {args.split} dataset (Separate encoding)...")
-    dataset = TUABPatchDatasetChannelAwareSeparate(
+    print(f"\nLoading TUAB {args.split} dataset...")
+    dataset = TUABDatasetCAMELCLIP(
         TUAB_PREPROCESSED_DIR,
         split=args.split,
         channel_shuffle_prob=0.0  # No shuffle for evaluation
@@ -465,7 +448,7 @@ def main():
         batch_size=args.batch_size,
         shuffle=False,
         num_workers=args.num_workers,
-        collate_fn=TUABPatchDatasetChannelAwareSeparate.collate_fn,
+        collate_fn=TUABDatasetCAMELCLIP.collate_fn,
         worker_init_fn=worker_init_fn,
     )
     print(f"Dataset size: {len(dataset)}")

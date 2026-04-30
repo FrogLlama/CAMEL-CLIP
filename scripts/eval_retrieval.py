@@ -1,4 +1,4 @@
-# EEG-to-Report Retrieval (Channel-Aware CLIP - V2G Model)
+# EEG-to-Report Retrieval (Channel-Aware CLIP - CAMEL-CLIP Model)
 #
 #   [Global(64d) | Chan0(32d) | Chan1(32d) | ... | Chan20(32d)]
 
@@ -19,8 +19,8 @@ import seaborn as sns
 from sklearn.metrics import confusion_matrix
 
 from config import TUAB_CHANNELS, TUAB_PREPROCESSED_DIR
-from camelclip.models.clip_model_channel_aware import CBraModCLIPChannelAwareSeparateV2G
-from camelclip.datasets.tuab_dataset_channel_aware import TUABPatchDatasetChannelAwareSeparate
+from camelclip.models.clip_model_channel_aware import CAMELCLIP
+from camelclip.datasets.tuab_dataset_channel_aware import TUABDatasetCAMELCLIP
 from camelclip.utils.helpers import set_seed, worker_init_fn
 from camelclip.utils.channel_text import generate_all_channel_infos, get_cached_descriptions
 
@@ -155,7 +155,7 @@ def extract_train_report_embeddings(model, train_loader, device, descriptions):
     Train set     ( )
 
     Args:
-        model: CBraModCLIPChannelAwareSeparateV2G instance
+        model: CAMELCLIP instance
         train_loader: Train data loader
         device: torch device
         descriptions: Channel descriptions
@@ -179,7 +179,7 @@ def extract_train_report_embeddings(model, train_loader, device, descriptions):
         for batch in tqdm(train_loader, desc="Building database"):
             eeg_batch, reports, channel_infos_batch, channel_names_batch, sample_ids = batch
 
-            # Generate text embeddings using text_branch (V2G model)
+            # Generate text embeddings using text_branch (CAMEL-CLIP model)
             # reports: List[str], channel_infos_batch: List[List[str]]
             text_emb = model.text_branch(reports, channel_infos_batch)  # (B, global_dim + C×per_channel_dim)
             text_emb = F.normalize(text_emb, p=2, dim=-1)
@@ -212,7 +212,7 @@ def extract_test_eeg_embeddings(model, test_loader, device):
     Test set  EEG   ()
 
     Args:
-        model: CBraModCLIPChannelAwareSeparateV2G instance
+        model: CAMELCLIP instance
         test_loader: Test data loader
         device: torch device
 
@@ -236,7 +236,7 @@ def extract_test_eeg_embeddings(model, test_loader, device):
             eeg_batch, reports, channel_infos_batch, channel_names_batch, sample_ids = batch
             eeg_batch = eeg_batch.to(device)
 
-            # Extract EEG embeddings using eeg_branch (V2G model)
+            # Extract EEG embeddings using eeg_branch (CAMEL-CLIP model)
             eeg_emb = model.eeg_branch(eeg_batch, channel_names_batch)  # (B, global_dim + C×per_channel_dim)
             eeg_emb = F.normalize(eeg_emb, p=2, dim=-1)
 
@@ -468,7 +468,7 @@ def retrieve_and_evaluate(
     save_dir=None,
 ):
     """EEG → Report    """
-    print("\n=== EEG-to-Report Retrieval (V2G) ===")
+    print("\n=== EEG-to-Report Retrieval (CAMEL-CLIP) ===")
     print(f"Query: {len(test_eeg_embs)} test EEGs")
     print(f"Database: {len(train_report_embs)} train reports")
 
@@ -805,7 +805,7 @@ def retrieve_and_evaluate(
 def print_results(results, k_values):
     """Print evaluation results"""
     print("\n" + "="*80)
-    print("EEG-to-Report Retrieval Results (Channel-Aware CLIP V2G)")
+    print("EEG-to-Report Retrieval Results (Channel-Aware CLIP CAMEL-CLIP)")
     print("="*80)
 
     # Per-Attribute Accuracy
@@ -924,8 +924,8 @@ def save_results(results, confusion_matrices, k_values, save_dir):
     os.makedirs(save_dir, exist_ok=True)
 
     # Save metrics to markdown
-    with open(os.path.join(save_dir, 'eeg_to_report_metrics_v2g.md'), 'w') as f:
-        f.write("# EEG-to-Report Retrieval Results (Channel-Aware CLIP V2G)\n\n")
+    with open(os.path.join(save_dir, 'eeg_to_report_metrics.md'), 'w') as f:
+        f.write("# EEG-to-Report Retrieval Results (Channel-Aware CLIP CAMEL-CLIP)\n\n")
 
         # Per-Attribute Accuracy
         f.write("## Per-Attribute Accuracy - Overall\n\n")
@@ -1158,7 +1158,7 @@ def save_results(results, confusion_matrices, k_values, save_dir):
                 f.write(f"- FPR (False Positive Rate): {fpr:.4f}\n")
                 f.write(f"- Balanced Accuracy: {bal_acc:.4f}\n\n")
 
-    print(f"\nSaved metrics to {os.path.join(save_dir, 'eeg_to_report_metrics_v2g.md')}")
+    print(f"\nSaved metrics to {os.path.join(save_dir, 'eeg_to_report_metrics.md')}")
 
     # Visualize
     visualize_results(results, confusion_matrices, k_values, save_dir)
@@ -1193,8 +1193,8 @@ def save_detailed_examples(
             if len(selected_query_indices) >= 20:
                 break
 
-    with open(os.path.join(save_dir, 'retrieval_examples_v2g.txt'), 'w') as f:
-        f.write("=== EEG-to-Report Retrieval Examples (Channel-Aware CLIP V2G) ===\n\n")
+    with open(os.path.join(save_dir, 'retrieval_examples.txt'), 'w') as f:
+        f.write("=== EEG-to-Report Retrieval Examples (Channel-Aware CLIP CAMEL-CLIP) ===\n\n")
 
         for idx, i in enumerate(selected_query_indices, start=1):
             f.write(f"\n{'='*80}\n")
@@ -1225,7 +1225,7 @@ def save_detailed_examples(
                 f.write(f"\n[Rank {rank}] ({match_str}) - {train_sample_ids[retrieved_idx]}\n")
                 f.write(f"{retrieved_report}\n")
 
-    print(f"Saved detailed examples to {os.path.join(save_dir, 'retrieval_examples_v2g.txt')}")
+    print(f"Saved detailed examples to {os.path.join(save_dir, 'retrieval_examples.txt')}")
 
 
 def visualize_results(results, confusion_matrices, k_values, save_dir):
@@ -1341,10 +1341,10 @@ def visualize_results(results, confusion_matrices, k_values, save_dir):
             ax.set_ylabel('True', fontsize=9)
             ax.set_xlabel('Predicted', fontsize=9)
 
-    fig.suptitle('EEG-to-Report Retrieval Performance (Channel-Aware CLIP V2G)', fontsize=14, fontweight='bold')
+    fig.suptitle('EEG-to-Report Retrieval Performance (Channel-Aware CLIP CAMEL-CLIP)', fontsize=14, fontweight='bold')
 
-    plt.savefig(os.path.join(save_dir, 'eeg_to_report_metrics_v2g.png'), dpi=300, bbox_inches='tight')
-    print(f"Saved figure to {os.path.join(save_dir, 'eeg_to_report_metrics_v2g.png')}")
+    plt.savefig(os.path.join(save_dir, 'eeg_to_report_metrics.png'), dpi=300, bbox_inches='tight')
+    print(f"Saved figure to {os.path.join(save_dir, 'eeg_to_report_metrics.png')}")
     plt.close()
 
 
@@ -1379,9 +1379,9 @@ def collate_fn_separate(batch):
 
 
 def main():
-    parser = argparse.ArgumentParser(description='EEG-to-Report Retrieval (Channel-Aware CLIP V2G)')
+    parser = argparse.ArgumentParser(description='EEG-to-Report Retrieval (Channel-Aware CLIP CAMEL-CLIP)')
     parser.add_argument('--checkpoint', type=str, required=True,
-                        help='Path to V2G model checkpoint')
+                        help='Path to CAMEL-CLIP model checkpoint')
     parser.add_argument('--data_dir', type=str, default=TUAB_PREPROCESSED_DIR,
                         help='Path to TUAB preprocessed data')
     parser.add_argument('--batch_size', type=int, default=64,
@@ -1404,17 +1404,17 @@ def main():
     print(f"Using device: {device}")
 
     # Load model
-    print(f"\n=== Loading V2G Model ===")
+    print(f"\n=== Loading CAMEL-CLIP Model ===")
     print(f"Checkpoint: {args.checkpoint}")
 
-    model = CBraModCLIPChannelAwareSeparateV2G.load_from_checkpoint(args.checkpoint)
+    model = CAMELCLIP.load_from_checkpoint(args.checkpoint)
     model.to(device)
     model.eval()
 
     for param in model.parameters():
         param.requires_grad = False
 
-    print(f"Model loaded successfully (V2G with Global Embedding)")
+    print(f"Model loaded successfully (CAMEL-CLIP with Global Embedding)")
     print(f"  Per-channel dim: {model.per_channel_dim}")
     print(f"  Global dim: {model.global_dim}")
 
@@ -1426,7 +1426,7 @@ def main():
     print(f"Data directory: {args.data_dir}")
 
     # Train set (database)
-    train_dataset = TUABPatchDatasetChannelAwareSeparate(
+    train_dataset = TUABDatasetCAMELCLIP(
         data_dir=args.data_dir,
         split='train',
         mode='all',
@@ -1444,7 +1444,7 @@ def main():
     )
 
     # Test set (queries)
-    test_dataset = TUABPatchDatasetChannelAwareSeparate(
+    test_dataset = TUABDatasetCAMELCLIP(
         data_dir=args.data_dir,
         split='eval',
         shuffle_files=False,
@@ -1470,9 +1470,9 @@ def main():
     test_eeg_embs, test_labels, test_sample_ids, test_reports = \
         extract_test_eeg_embeddings(model, test_loader, device)
 
-    # Set save directory (default: ./eeg_to_report_results_v2g under current working directory)
+    # Set save directory (default: ./eeg_to_report_results under current working directory)
     if args.save_dir is None:
-        args.save_dir = os.path.join(os.getcwd(), 'eeg_to_report_results_v2g')
+        args.save_dir = os.path.join(os.getcwd(), 'eeg_to_report_results')
 
     # Perform retrieval and evaluation
     results, confusion_matrices = retrieve_and_evaluate(

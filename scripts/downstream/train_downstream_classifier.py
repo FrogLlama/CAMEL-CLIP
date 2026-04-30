@@ -14,11 +14,7 @@ from pytorch_lightning.callbacks import ModelCheckpoint, LearningRateMonitor
 from torch.utils.data import DataLoader
 
 from config import *
-from camelclip.models.clip_model_channel_aware import (
-    CBraModCLIPChannelAware,
-    CBraModCLIPChannelAwareSeparate,
-    CBraModCLIPChannelAwareSeparateV2G,
-)
+from camelclip.models.clip_model_channel_aware import CAMELCLIP
 from camelclip.models.classifier import EEGClassifier
 from camelclip.datasets.tuab_dataset import LabeledTUABDataset
 from camelclip.datasets.chbmit_dataset import CHBMITDataset
@@ -28,9 +24,8 @@ from camelclip.utils.helpers import set_seed, worker_init_fn
 
 class EEGEncoderWrapper(torch.nn.Module):
     """
-    Wrapper for Channel-Aware EEG encoder.
-    Extracts EEG embeddings using the eeg_branch from CBraModCLIPChannelAware.
-    Works for both standard and Separate encoding models.
+    Wrapper for the CAMEL-CLIP EEG encoder.
+    Extracts EEG embeddings using the eeg_branch from a CAMELCLIP model.
     """
     def __init__(self, clip_model, channel_names):
         super().__init__()
@@ -56,34 +51,17 @@ class EEGEncoderWrapper(torch.nn.Module):
 
 def load_clip_model(checkpoint_path: str):
     """
-    Load CLIP model from checkpoint, auto-detecting model type.
+    Load CAMEL-CLIP model from checkpoint.
 
     Args:
         checkpoint_path: Path to checkpoint file
 
     Returns:
-        Tuple of (clip_model, model_type)
-        model_type: 'standard', 'separate', or 'v2g'
+        clip_model: Loaded CAMELCLIP model
     """
-    # Load checkpoint to check model type
-    checkpoint = torch.load(checkpoint_path, map_location='cpu')
-    state_dict = checkpoint.get('state_dict', checkpoint)
-
-    is_v2g = any('report_global_proj' in key for key in state_dict.keys())
-    is_separate = any('fusion_fc' in key for key in state_dict.keys())
-
-    if is_v2g:
-        print("  Detected: V2G (Separate + Global) Model")
-        clip_model = CBraModCLIPChannelAwareSeparateV2G.load_from_checkpoint(checkpoint_path, strict=False)
-        return clip_model, 'v2g'
-    elif is_separate:
-        print("  Detected: V2 (Separate Encoding) Model")
-        clip_model = CBraModCLIPChannelAwareSeparate.load_from_checkpoint(checkpoint_path, strict=False)
-        return clip_model, 'separate'
-    else:
-        print("  Detected: Standard Channel-Aware Model")
-        clip_model = CBraModCLIPChannelAware.load_from_checkpoint(checkpoint_path, strict=False)
-        return clip_model, 'standard'
+    print("  Loading CAMEL-CLIP model...")
+    clip_model = CAMELCLIP.load_from_checkpoint(checkpoint_path, strict=False)
+    return clip_model
 
 
 def main():
@@ -195,9 +173,9 @@ def main():
 
         set_seed(seed)
 
-        # Load CLIP model (auto-detect standard vs separate)
-        print(f"Loading Channel-Aware CLIP model from {args.clip_checkpoint}")
-        clip_model, model_type = load_clip_model(args.clip_checkpoint)
+        # Load CAMEL-CLIP model
+        print(f"Loading CAMEL-CLIP model from {args.clip_checkpoint}")
+        clip_model = load_clip_model(args.clip_checkpoint)
         clip_model.eval()
 
         # Create EEG encoder wrapper

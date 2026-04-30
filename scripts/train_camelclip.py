@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-# Channel-Aware CLIP Training Script (Separate Encoding) V2G
+# CAMEL-CLIP Training Script
 
 import os
 import sys
@@ -21,13 +21,10 @@ from torch.utils.data import DataLoader
 from typing import List, Tuple, Optional, Dict
 
 from config import *
-from camelclip.models.clip_model_channel_aware import (
-    EEGBranchChannelAwareWithGlobal,
-    TextBranchChannelAwareSeparateWithGlobal,
-)
-from camelclip.datasets.tuab_dataset_channel_aware import TUABPatchDatasetChannelAwareSeparate
+from camelclip.models.clip_model_channel_aware import CAMELCLIP
+from camelclip.datasets.tuab_dataset_channel_aware import TUABDatasetCAMELCLIP
 from camelclip.utils.helpers import set_seed, worker_init_fn
-from camelclip.utils.zeroshot_callback import ZeroShotEvalCallbackSeparate
+from camelclip.utils.zeroshot_callback import ZeroShotEvalCallbackCAMELCLIP
 
 # Channel exclusion presets for unseen channel generalization testing
 CHANNEL_EXCLUDE_PRESETS = {
@@ -96,481 +93,10 @@ def filter_channels_by_exclusion(
     return filtered_channels, kept_indices
 
 
-class CBraModCLIPChannelAwareSeparateV2G(LightningModule):
-    """
-    Channel-Aware CBraMod-CLIP Model with Separate Encoding and Global Embedding (V2G).
-
-    V2G :
-    - V2 Dual Contrastive Loss 
-    -   + Global Embedding 
-    - EEG Global: d_model(200d) Attention Pooling →    
-    - Text Global: Report-only projection →  / 
-    -  : (B, C×per_channel_dim + global_dim)
-    """
-
-    def __init__(
-        self,
-        # EEG Encoder
-        eeg_emb_dim: int = 200,
-        eeg_num_patches: int = 6,
-        eeg_patch_size: int = 200,
-        eeg_n_layer: int = 12,
-        eeg_trainable: bool = True,
-        # Text Encoder
-        text_model_name: str = "medicalai/ClinicalBERT",
-        text_trainable: bool = False,
-        # Channel-Aware
-        per_channel_dim: int = 32,
-        global_dim: int = 64,
-        text_chunk_size: int = 512,
-        # Training
-        lr: float = 1e-4,
-        lr_eeg_frac: float = 0.5,
-        weight_decay: float = 1e-4,
-        temperature: float = 0.1,
-        section_drop_prob: float = 0.0,
-        # Channel-level contrastive loss weight
-        channel_loss_weight: float = 0.5,
-        # Number of channels to sample per sample for channel loss
-        num_sampled_channels: int = 3,
-        # DCL (Decoupled Contrastive Learning) loss
-        use_dcl_loss: bool = False,
-        **kwargs,
-    ):
-        super().__init__()
-        self.save_hyperparameters()
-
-        self.lr = lr
-        self.lr_eeg = lr * lr_eeg_frac
-        self.weight_decay = weight_decay
-        self.temperature = temperature
-        self.per_channel_dim = per_channel_dim
-        self.global_dim = global_dim
-        self.section_drop_prob = section_drop_prob
-        self.channel_loss_weight = channel_loss_weight
-        self.num_sampled_channels = num_sampled_channels
-        self.use_dcl_loss = use_dcl_loss
-
-        # EEG Branch with Global Embedding
-        self.eeg_branch = EEGBranchChannelAwareWithGlobal(
-            d_model=eeg_emb_dim,
-            per_channel_dim=per_channel_dim,
-            global_dim=global_dim,
-            num_patches=eeg_num_patches,
-            patch_size=eeg_patch_size,
-            n_layer=eeg_n_layer,
-            trainable=eeg_trainable,
-        )
-
-        # Text Branch with Global Embedding (Separate Encoding)
-        self.text_branch = TextBranchChannelAwareSeparateWithGlobal(
-            text_dim=768,
-            per_channel_dim=per_channel_dim,
-            global_dim=global_dim,
-            model_name=text_model_name,
-            trainable=text_trainable,
-            chunk_size=text_chunk_size,
-            section_drop_prob=section_drop_prob,
-        )
-
-    def clear_text_cache(self):
-        """Clear the text embedding cache."""
-        self.text_branch.clear_cache()
-
-    def clear_report_cache(self):
-        """Clear only report cache (keep channel cache)."""
-        self.text_branch.clear_report_cache()
-
-    def get_text_cache_size(self) -> Tuple[int, int]:
-        """Get the number of cached embeddings (report, channel)."""
-        return len(self.text_branch._report_cache), len(self.text_branch._channel_cache)
-
-    def get_ensemble_prototype(
-        self,
-        reports: List[str],
-        channel_infos: List[str],
-    ) -> torch.Tensor:
-        """Generate ensemble prototype."""
-        return self.text_branch.get_ensemble_prototype(reports, channel_infos)
-
-    def forward(
-        self,
-        eeg_batch: torch.Tensor,
-        reports: List[str],
-        channel_infos: List[List[str]],
-        channel_names: List[List[str]],
-    ) -> Tuple[torch.Tensor, torch.Tensor, torch.Tensor, torch.Tensor]:
-        """
-        Forward pass with separate report and channel info encoding.
-
-        Args:
-            eeg_batch: (B, C, P, patch_size)
-            reports: List of B report strings
-            channel_infos: List of B samples, each with C channel info strings
-            channel_names: List of B samples, each with C channel names
-
-        Returns:
-            eeg_emb_full: (B, C×per_channel_dim + global_dim) -   (L2 norm)
-            text_emb_full: (B, C×per_channel_dim + global_dim) -   (L2 norm)
-            eeg_emb_channels: (B, C, per_channel_dim) -   (Global ,  L2 norm)
-            text_emb_channels: (B, C, per_channel_dim) -   (Global ,  L2 norm)
-        """
-        # EEG branch
-        eeg_emb_full, eeg_emb_channels = self.eeg_branch(
-            eeg_batch, channel_names, return_channel_embs=True
-        )
-
-        # Text branch
-        text_emb_full, text_emb_channels = self.text_branch(
-            reports, channel_infos, return_channel_embs=True
-        )
-
-        return eeg_emb_full, text_emb_full, eeg_emb_channels, text_emb_channels
-
-    @staticmethod
-    def get_duplicate_report_mask(reports: List[str]) -> torch.Tensor:
-        """
-        Create a mask for duplicate reports in a batch.
-
-        Returns:
-            mask: (B, B) boolean tensor where mask[i,j]=True if reports are same and i!=j
-        """
-        B = len(reports)
-        mask = torch.zeros(B, B, dtype=torch.bool)
-
-        for i in range(B):
-            for j in range(B):
-                if i != j and reports[i] == reports[j]:
-                    mask[i, j] = True
-
-        return mask
-
-    def multi_positive_contrastive_loss(
-        self,
-        logits: torch.Tensor,
-        positive_mask: torch.Tensor
-    ) -> torch.Tensor:
-        """
-        Contrastive loss with multiple positives per sample.
-
-        Args:
-            logits: (N, N) similarity matrix / temperature
-            positive_mask: (N, N) boolean mask for positives (including diagonal)
-
-        Returns:
-            loss: scalar tensor
-        """
-        N = logits.shape[0]
-        device = logits.device
-
-        log_probs = F.log_softmax(logits, dim=1)
-
-        losses = []
-        for i in range(N):
-            pos_mask_i = positive_mask[i]
-            num_positives = pos_mask_i.sum().float()
-
-            if num_positives > 0:
-                loss_i = -log_probs[i][pos_mask_i].mean()
-                losses.append(loss_i)
-
-        if len(losses) > 0:
-            loss = torch.stack(losses).mean()
-        else:
-            loss = torch.tensor(0.0, device=device)
-
-        return loss
-
-    def dcl_contrastive_loss(
-        self,
-        logits: torch.Tensor,
-        positive_mask: torch.Tensor
-    ) -> torch.Tensor:
-        """
-        DCL (Decoupled Contrastive Learning) style contrastive loss.
-
-         :  positive   discriminative feature space 
-        -  InfoNCE: loss = -log(exp(pos) / Σ_all exp(sim))
-        - DCL: loss = -log(exp(pos) / Σ_neg exp(sim))
-
-        Args:
-            logits: (N, N) similarity matrix / temperature
-            positive_mask: (N, N) boolean mask for positives (including diagonal)
-
-        Returns:
-            loss: scalar tensor
-        """
-        N = logits.shape[0]
-        device = logits.device
-        negative_mask = ~positive_mask
-
-        losses = []
-        for i in range(N):
-            pos_mask_i = positive_mask[i]
-            neg_mask_i = negative_mask[i]
-
-            num_positives = pos_mask_i.sum()
-            num_negatives = neg_mask_i.sum()
-
-            if num_positives > 0 and num_negatives > 0:
-                # Positive logits
-                pos_logits = logits[i][pos_mask_i]
-                neg_logits = logits[i][neg_mask_i]
-
-                # Numerical stability: log-sum-exp trick
-                neg_max = neg_logits.max()
-                neg_log_sum_exp = neg_max + torch.log(torch.exp(neg_logits - neg_max).sum())
-
-                # DCL loss: -log(exp(pos) / sum(exp(neg)))
-                # = -pos + log(sum(exp(neg)))
-                loss_i = (-pos_logits + neg_log_sum_exp).mean()
-                losses.append(loss_i)
-
-        if len(losses) > 0:
-            return torch.stack(losses).mean()
-        else:
-            return torch.tensor(0.0, device=device)
-
-    def report_contrastive_loss(
-        self,
-        eeg_emb: torch.Tensor,
-        text_emb: torch.Tensor,
-        duplicate_mask: Optional[torch.Tensor] = None
-    ) -> torch.Tensor:
-        """
-        Loss 1:    ( , Global )
-
-        use_dcl_loss=True: DCL  ( positive )
-        use_dcl_loss=False:  InfoNCE 
-
-        Args:
-            eeg_emb: (B, D)   (D = C×per_channel_dim + global_dim)
-            text_emb: (B, D)  
-            duplicate_mask: (B, B)   
-        """
-        logits = (eeg_emb @ text_emb.T) / self.temperature
-        B = eeg_emb.shape[0]
-        device = logits.device
-
-        # Positive mask: diagonal + duplicates
-        positive_mask = torch.eye(B, device=device, dtype=torch.bool)
-        if duplicate_mask is not None:
-            positive_mask = positive_mask | duplicate_mask.to(device)
-
-        if self.use_dcl_loss:
-            loss_eeg = self.dcl_contrastive_loss(logits, positive_mask)
-            loss_text = self.dcl_contrastive_loss(logits.T, positive_mask)
-        else:
-            if positive_mask.sum() > B:  # Has duplicates
-                loss_eeg = self.multi_positive_contrastive_loss(logits, positive_mask)
-                loss_text = self.multi_positive_contrastive_loss(logits.T, positive_mask)
-            else:
-                targets = torch.arange(B, device=device)
-                loss_eeg = F.cross_entropy(logits, targets)
-                loss_text = F.cross_entropy(logits.T, targets)
-
-        return (loss_eeg + loss_text) / 2
-
-    def channel_contrastive_loss(
-        self,
-        eeg_channels: torch.Tensor,
-        text_channels: torch.Tensor,
-        duplicate_mask: torch.Tensor,
-        num_sampled_channels: int = 3,
-    ) -> torch.Tensor:
-        """
-        Loss 2:    (  , Global )
-
-          +   = positive
-         = negative
-
-          num_sampled_channels     
-
-        Args:
-            eeg_channels: (B, C, per_channel_dim) -   (Global )
-            text_channels: (B, C, per_channel_dim) -   (Global )
-            duplicate_mask: (B, B)   
-            num_sampled_channels:      (K)
-        """
-        B, C, D = eeg_channels.shape
-        device = eeg_channels.device
-        K = min(num_sampled_channels, C)
-
-        # Sample K channels randomly per batch
-        # Same channels for all samples in batch (for simplicity)
-        sampled_indices = torch.stack([
-            torch.randperm(C, device=device)[:K] for _ in range(B)
-        ])  # (B, K)
-
-        # Gather sampled channels
-        batch_idx = torch.arange(B, device=device).unsqueeze(1).expand(-1, K)
-        eeg_sampled = eeg_channels[batch_idx, sampled_indices]  # (B, K, D)
-        text_sampled = text_channels[batch_idx, sampled_indices]  # (B, K, D)
-
-        # Flatten for loss computation: (B*K, D)
-        eeg_flat = eeg_sampled.view(B * K, D)
-        text_flat = text_sampled.view(B * K, D)
-
-        # Compute logits
-        logits = (eeg_flat @ text_flat.T) / self.temperature  # (B*K, B*K)
-
-        # Build positive mask
-        # positive[i*K+ki, j*K+kj] = True if:
-        #   - (i == j) OR (duplicate_mask[i,j] == True)
-        #   - AND sampled_indices[i,ki] == sampled_indices[j,kj]
-        positive_mask = torch.zeros(B * K, B * K, dtype=torch.bool, device=device)
-
-        # Diagonal: same sample, same channel position
-        positive_mask.fill_diagonal_(True)
-
-        # Duplicates: same report, same channel
-        for i in range(B):
-            for j in range(B):
-                if i != j and duplicate_mask[i, j]:
-                    for ki in range(K):
-                        for kj in range(K):
-                            if sampled_indices[i, ki] == sampled_indices[j, kj]:
-                                idx_i = i * K + ki
-                                idx_j = j * K + kj
-                                positive_mask[idx_i, idx_j] = True
-
-        if self.use_dcl_loss:
-            loss_eeg = self.dcl_contrastive_loss(logits, positive_mask)
-            loss_text = self.dcl_contrastive_loss(logits.T, positive_mask)
-        else:
-            loss_eeg = self.multi_positive_contrastive_loss(logits, positive_mask)
-            loss_text = self.multi_positive_contrastive_loss(logits.T, positive_mask)
-
-        return (loss_eeg + loss_text) / 2
-
-    def training_step(self, batch, batch_idx):
-        eeg_batch, reports, channel_infos, channel_names, sample_ids = batch
-
-        # Forward pass
-        eeg_emb_full, text_emb_full, eeg_channels, text_channels = self(
-            eeg_batch, reports, channel_infos, channel_names
-        )
-
-        # Get duplicate report mask
-        duplicate_mask = self.get_duplicate_report_mask(reports)
-
-        loss1 = self.report_contrastive_loss(eeg_emb_full, text_emb_full, duplicate_mask)
-
-        loss2 = self.channel_contrastive_loss(
-            eeg_channels, text_channels, duplicate_mask, self.num_sampled_channels
-        )
-
-        # Total loss
-        total_loss = loss1 + self.channel_loss_weight * loss2
-
-        # Compute accuracy (based on full embedding)
-        with torch.no_grad():
-            logits = eeg_emb_full @ text_emb_full.T
-            preds = logits.argmax(dim=1)
-            targets = torch.arange(len(preds), device=preds.device)
-            acc = (preds == targets).float().mean()
-
-        # Logging
-        batch_size = eeg_batch.shape[0]
-        self.log("train/loss", total_loss, batch_size=batch_size, prog_bar=True)
-        self.log("train/loss_report", loss1, batch_size=batch_size)
-        self.log("train/loss_channel", loss2, batch_size=batch_size)
-        self.log("train/acc", acc, batch_size=batch_size)
-
-        # Log duplicate info
-        num_duplicates = duplicate_mask.sum().item() // 2  # Each pair counted twice
-        self.log("train/num_duplicate_pairs", float(num_duplicates), batch_size=batch_size)
-
-        return total_loss
-
-    def validation_step(self, batch, batch_idx):
-        eeg_batch, reports, channel_infos, channel_names, sample_ids = batch
-
-        # Forward pass
-        eeg_emb_full, text_emb_full, eeg_channels, text_channels = self(
-            eeg_batch, reports, channel_infos, channel_names
-        )
-
-        # Get duplicate report mask
-        duplicate_mask = self.get_duplicate_report_mask(reports)
-
-        # Loss 1: Report-level
-        loss1 = self.report_contrastive_loss(eeg_emb_full, text_emb_full, duplicate_mask)
-
-        # Loss 2: Channel-level
-        loss2 = self.channel_contrastive_loss(
-            eeg_channels, text_channels, duplicate_mask, self.num_sampled_channels
-        )
-
-        # Total loss
-        total_loss = loss1 + self.channel_loss_weight * loss2
-
-        # Logging
-        batch_size = eeg_batch.shape[0]
-        self.log("val/loss", total_loss, batch_size=batch_size, prog_bar=True, sync_dist=True)
-        self.log("val/loss_report", loss1, batch_size=batch_size)
-        self.log("val/loss_channel", loss2, batch_size=batch_size)
-
-        return total_loss
-
-    def configure_optimizers(self):
-        # Separate learning rates
-        eeg_params = list(self.eeg_branch.parameters())
-        fusion_params = list(self.text_branch.fusion_fc.parameters())
-        global_proj_params = list(self.text_branch.report_global_proj.parameters())
-
-        # Text encoder is usually frozen, but include if trainable
-        if self.text_branch._text_trainable:
-            text_encoder_params = list(self.text_branch.text_encoder.parameters())
-        else:
-            text_encoder_params = []
-
-        param_groups = [
-            {'params': eeg_params, 'lr': self.lr_eeg},
-            {'params': fusion_params, 'lr': self.lr},
-            {'params': global_proj_params, 'lr': self.lr},  # V2G: global projection
-        ]
-
-        if text_encoder_params:
-            param_groups.append({
-                'params': text_encoder_params,
-                'lr': self.lr * 0.01
-            })
-
-        optimizer = torch.optim.AdamW(param_groups, weight_decay=self.weight_decay)
-
-        scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(
-            optimizer,
-            mode='min',
-            factor=0.5,
-            patience=5,
-            min_lr=1e-7,
-        )
-
-        return {
-            'optimizer': optimizer,
-            'lr_scheduler': {
-                'scheduler': scheduler,
-                'monitor': 'val/loss',
-                'interval': 'epoch',
-                'frequency': 1,
-            }
-        }
-
-    @classmethod
-    def load_from_checkpoint(cls, checkpoint_path, **kwargs):
-        """Load model from checkpoint."""
-        checkpoint = torch.load(checkpoint_path, map_location='cpu')
-        hparams = checkpoint.get('hyper_parameters', {})
-        hparams.update(kwargs)
-
-        model = cls(**hparams)
-        model.load_state_dict(checkpoint['state_dict'], strict=False)
-        return model
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Train Channel-Aware CBraMod-CLIP V2G (Separate Encoding + Global)')
+    parser = argparse.ArgumentParser(description='Train Channel-Aware CBraMod-CLIP CAMELCLIP (Dual-Level Contrastive)')
 
     # Data
     parser.add_argument('--data_dir', type=str, default=TUAB_PREPROCESSED_DIR,
@@ -648,7 +174,7 @@ def main():
                         help='Training precision (default: 16-mixed)')
 
     # Logging
-    parser.add_argument('--project', type=str, default='CABRA-CLIP-Separate-V2G',
+    parser.add_argument('--project', type=str, default='CAMEL-CLIP',
                         help='WandB project name')
     parser.add_argument('--name', type=str, default=None,
                         help='Run name (default: auto-generated)')
@@ -724,7 +250,7 @@ def main():
         num_training_channels = len(TUAB_CHANNELS)
 
     print("=" * 60)
-    print("Channel-Aware CBraMod-CLIP Training V2G (Global Embedding)")
+    print("CAMEL-CLIP Training")
     print("=" * 60)
     print(f"Data directory: {args.data_dir}")
     print(f"Batch size: {args.batch_size}")
@@ -759,7 +285,7 @@ def main():
     if args.eeg_pretrained:
         print(f"EEG pretrained: {args.eeg_pretrained}")
     print("-" * 60)
-    print("V2G Architecture: Dual Contrastive Loss + Global Embedding")
+    print("CAMELCLIP Architecture: Dual Contrastive Loss + Global Embedding")
     print("  - Loss 1: Report-level contrastive (full vector + global)")
     print("  - Loss 2: Channel-level contrastive (per-channel vector, NO global)")
     print("  - EEG Global: Attention Pooling over channels at d_model(200d)")
@@ -771,8 +297,8 @@ def main():
     print("=" * 60)
 
     # Create datasets
-    print("\nLoading datasets (Separate encoding mode)...")
-    train_dataset = TUABPatchDatasetChannelAwareSeparate(
+    print("\nLoading datasets (CAMELCLIP mode)...")
+    train_dataset = TUABDatasetCAMELCLIP(
         data_dir=args.data_dir,
         split='train',
         mode='train',
@@ -782,7 +308,7 @@ def main():
         channel_names=training_channels,
     )
 
-    val_dataset = TUABPatchDatasetChannelAwareSeparate(
+    val_dataset = TUABDatasetCAMELCLIP(
         data_dir=args.data_dir,
         split='train',
         mode='val',
@@ -793,12 +319,12 @@ def main():
     )
 
     # Create collate functions
-    train_collate_fn = TUABPatchDatasetChannelAwareSeparate.make_collate_fn(
+    train_collate_fn = TUABDatasetCAMELCLIP.make_collate_fn(
         channel_shuffle=channel_shuffle,
         channel_drop_prob=channel_drop_prob,
         channel_drop_max_ratio=args.channel_drop_max_ratio,
     )
-    val_collate_fn = TUABPatchDatasetChannelAwareSeparate.collate_fn
+    val_collate_fn = TUABDatasetCAMELCLIP.collate_fn
 
     # Create dataloaders
     train_loader = DataLoader(
@@ -828,8 +354,8 @@ def main():
     print(f"Val batches: {len(val_loader)}")
 
     # Create model
-    print("\nCreating model (V2G with Global Embedding)...")
-    model = CBraModCLIPChannelAwareSeparateV2G(
+    print("\nCreating model (CAMELCLIP with Global Embedding)...")
+    model = CAMELCLIP(
         # EEG
         eeg_emb_dim=args.eeg_emb_dim,
         eeg_num_patches=TUAB_NUM_PATCHES,
@@ -936,9 +462,9 @@ def main():
         # Generate run name with channel exclusion info if applicable
         if exclude_channel_names:
             exclude_suffix = f"_excl-{args.exclude_channel_preset or '-'.join(exclude_channel_names[:3])}"
-            run_name = args.name or f"v2g_g{args.global_dim}_ch{args.channel_loss_weight}_dim{args.per_channel_dim}_lr{args.lr}{exclude_suffix}"
+            run_name = args.name or f"camelclip_g{args.global_dim}_ch{args.channel_loss_weight}_dim{args.per_channel_dim}_lr{args.lr}{exclude_suffix}"
         else:
-            run_name = args.name or f"v2g_g{args.global_dim}_ch{args.channel_loss_weight}_dim{args.per_channel_dim}_lr{args.lr}"
+            run_name = args.name or f"camelclip_g{args.global_dim}_ch{args.channel_loss_weight}_dim{args.per_channel_dim}_lr{args.lr}"
 
         # Add channel exclusion info to config
         wandb_config = vars(args).copy()
@@ -959,7 +485,7 @@ def main():
     # Zero-shot evaluation callback
     zeroshot_enabled = not args.no_zeroshot_eval
     if zeroshot_enabled:
-        zeroshot_callback = ZeroShotEvalCallbackSeparate(
+        zeroshot_callback = ZeroShotEvalCallbackCAMELCLIP(
             val_dataset=val_dataset,
             eval_every_n_epochs=args.zeroshot_every_n_epochs,
             num_samples=args.zeroshot_samples,
@@ -972,7 +498,7 @@ def main():
     if zeroshot_enabled:
         checkpoint_callback = ModelCheckpoint(
             dirpath=os.path.join(args.results_dir, 'models'),
-            filename='v2g_{epoch:02d}_{zeroshot/mean_bacc:.4f}',
+            filename='camelclip_{epoch:02d}_{zeroshot/mean_bacc:.4f}',
             monitor='zeroshot/mean_bacc',
             mode='max',
             save_top_k=3,
@@ -981,7 +507,7 @@ def main():
     else:
         checkpoint_callback = ModelCheckpoint(
             dirpath=os.path.join(args.results_dir, 'models'),
-            filename='v2g_{epoch:02d}_{val/loss:.4f}',
+            filename='camelclip_{epoch:02d}_{val/loss:.4f}',
             monitor='val/loss',
             mode='min',
             save_top_k=3,
@@ -1031,13 +557,13 @@ def main():
 
     # Train
     print("\n" + "=" * 60)
-    print("Starting training V2G (Dual Contrastive Loss + Global)...")
+    print("Starting training CAMELCLIP (Dual Contrastive Loss + Global)...")
     print("=" * 60)
 
     trainer.fit(model, train_loader, val_loader)
 
     # Save final model
-    final_path = os.path.join(args.results_dir, 'models', 'v2g_final.ckpt')
+    final_path = os.path.join(args.results_dir, 'models', 'camelclip_final.ckpt')
     trainer.save_checkpoint(final_path)
     print(f"\nFinal model saved to: {final_path}")
 

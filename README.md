@@ -103,7 +103,7 @@ Pre-trained model weights are hosted on GitHub Releases due to file size constra
 The CAMEL-CLIP checkpoint is expected at `checkpoints/checkpoint.ckpt`. Pass this path using `--checkpoint` or `--clip_checkpoint` depending on the script.
 
 ### Zero-Shot Evaluation
-Run TUAB zero-shot classification with the separate/V2G CAMEL-CLIP model. Synthetic reports used for zero-shot class prototypes are stored in `synthetic_reports/generated/`.
+Run TUAB zero-shot classification with the CAMEL-CLIP model. Synthetic reports used for zero-shot class prototypes are stored in `synthetic_reports/generated/`.
 ```bash
 python3 scripts/eval_zeroshot.py \
   --checkpoint checkpoints/checkpoint.ckpt \
