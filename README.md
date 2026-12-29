@@ -8,6 +8,7 @@ Official code release for **CAMEL-CLIP**, a channel-aware EEG-text contrastive l
 This repository is organized for reproducing the main experimental pipeline. Dataset files are **not** included because the raw EEG datasets and derived preprocessing outputs are subject to their original licenses and privacy constraints.
 
 https://www.sciencedirect.com/science/article/abs/pii/S0925231226032984
+
 https://arxiv.org/abs/2603.13272
 
 ---
